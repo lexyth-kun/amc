@@ -1,0 +1,367 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import BlueLine from '@/components/BlueLine.astro';
+import BlogCard from '@/components/BlogCard.astro';
+import BlogCtaBox from '@/components/BlogCtaBox.astro';
+import FooterSection from '@/components/FooterSection.astro';
+import {
+  ALL_BLOG_POSTS,
+  BLOG_CATEGORIES,
+  getBlogsByCategory,
+  getFeaturedBlogs,
+} from '@/data/blogs';
+import { buildBlogIndexJsonLd, formatIndonesianDate } from '@/utils/blog-seo';
+import { withBase } from '@/utils/url';
+
+const featuredPosts = getFeaturedBlogs(4);
+const heroSpotlight = featuredPosts[0];
+const sideSpotlights = featuredPosts.slice(1, 4);
+
+const categoryCounts = Object.fromEntries(
+  BLOG_CATEGORIES.map((cat) => [cat.id, getBlogsByCategory(cat.id).length])
+);
+
+const popularAiQuestions = [
+  {
+    label: 'Cara Beli ChatGPT Plus Tanpa Kartu Kredit',
+    slug: 'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
+  },
+  {
+    label: 'ChatGPT Plus vs Claude Pro vs Gemini 2026',
+    slug: 'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
+  },
+  {
+    label: 'Rekomendasi Toko Akun Premium Terpercaya',
+    slug: 'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
+  },
+  {
+    label: 'Adobe Creative Cloud All Apps Murah Resmi',
+    slug: 'cara-beli-adobe-creative-cloud-all-apps-murah-resmi',
+  },
+  {
+    label: 'Netflix 4K Murah Anti On-Hold',
+    slug: 'cara-beli-netflix-premium-4k-murah-anti-on-hold',
+  },
+  {
+    label: 'Top Up Diamond MLBB 1-3 Menit QRIS',
+    slug: 'top-up-diamond-mobile-legends-mlbb-murah-cepat-qris',
+  },
+  {
+    label: 'Cara Order Bot WhatsApp AMC 24 Jam',
+    slug: 'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
+  },
+];
+
+const indexJsonLd = buildBlogIndexJsonLd(ALL_BLOG_POSTS);
+---
+
+<BaseLayout
+  title="Blog & Panduan Akun Premium, AI, Buzzer & Top Up Game 2026 | Al Muthi Creative"
+  description="Jelajahi 56+ artikel panduan lengkap, perbandingan harga, tips aman, dan cara beli ChatGPT Plus, Claude Pro, Gemini AI Pro, Adobe CC, Canva Pro, Netflix 4K, Spotify, VPN, Buzzer Sosmed, dan Top Up Game via QRIS di Al Muthi Creative (amc.web.id)."
+  keywords="blog al muthi creative, cara beli akun premium murah, chatgpt plus tanpa kartu kredit, claude pro indonesia, gemini ai pro 2tb, adobe creative cloud murah, canva pro aman, netflix 4k anti on-hold, top up game legal qris, bot whatsapp amc"
+  currentPath="/blogs/"
+  showPreloader={false}
+  ogImage="/showcase/amc-ecosystem-gallery.webp"
+  extraJsonLd={indexJsonLd}
+>
+  <!-- Editorial Hero & Instant Search -->
+  <section
+    id="blogs-hero"
+    data-bg-color="#FFFFFF"
+    aria-labelledby="blogs-main-heading"
+    class="bg-gradient-to-b from-bg-alt via-white to-white pt-32 pb-10 md:pt-40 md:pb-14"
+  >
+    <div class="mx-auto max-w-amc px-4 sm:px-6">
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
+        <div class="lg:col-span-8">
+          <p class="eyebrow-label mb-3">BLOG &amp; PUSAT PANDUAN DIGITAL • AL MUTHI CREATIVE</p>
+          <h1
+            id="blogs-main-heading"
+            class="m-0 max-w-4xl font-display text-[clamp(2.35rem,5.6vw,4.5rem)] font-extrabold leading-[1.02] tracking-[-0.035em] text-navy"
+          >
+            Panduan Lengkap <span class="amc-text-gradient">Akun Premium, AI</span> &amp; Top Up Game 2026.
+          </h1>
+          <p class="mt-5 max-w-2xl text-base leading-[1.7] text-body sm:text-lg">
+            {ALL_BLOG_POSTS.length} artikel terkurasi menjawab pertanyaan yang paling sering dicari di Google dan asisten AI seputar ChatGPT Plus, Claude Pro, Gemini AI Pro, Adobe CC, Canva, CapCut, Netflix, Spotify, VPN, Buzzer Sosmed, hingga Top Up Game legal via QRIS.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2.5 lg:col-span-4">
+          <div class="rounded-2xl border border-line bg-white px-3.5 py-3 shadow-sm">
+            <p class="m-0 font-display text-xl font-extrabold text-navy tabular-nums sm:text-2xl">
+              {ALL_BLOG_POSTS.length}+
+            </p>
+            <p class="m-0 mt-0.5 text-[11px] font-semibold leading-snug text-body sm:text-xs">Artikel Panduan SEO</p>
+          </div>
+          <div class="rounded-2xl border border-line bg-white px-3.5 py-3 shadow-sm">
+            <p class="m-0 font-display text-xl font-extrabold text-sky-ink tabular-nums sm:text-2xl">
+              {BLOG_CATEGORIES.length}
+            </p>
+            <p class="m-0 mt-0.5 text-[11px] font-semibold leading-snug text-body sm:text-xs">Klaster Topik Utama</p>
+          </div>
+          <div class="rounded-2xl border border-line bg-white px-3.5 py-3 shadow-sm">
+            <p class="m-0 font-display text-xl font-extrabold text-navy tabular-nums sm:text-2xl">
+              4.8/5
+            </p>
+            <p class="m-0 mt-0.5 text-[11px] font-semibold leading-snug text-body sm:text-xs">1.266 Ulasan Asli</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instant Search + Direct Popular Query Links -->
+      <div class="mt-8 rounded-card border border-line bg-white p-4 shadow-[0_12px_32px_rgba(2,132,199,0.08)] sm:p-5">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+          <label for="blog-search-input" class="sr-only">
+            Cari artikel panduan akun premium, AI, streaming, atau top up game
+          </label>
+          <div class="relative flex-1">
+            <svg
+              class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-sky-ink"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              id="blog-search-input"
+              type="search"
+              autocomplete="off"
+              placeholder="Cari panduan: ChatGPT Plus, Claude Pro, Netflix 4K, Canva, MLBB, QRIS, Bot WA..."
+              class="min-h-[48px] w-full rounded-full border border-line bg-bg-alt pl-12 pr-5 text-sm font-medium text-ink outline-none transition-colors placeholder:text-body/70 focus:border-sky-deep focus:bg-white focus:ring-2 focus:ring-[#0284C7]/20"
+            />
+          </div>
+
+          <button
+            type="button"
+            id="blog-search-reset"
+            hidden
+            class="min-h-[48px] shrink-0 rounded-full border border-line bg-white px-5 py-2.5 font-display text-xs font-extrabold text-navy transition-colors hover:border-sky-deep hover:bg-bg-alt"
+          >
+            Reset Pencarian
+          </button>
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-center gap-2">
+          <span class="font-display text-[11px] font-extrabold uppercase tracking-[0.14em] text-sky-ink">
+            Sering Ditanyakan:
+          </span>
+          {
+            popularAiQuestions.map((item) => (
+              <a
+                href={withBase(`/blogs/${item.slug}/`)}
+                data-page-link
+                class="inline-flex min-h-[34px] items-center rounded-full border border-line bg-bg-alt px-3 py-1 text-xs font-semibold text-navy no-underline transition-colors hover:border-sky-deep hover:bg-bg-deep hover:text-sky-ink"
+              >
+                {item.label}
+              </a>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pilihan Editor / Cornerstone Guides -->
+  {heroSpotlight && (
+    <section id="blogs-featured" class="bg-bg pb-12 md:pb-16" aria-labelledby="featured-blogs-heading">
+      <div class="mx-auto max-w-amc px-4 sm:px-6">
+        <BlueLine className="mb-10" />
+
+        <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="eyebrow-label mb-1.5">PANDUAN PILIHAN EDITOR</p>
+            <h2
+              id="featured-blogs-heading"
+              class="m-0 font-display text-2xl font-extrabold tracking-[-0.025em] text-navy sm:text-3xl"
+            >
+              Artikel Paling Banyak Dicari Pembaca &amp; AI
+            </h2>
+          </div>
+          <a
+            href="#daftar-artikel-amc"
+            class="inline-flex min-h-[44px] items-center font-display text-sm font-extrabold text-sky-ink no-underline hover:underline"
+          >
+            Lihat seluruh {ALL_BLOG_POSTS.length} artikel ↓
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <!-- Primary Spotlight -->
+          <article class="group flex flex-col overflow-hidden rounded-card border border-line bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-deep hover:shadow-amc lg:col-span-7">
+            <a
+              href={withBase(`/blogs/${heroSpotlight.slug}/`)}
+              data-page-link
+              class="relative block overflow-hidden bg-bg-alt"
+            >
+              <img
+                src={withBase(heroSpotlight.coverImage)}
+                alt={heroSpotlight.coverImageAlt}
+                width="1280"
+                height="720"
+                fetchpriority="high"
+                class="aspect-[16/9] h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+              <span class="absolute left-4 top-4 rounded-full bg-[#082F49]/90 px-3.5 py-1.5 font-display text-[11px] font-extrabold tracking-[0.12em] text-[#7DD3FC] backdrop-blur-sm">
+                PANDUAN UTAMA • {heroSpotlight.categoryLabel.toUpperCase()}
+              </span>
+            </a>
+
+            <div class="flex flex-1 flex-col justify-between p-6 sm:p-7">
+              <div>
+                <h3 class="m-0 font-display text-xl font-extrabold leading-[1.2] tracking-[-0.02em] text-navy sm:text-2xl">
+                  <a
+                    href={withBase(`/blogs/${heroSpotlight.slug}/`)}
+                    data-page-link
+                    class="text-navy no-underline transition-colors group-hover:text-sky-ink"
+                  >
+                    {heroSpotlight.title}
+                  </a>
+                </h3>
+                <p class="m-0 mt-3 text-sm leading-[1.7] text-body sm:text-base">
+                  {heroSpotlight.quickAnswer}
+                </p>
+              </div>
+
+              <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-line/70 pt-4">
+                <div class="flex items-center gap-2.5 text-xs font-semibold text-body">
+                  <span>{formatIndonesianDate(heroSpotlight.publishedAt)}</span>
+                  <span aria-hidden="true">•</span>
+                  <span>{heroSpotlight.readTimeMinutes} menit baca</span>
+                </div>
+                <a
+                  href={withBase(`/blogs/${heroSpotlight.slug}/`)}
+                  data-page-link
+                  class="inline-flex min-h-[40px] items-center gap-1.5 font-display text-sm font-extrabold text-sky-ink no-underline"
+                >
+                  <span>Baca Selengkapnya</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Side Spotlight Stack -->
+          <div class="flex flex-col gap-4 lg:col-span-5">
+            {
+              sideSpotlights.map((post) => (
+                <article class="group flex flex-1 flex-col justify-between rounded-card border border-line bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-sky-deep hover:shadow-amc">
+                  <div>
+                    <div class="mb-2.5 flex items-center justify-between gap-2">
+                      <span class="rounded-lg bg-bg-alt px-2.5 py-1 font-display text-[11px] font-extrabold text-sky-ink">
+                        {post.categoryLabel}
+                      </span>
+                      <span class="text-xs font-semibold text-body">{post.readTimeMinutes} mnt baca</span>
+                    </div>
+                    <h3 class="m-0 font-display text-base font-extrabold leading-[1.3] tracking-[-0.015em] text-navy sm:text-lg">
+                      <a
+                        href={withBase(`/blogs/${post.slug}/`)}
+                        data-page-link
+                        class="text-navy no-underline transition-colors group-hover:text-sky-ink"
+                      >
+                        {post.title}
+                      </a>
+                    </h3>
+                    <p class="m-0 mt-2 line-clamp-2 text-xs leading-relaxed text-body sm:text-sm">
+                      {post.excerpt}
+                    </p>
+                  </div>
+                  <div class="mt-3 flex items-center justify-between text-xs font-semibold text-body">
+                    <span>{formatIndonesianDate(post.publishedAt)}</span>
+                    <span class="font-display font-extrabold text-sky-ink">Baca →</span>
+                  </div>
+                </article>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Complete Filterable Directory of All 56 Articles -->
+  <section id="daftar-artikel-amc" class="bg-bg-alt/60 py-14 md:py-20" aria-labelledby="all-blogs-heading">
+    <div class="mx-auto max-w-amc px-4 sm:px-6">
+      <div class="mb-8 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <p class="eyebrow-label mb-1.5">ARSIP LENGKAP 2026</p>
+          <h2
+            id="all-blogs-heading"
+            class="m-0 font-display text-2xl font-extrabold tracking-[-0.025em] text-navy sm:text-3xl"
+          >
+            Semua Artikel &amp; Panduan AMC
+          </h2>
+          <p id="blog-result-summary" class="m-0 mt-1.5 text-sm font-medium text-body">
+            Menampilkan {ALL_BLOG_POSTS.length} dari {ALL_BLOG_POSTS.length} panduan lengkap siap baca.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filter kategori blog">
+          <button
+            type="button"
+            data-blog-filter="all"
+            aria-pressed="true"
+            class="min-h-[42px] rounded-full border border-sky-deep bg-sky px-4 py-2 font-display text-xs font-extrabold text-[#082F49] transition-colors"
+          >
+            Semua ({ALL_BLOG_POSTS.length})
+          </button>
+          {
+            BLOG_CATEGORIES.map((cat) => (
+              <button
+                type="button"
+                data-blog-filter={cat.id}
+                aria-pressed="false"
+                class="min-h-[42px] rounded-full border border-line bg-white px-4 py-2 font-display text-xs font-extrabold text-navy transition-colors hover:border-sky-deep hover:bg-bg-alt"
+              >
+                {cat.shortLabel} ({categoryCounts[cat.id] ?? 0})
+              </button>
+            ))
+          }
+        </div>
+      </div>
+
+      <div id="blog-articles-grid" class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {ALL_BLOG_POSTS.map((post) => <BlogCard post={post} />)}
+      </div>
+
+      <div
+        id="blog-empty-state"
+        hidden
+        class="mt-6 rounded-card border border-line bg-white p-8 text-center shadow-sm"
+      >
+        <p class="m-0 font-display text-lg font-extrabold text-navy">
+          Tidak ditemukan artikel untuk kata kunci tersebut.
+        </p>
+        <p class="m-0 mt-2 text-sm text-body">
+          Coba kata kunci lain seperti ChatGPT, Claude, Canva, Netflix, MLBB, atau reset filter untuk melihat seluruh {ALL_BLOG_POSTS.length} panduan.
+        </p>
+        <button
+          type="button"
+          id="blog-empty-reset-btn"
+          class="amc-btn-primary mt-5 !min-h-[44px] !px-5 !py-2.5 !text-sm"
+        >
+          Tampilkan Semua Artikel
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Conversion Footer Box on /blogs/ -->
+  <section class="bg-bg py-14 md:py-20" aria-label="Pemesanan Resmi Al Muthi Creative">
+    <div class="mx-auto max-w-amc px-4 sm:px-6">
+      <BlogCtaBox
+        heading="Butuh Akun Premium, AI, Buzzer, atau Top Up Game Hari Ini?"
+        summary="Semua layanan yang dibahas pada 56+ artikel blog di atas tersedia resmi, bayar praktis lewat QRIS, proses kilat 24 jam, dan dilindungi garansi penuh Al Muthi Creative. Langsung belanja lewat website amc.web.id/order atau chat Bot WhatsApp wa.me/27748304118."
+        botKeyword="menu"
+        botCommandHint="menu"
+      />
+    </div>
+  </section>
+
+  <FooterSection />
+</BaseLayout>

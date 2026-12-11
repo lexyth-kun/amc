@@ -51,13 +51,14 @@ const active = norm(currentPath);
     </a>
 
     <nav aria-label="Navigasi utama" class="hidden lg:block">
-      <ul class="flex items-center gap-7 list-none m-0 p-0">
+      <ul class="flex items-center gap-5 xl:gap-7 list-none m-0 p-0">
         {
           content.header.navLinks.map((item) => {
             const targetNorm = norm(item.href);
             const isCurrent =
               targetNorm === active ||
-              (targetNorm === '/produk' && active.startsWith('/produk/'));
+              (targetNorm === '/produk' && active.startsWith('/produk/')) ||
+              (targetNorm === '/blogs' && active.startsWith('/blogs/'));
             return (
               <li>
                 <a

@@ -1,0 +1,69 @@
+import type { APIRoute } from 'astro';
+import products from '@/data/products.json';
+import { getAllBlogPosts } from '@/data/blogs';
+import { AMC_SITE_URL } from '@/utils/blog-seo';
+
+export const prerender = true;
+
+function escapeXml(str: string): string {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+export const GET: APIRoute = () => {
+  const today = '2026-12-10';
+  const blogPosts = getAllBlogPosts();
+
+  const staticPages: { loc: string; priority: string; changefreq: string; lastmod: string }[] = [
+    { loc: `${AMC_SITE_URL}/`, priority: '1.0', changefreq: 'daily', lastmod: today },
+    { loc: `${AMC_SITE_URL}/blogs/`, priority: '0.95', changefreq: 'daily', lastmod: today },
+    { loc: `${AMC_SITE_URL}/produk/`, priority: '0.95', changefreq: 'daily', lastmod: today },
+    { loc: `${AMC_SITE_URL}/flash-sale/`, priority: '0.9', changefreq: 'daily', lastmod: today },
+    { loc: `${AMC_SITE_URL}/kategori/`, priority: '0.85', changefreq: 'weekly', lastmod: today },
+    { loc: `${AMC_SITE_URL}/cara-order/`, priority: '0.85', changefreq: 'weekly', lastmod: today },
+    { loc: `${AMC_SITE_URL}/faq/`, priority: '0.8', changefreq: 'weekly', lastmod: today },
+    { loc: `${AMC_SITE_URL}/about/`, priority: '0.8', changefreq: 'monthly', lastmod: today },
+    { loc: `${AMC_SITE_URL}/kontak/`, priority: '0.75', changefreq: 'monthly', lastmod: today },
+  ];
+
+  const productPages = products.allServices.map((svc) => ({
+    loc: `${AMC_SITE_URL}/produk/${svc.slug}/`,
+    priority: '0.85',
+    changefreq: 'weekly',
+    lastmod: today,
+  }));
+
+  const blogPages = blogPosts.map((post) => ({
+    loc: `${AMC_SITE_URL}/blogs/${post.slug}/`,
+    priority: post.featured ? '0.9' : '0.8',
+    changefreq: 'weekly',
+    lastmod: post.updatedAt.slice(0, 10),
+  }));
+
+  const allUrls = [...staticPages, ...productPages, ...blogPages];
+
+  const body = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${allUrls
+  .map(
+    (entry) => `  <url>
+    <loc>${escapeXml(entry.loc)}</loc>
+    <lastmod>${entry.lastmod}</lastmod>
+    <changefreq>${entry.changefreq}</changefreq>
+    <priority>${entry.priority}</priority>
+  </url>`
+  )
+  .join('\n')}
+</urlset>
+`;
+
+  return new Response(body, {
+    headers: {
+      'Content-Type': 'application/xml; charset=utf-8',
+    },
+  });
+};

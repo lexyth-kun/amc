@@ -77,6 +77,17 @@ export function resolveFooterNextPage(
     };
   }
 
+  if (normalized === '/blogs' || normalized.startsWith('/blogs/')) {
+    return {
+      href: 'https://amc.web.id/order',
+      title: 'amc.web.id/order',
+      eyebrow: 'TERUS SCROLL UNTUK MULAI ORDER',
+      nextLabel: 'Menuju Web Shop Resmi',
+      hint: 'Scroll terus ke bawah atau klik untuk langsung belanja di amc.web.id/order.',
+      external: true,
+    };
+  }
+
   return {
     href: '/about/',
     title: 'Tentang AMC',

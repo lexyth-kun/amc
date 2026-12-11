@@ -523,7 +523,7 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
 
     // 3. Lusion 3D Scroll-Flip Real Review Deck flips across Adobe CC -> ChatGPT/Claude/Gemini -> CapCut/Canva/Wink
     const reviewDeck = page.locator('#ulasan-layanan');
-    await reviewDeck.scrollIntoViewIfNeeded();
+    await reviewDeck.evaluate((el) => el.scrollIntoView({ block: 'start' }));
     await expect(reviewDeck).toHaveAttribute('data-active-wave-id', 'adobe-cc');
     await expect(page.locator('#review-deck-active-label')).toContainText('Adobe Creative Cloud');
     await expect(page.locator('[data-review-slot="0"] [data-flip-front]')).toContainText('Aufa');
@@ -600,4 +600,95 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
     expect(errors).toEqual([]);
     await ctx.close();
   });
+
+  test('verifies /blogs/ 56+ SEO articles hub, instant search, category filter, /blogs/[slug]/ JSON-LD, mandatory order CTAs, and sitemap/llms.txt', async ({
+    browser,
+    request,
+  }) => {
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await ctx.newPage();
+    const errors: string[] = [];
+    page.on('pageerror', (err) => errors.push(err.message));
+    page.on('console', (msg) => {
+      if (msg.type() === 'error') errors.push(msg.text());
+    });
+
+    await page.goto('/blogs/', { waitUntil: 'load' });
+    await expect(page.locator('#blogs-main-heading')).toContainText('Akun Premium');
+    await expect(page.locator('header nav a[href="/blogs/"]')).toHaveAttribute('aria-current', 'page');
+
+    const totalCards = await page.locator('#blog-articles-grid [data-blog-card]').count();
+    expect(totalCards).toBeGreaterThanOrEqual(55);
+
+    // Filter by Top Up Game -> 8 visible articles
+    await page.click('[data-blog-filter="topup-game"]');
+    const visibleGameBlogs = await page.locator('#blog-articles-grid [data-blog-card]:not([hidden])').count();
+    expect(visibleGameBlogs).toBe(8);
+
+    // Reset via All tab and test live search
+    await page.click('[data-blog-filter="all"]');
+    await page.fill('#blog-search-input', 'ChatGPT Plus');
+    const searchHits = await page.locator('#blog-articles-grid [data-blog-card]:not([hidden])').count();
+    expect(searchHits).toBeGreaterThanOrEqual(2);
+    expect(searchHits).toBeLessThan(totalCards);
+
+    // Click first visible ChatGPT article
+    await page
+      .locator('#blog-articles-grid [data-blog-card]:not([hidden]) h3 a')
+      .first()
+      .click();
+    await expect(page).toHaveURL(/\/blogs\/[a-z0-9-]+\/?$/, { timeout: 6000 });
+
+    // Verify BlogPosting + FAQPage + BreadcrumbList JSON-LD
+    const ldRaw = await page.locator('script[type="application/ld+json"]').textContent();
+    expect(ldRaw).toBeTruthy();
+    const ld = JSON.parse(ldRaw!);
+    const ldTypes = (ld['@graph'] as Array<{ '@type': string }>).map((n) => n['@type']);
+    expect(ldTypes).toContain('BlogPosting');
+    expect(ldTypes).toContain('FAQPage');
+    expect(ldTypes).toContain('BreadcrumbList');
+
+    // Verify mandatory end-of-article CTAs to amc.web.id/order and wa.me/27748304118
+    const ctaBox = page.locator('#order-sekarang-cta');
+    await expect(ctaBox).toBeVisible();
+    await expect(ctaBox.locator('a[href="https://amc.web.id/order"]').first()).toBeVisible();
+    await expect(ctaBox.locator('a[href^="https://wa.me/27748304118"]').first()).toBeVisible();
+
+    // Anti-slop check on rendered article text
+    const articleText = await page.evaluate(() => document.body.innerText);
+    expect(articleText).not.toContain('—');
+    expect(articleText).not.toMatch(/\b(project|projects|portofolio|klien studio|case study)\b/i);
+
+    // Mobile 390px zero horizontal overflow on article page
+    await page.setViewportSize({ width: 390, height: 844 });
+    const mobileOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth
+    );
+    expect(mobileOverflow).toBeLessThanOrEqual(1);
+
+    // Verify sitemap.xml, rss.xml, llms.txt, llms-full.txt endpoints
+    const sitemapRes = await request.get('/sitemap.xml');
+    expect(sitemapRes.status()).toBe(200);
+    const sitemapText = await sitemapRes.text();
+    expect(sitemapText).toContain('https://amc.web.id/blogs/');
+    expect(sitemapText).toContain('cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit');
+
+    const rssRes = await request.get('/blogs/rss.xml');
+    expect(rssRes.status()).toBe(200);
+    expect(await rssRes.text()).toContain('<rss version="2.0"');
+
+    const llmsRes = await request.get('/llms.txt');
+    expect(llmsRes.status()).toBe(200);
+    const llmsText = await llmsRes.text();
+    expect(llmsText).toContain('https://amc.web.id/order');
+    expect(llmsText).toContain('https://wa.me/27748304118');
+
+    const llmsFullRes = await request.get('/llms-full.txt');
+    expect(llmsFullRes.status()).toBe(200);
+    expect((await llmsFullRes.text()).length).toBeGreaterThan(20000);
+
+    expect(errors).toEqual([]);
+    await ctx.close();
+  });
 });
+

@@ -54,7 +54,11 @@ const active = norm(currentPath);
         <ul class="m-0 flex flex-col gap-2 p-0 list-none">
           {
             content.header.overlayLinks.map((item) => {
-              const isCurrent = norm(item.href) === active;
+              const targetNorm = norm(item.href);
+              const isCurrent =
+                targetNorm === active ||
+                (targetNorm === '/produk' && active.startsWith('/produk/')) ||
+                (targetNorm === '/blogs' && active.startsWith('/blogs/'));
               const resolvedHref = withBase(item.href);
               return (
                 <li class="overflow-hidden">

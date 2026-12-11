@@ -1,0 +1,84 @@
+---
+import type { BlogPost } from '@/types/blog';
+import { formatIndonesianDate } from '@/utils/blog-seo';
+import { withBase } from '@/utils/url';
+
+interface Props {
+  post: BlogPost;
+  compact?: boolean;
+}
+
+const { post, compact = false } = Astro.props;
+const searchBlob = [
+  post.title,
+  post.excerpt,
+  post.categoryLabel,
+  post.primaryKeyword,
+  ...post.secondaryKeywords,
+  ...post.aiSearchQueries,
+]
+  .join(' ')
+  .toLowerCase();
+---
+
+<article
+  data-blog-card
+  data-blog-category={post.category}
+  data-blog-search={searchBlob}
+  class="group flex h-full flex-col justify-between rounded-card border border-line bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-deep hover:shadow-amc sm:p-6"
+>
+  <div>
+    <div class="mb-4 flex items-center justify-between gap-3">
+      <div class="flex min-w-0 items-center gap-2.5">
+        <span class="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-line bg-white p-1.5">
+          <img
+            src={withBase(post.serviceLogo)}
+            alt={`Ikon ${post.categoryLabel}`}
+            width="40"
+            height="40"
+            loading="lazy"
+            decoding="async"
+            class="h-full w-full object-contain"
+          />
+        </span>
+        <span class="truncate rounded-lg bg-bg-alt px-2.5 py-1 font-display text-[11px] font-extrabold tracking-[0.06em] text-sky-ink">
+          {post.categoryLabel}
+        </span>
+      </div>
+
+      <span class="shrink-0 text-xs font-semibold text-body">
+        {post.readTimeMinutes} mnt baca
+      </span>
+    </div>
+
+    <h3 class={`m-0 font-display font-extrabold leading-[1.25] tracking-[-0.02em] text-navy ${compact ? 'text-base sm:text-lg' : 'text-lg sm:text-xl'}`}>
+      <a
+        href={withBase(`/blogs/${post.slug}/`)}
+        data-page-link
+        class="text-navy no-underline transition-colors group-hover:text-sky-ink"
+      >
+        {post.title}
+      </a>
+    </h3>
+
+    <p class="m-0 mt-2.5 line-clamp-3 text-sm leading-[1.65] text-body">
+      {post.excerpt}
+    </p>
+  </div>
+
+  <div class="mt-5 flex items-center justify-between gap-3 border-t border-line/70 pt-4">
+    <time datetime={post.publishedAt} class="text-xs font-medium text-body">
+      {formatIndonesianDate(post.publishedAt)}
+    </time>
+
+    <a
+      href={withBase(`/blogs/${post.slug}/`)}
+      data-page-link
+      aria-label={`Baca artikel ${post.title}`}
+      class="inline-flex min-h-[36px] items-center gap-1.5 font-display text-xs font-extrabold text-sky-ink no-underline transition-transform duration-200 group-hover:translate-x-0.5"
+    >
+      <span>Baca Panduan</span>
+      <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</article>

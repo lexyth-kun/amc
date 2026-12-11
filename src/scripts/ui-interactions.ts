@@ -18,6 +18,8 @@ export function initMilestoneBInteractions(): void {
   initFaqAndTncModal();
   initWhatsappPromoForms();
   initCatalogCategoryFilter();
+  initBlogDirectoryControls();
+  initBlogReadingProgress();
   initFooterReveal();
 }
 
@@ -474,6 +476,94 @@ function initCatalogCategoryFilter(): void {
       applyFilter(cat);
     });
   });
+}
+
+function initBlogDirectoryControls(): void {
+  const filterButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-blog-filter]'));
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('#blog-articles-grid [data-blog-card]'));
+  const searchInput = document.getElementById('blog-search-input') as HTMLInputElement | null;
+  const resetBtn = document.getElementById('blog-search-reset') as HTMLButtonElement | null;
+  const emptyResetBtn = document.getElementById('blog-empty-reset-btn') as HTMLButtonElement | null;
+  const emptyState = document.getElementById('blog-empty-state');
+  const summaryEl = document.getElementById('blog-result-summary');
+  if (!filterButtons.length || !cards.length) return;
+
+  let activeCategory = 'all';
+  let activeQuery = '';
+  const totalCount = cards.length;
+
+  const updateView = () => {
+    const normalizedQuery = activeQuery.trim().toLowerCase();
+    const tokens = normalizedQuery ? normalizedQuery.split(/\s+/).filter(Boolean) : [];
+    let visibleCount = 0;
+
+    filterButtons.forEach((btn) => {
+      const isSelected = (btn.dataset.blogFilter || 'all') === activeCategory;
+      btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+      btn.classList.toggle('bg-sky', isSelected);
+      btn.classList.toggle('text-[#082F49]', isSelected);
+      btn.classList.toggle('border-sky-deep', isSelected);
+      btn.classList.toggle('bg-white', !isSelected);
+      btn.classList.toggle('text-navy', !isSelected);
+      btn.classList.toggle('border-line', !isSelected);
+    });
+
+    cards.forEach((card) => {
+      const catMatch = activeCategory === 'all' || card.dataset.blogCategory === activeCategory;
+      const haystack = card.dataset.blogSearch || '';
+      const queryMatch = tokens.length === 0 || tokens.every((tok) => haystack.includes(tok));
+      const show = catMatch && queryMatch;
+      card.hidden = !show;
+      if (show) visibleCount++;
+    });
+
+    if (emptyState) emptyState.hidden = visibleCount > 0;
+    if (resetBtn) resetBtn.hidden = activeCategory === 'all' && normalizedQuery.length === 0;
+    if (summaryEl) {
+      summaryEl.textContent =
+        normalizedQuery.length > 0
+          ? `Menampilkan ${visibleCount} dari ${totalCount} panduan untuk pencarian "${activeQuery.trim()}".`
+          : `Menampilkan ${visibleCount} dari ${totalCount} panduan lengkap siap baca.`;
+    }
+  };
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeCategory = btn.dataset.blogFilter || 'all';
+      updateView();
+    });
+  });
+
+  searchInput?.addEventListener('input', () => {
+    activeQuery = searchInput.value;
+    updateView();
+  });
+
+  const resetAll = () => {
+    activeCategory = 'all';
+    activeQuery = '';
+    if (searchInput) searchInput.value = '';
+    updateView();
+  };
+
+  resetBtn?.addEventListener('click', resetAll);
+  emptyResetBtn?.addEventListener('click', resetAll);
+}
+
+function initBlogReadingProgress(): void {
+  const bar = document.getElementById('blog-read-progress');
+  if (!bar) return;
+
+  const updateProgress = () => {
+    const doc = document.documentElement;
+    const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+    const ratio = Math.max(0, Math.min(1, (window.scrollY || doc.scrollTop || 0) / maxScroll));
+    bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+  };
+
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('amc:scroll-sync', updateProgress);
+  updateProgress();
 }
 
 function initFooterReveal(): void {

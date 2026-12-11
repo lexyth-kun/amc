@@ -1,0 +1,549 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ActionIcon from '@/components/ActionIcon.astro';
+import BlogCtaBox from '@/components/BlogCtaBox.astro';
+import BlogCard from '@/components/BlogCard.astro';
+import FooterSection from '@/components/FooterSection.astro';
+import {
+  getAdjacentBlogs,
+  getAllBlogPosts,
+  getRelatedBlogs,
+} from '@/data/blogs';
+import { getProductDetailBySlug } from '@/data/product-details';
+import type { BlogPost } from '@/types/blog';
+import {
+  AMC_ORDER_URL,
+  buildBlogPostJsonLd,
+  buildBlogWaBotUrl,
+  formatIndonesianDate,
+} from '@/utils/blog-seo';
+import { formatRupiah } from '@/utils/format';
+import { withBase } from '@/utils/url';
+
+export function getStaticPaths() {
+  return getAllBlogPosts().map((post) => ({
+    params: { slug: post.slug },
+    props: { post },
+  }));
+}
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+const relatedPosts = getRelatedBlogs(post, 4);
+const { prev, next } = getAdjacentBlogs(post.slug);
+const relatedProduct = post.relatedProductSlug
+  ? getProductDetailBySlug(post.relatedProductSlug)
+  : undefined;
+const waBotUrl = buildBlogWaBotUrl(post.botKeyword);
+const keywordsString = [post.primaryKeyword, ...post.secondaryKeywords].join(', ');
+const postJsonLd = buildBlogPostJsonLd(post);
+---
+
+<BaseLayout
+  title={post.metaTitle}
+  description={post.metaDescription}
+  keywords={keywordsString}
+  currentPath={`/blogs/${post.slug}/`}
+  showPreloader={false}
+  ogType="article"
+  ogImage={post.coverImage}
+  articleMeta={{
+    publishedTime: post.publishedAt,
+    modifiedTime: post.updatedAt,
+    section: post.categoryLabel,
+    tags: [post.primaryKeyword, ...post.secondaryKeywords],
+  }}
+  extraJsonLd={postJsonLd}
+>
+  <!-- Reading Progress Hairline -->
+  <div
+    class="fixed inset-x-0 top-[72px] z-[990] h-[3px] bg-bg-deep md:top-[88px]"
+    aria-hidden="true"
+  >
+    <div
+      id="blog-read-progress"
+      class="h-full w-full origin-left scale-x-0 bg-gradient-to-r from-sky-light via-sky to-amc transition-transform duration-75"
+    ></div>
+  </div>
+
+  <!-- Article Header & Breadcrumb -->
+  <section class="bg-gradient-to-b from-bg-alt via-white to-white pt-28 pb-8 md:pt-36 md:pb-10">
+    <div class="mx-auto max-w-amc px-4 sm:px-6">
+      <nav aria-label="Breadcrumb" class="mb-5 flex flex-wrap items-center gap-2 text-xs font-semibold text-body">
+        <a href={withBase('/')} data-page-link class="text-body no-underline hover:text-sky-ink">
+          Beranda
+        </a>
+        <span aria-hidden="true">/</span>
+        <a href={withBase('/blogs/')} data-page-link class="text-body no-underline hover:text-sky-ink">
+          Blog
+        </a>
+        <span aria-hidden="true">/</span>
+        <span class="font-bold text-sky-ink">{post.categoryLabel}</span>
+      </nav>
+
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+        <div class="lg:col-span-7">
+          <div class="mb-4 flex flex-wrap items-center gap-2.5">
+            <span class="inline-flex items-center gap-2 rounded-full border border-line bg-white px-3.5 py-1.5 font-display text-xs font-extrabold text-sky-ink shadow-sm">
+              <img
+                src={withBase(post.serviceLogo)}
+                alt=""
+                width="18"
+                height="18"
+                class="h-4 w-4 object-contain"
+              />
+              <span>{post.categoryLabel}</span>
+            </span>
+            <span class="rounded-full bg-bg-deep px-3 py-1.5 text-xs font-bold text-navy">
+              {post.readTimeMinutes} menit baca
+            </span>
+            <time datetime={post.updatedAt} class="text-xs font-semibold text-body">
+              Diperbarui {formatIndonesianDate(post.updatedAt)}
+            </time>
+          </div>
+
+          <h1
+            id="article-main-heading"
+            class="m-0 font-display text-[clamp(1.9rem,4.2vw,3.35rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-navy"
+          >
+            {post.title}
+          </h1>
+
+          <p class="m-0 mt-4 text-base leading-[1.7] text-body sm:text-lg">
+            {post.excerpt}
+          </p>
+
+          <div class="mt-5 flex flex-wrap items-center gap-3 text-xs font-semibold text-body">
+            <span class="inline-flex items-center gap-2 rounded-full border border-line bg-white px-3.5 py-1.5 text-navy">
+              <img
+                src={withBase('/logo-amc.webp')}
+                alt="Logo Al Muthi Creative"
+                width="20"
+                height="20"
+                class="h-5 w-5 rounded-md object-cover"
+              />
+              <span>Tim Editorial Al Muthi Creative · Diverifikasi Adrian Ali Muthi</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <figure class="m-0 overflow-hidden rounded-card border border-line bg-bg-alt shadow-[0_14px_36px_rgba(2,132,199,0.1)]">
+            <img
+              src={withBase(post.coverImage)}
+              alt={post.coverImageAlt}
+              width="1280"
+              height="800"
+              fetchpriority="high"
+              class="aspect-[16/10] h-auto w-full object-cover"
+            />
+          </figure>
+        </div>
+      </div>
+
+      <!-- AI-Ready Direct Answer Summary Box (Featured Snippet & GEO Box) -->
+      <section
+        aria-label="Ringkasan Jawaban Cepat"
+        class="mt-8 rounded-card border border-[#7DD3FC] bg-bg-alt p-5 shadow-sm sm:p-7"
+      >
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-sky font-display text-xs font-extrabold text-[#082F49]">
+            ✓
+          </span>
+          <p class="m-0 font-display text-xs font-extrabold uppercase tracking-[0.16em] text-sky-ink">
+            RINGKASAN JAWABAN CEPAT (UPDATE DESEMBER 2026)
+          </p>
+        </div>
+
+        <p class="m-0 mt-3 text-sm font-medium leading-[1.78] text-ink sm:text-base">
+          {post.quickAnswer}
+        </p>
+
+        <dl class="m-0 mt-5 grid grid-cols-1 gap-3 border-t border-line pt-4 sm:grid-cols-2 lg:grid-cols-4">
+          {
+            post.quickFacts.map((fact) => (
+              <div class="rounded-2xl border border-line bg-white px-3.5 py-3">
+                <dt class="m-0 font-display text-[11px] font-extrabold uppercase tracking-[0.1em] text-sky-ink">
+                  {fact.label}
+                </dt>
+                <dd class="m-0 mt-1 text-xs font-bold leading-snug text-navy sm:text-sm">
+                  {fact.value}
+                </dd>
+              </div>
+            ))
+          }
+        </dl>
+      </section>
+    </div>
+  </section>
+
+  <!-- Two-Column Editorial Content & Sticky Sidebar -->
+  <section class="bg-bg py-8 md:py-12">
+    <div class="mx-auto grid max-w-amc grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12">
+      <!-- Main Article Body -->
+      <article class="min-w-0 lg:col-span-8">
+        <!-- Mobile Table of Contents -->
+        <details class="mb-7 rounded-2xl border border-line bg-bg-alt p-4 lg:hidden">
+          <summary class="font-display text-sm font-extrabold text-navy">
+            Daftar Isi Panduan ({post.sections.length + 2} Bagian)
+          </summary>
+          <ol class="m-0 mt-3 space-y-2 pl-5 text-sm font-medium text-sky-ink">
+            {
+              post.sections.map((sec) => (
+                <li>
+                  <a href={`#${sec.id}`} class="text-sky-ink no-underline hover:underline">
+                    {sec.heading}
+                  </a>
+                </li>
+              ))
+            }
+            <li>
+              <a href="#faq-artikel" class="text-sky-ink no-underline hover:underline">
+                Pertanyaan yang Sering Ditanyakan (FAQ)
+              </a>
+            </li>
+            <li>
+              <a href="#order-sekarang-cta" class="text-sky-ink no-underline hover:underline">
+                Cara Beli Resmi via amc.web.id/order &amp; Bot WA
+              </a>
+            </li>
+          </ol>
+        </details>
+
+        <!-- Dynamic Rich Sections -->
+        <div class="space-y-10">
+          {
+            post.sections.map((sec) => (
+              <section id={sec.id} class="scroll-mt-28">
+                <h2 class="m-0 font-display text-2xl font-extrabold leading-[1.2] tracking-[-0.02em] text-navy sm:text-[1.7rem]">
+                  {sec.heading}
+                </h2>
+
+                <div class="mt-4 space-y-4">
+                  {sec.paragraphs.map((para) => (
+                    <p class="m-0 text-base leading-[1.82] text-body">{para}</p>
+                  ))}
+                </div>
+
+                {sec.bullets && sec.bullets.length > 0 && (
+                  <ul class="m-0 mt-5 space-y-2.5 rounded-2xl border border-line bg-bg-alt/65 p-5 pl-6 text-sm leading-[1.7] text-ink sm:text-base">
+                    {sec.bullets.map((bullet) => (
+                      <li class="pl-1 font-medium marker:text-sky-ink">{bullet}</li>
+                    ))}
+                  </ul>
+                )}
+
+                {sec.table && (
+                  <div class="mt-6 overflow-x-auto rounded-2xl border border-line bg-white shadow-sm">
+                    <table class="w-full min-w-[520px] border-collapse text-left text-sm">
+                      <caption class="border-b border-line bg-bg-alt px-4 py-3 text-left font-display text-xs font-extrabold uppercase tracking-[0.12em] text-sky-ink">
+                        {sec.table.caption}
+                      </caption>
+                      <thead>
+                        <tr class="border-b border-line bg-white">
+                          {sec.table.headers.map((head) => (
+                            <th class="px-4 py-3 font-display text-xs font-extrabold uppercase tracking-[0.06em] text-navy">
+                              {head}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody class="divide-y divide-line/60">
+                        {sec.table.rows.map((row) => (
+                          <tr class="hover:bg-bg-alt/40">
+                            {row.map((cell, cIdx) => (
+                              <td
+                                class={`px-4 py-3 leading-relaxed ${
+                                  cIdx === 0 ? 'font-display font-bold text-navy' : 'text-body'
+                                }`}
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+
+                {sec.callout && (
+                  <div class="mt-5 rounded-2xl border-l-4 border-sky-deep bg-bg-alt px-5 py-4">
+                    <p class="m-0 font-display text-sm font-extrabold text-navy">
+                      {sec.callout.title}
+                    </p>
+                    <p class="m-0 mt-1.5 text-sm leading-[1.7] text-body">
+                      {sec.callout.body}
+                    </p>
+                  </div>
+                )}
+              </section>
+            ))
+          }
+        </div>
+
+        <!-- Related Product Internal Link Box -->
+        {relatedProduct && (
+          <div class="mt-10 flex flex-col gap-4 rounded-card border border-line bg-bg-alt p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+            <div class="flex items-center gap-4">
+              <span class="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-line bg-white p-2 shadow-sm">
+                <img
+                  src={withBase(relatedProduct.logo)}
+                  alt={`Logo ${relatedProduct.name}`}
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  class="h-full w-full object-contain"
+                />
+              </span>
+              <div>
+                <p class="m-0 font-display text-[11px] font-extrabold uppercase tracking-[0.14em] text-sky-ink">
+                  HALAMAN PRODUK RESMI AMC
+                </p>
+                <p class="m-0 mt-0.5 font-display text-lg font-extrabold text-navy">
+                  {relatedProduct.name}
+                  {relatedProduct.price !== null && (
+                    <span class="ml-2 text-sm font-bold text-sky-ink tabular-nums">
+                      ({formatRupiah(relatedProduct.price)} / {relatedProduct.duration})
+                    </span>
+                  )}
+                </p>
+                <p class="m-0 mt-1 text-xs leading-relaxed text-body sm:text-sm">
+                  {relatedProduct.tagline}
+                </p>
+              </div>
+            </div>
+
+            <a
+              href={withBase(`/produk/${relatedProduct.slug}/`)}
+              data-page-link
+              class="amc-btn-ghost shrink-0 !min-h-[44px] !px-5 !py-2.5 !text-sm"
+            >
+              Lihat Detail Produk →
+            </a>
+          </div>
+        )}
+
+        <!-- FAQ Section (Mirrored 1:1 in FAQPage JSON-LD) -->
+        {post.faqs.length > 0 && (
+          <section id="faq-artikel" class="mt-12 scroll-mt-28" aria-labelledby="article-faq-heading">
+            <p class="eyebrow-label mb-1.5">TANYA JAWAB CEPAT</p>
+            <h2
+              id="article-faq-heading"
+              class="m-0 font-display text-2xl font-extrabold tracking-[-0.02em] text-navy"
+            >
+              Pertanyaan yang Sering Ditanyakan
+            </h2>
+
+            <div class="mt-5 space-y-3">
+              {
+                post.faqs.map((faq, idx) => (
+                  <details
+                    open={idx === 0}
+                    class="group rounded-2xl border border-line bg-white p-5 transition-colors open:border-sky-deep open:bg-bg-alt/50"
+                  >
+                    <summary class="flex list-none items-center justify-between gap-4 font-display text-base font-extrabold text-navy">
+                      <span>{faq.q}</span>
+                      <span
+                        aria-hidden="true"
+                        class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-bg-alt text-sky-ink transition-transform group-open:rotate-45"
+                      >
+                        +
+                      </span>
+                    </summary>
+                    <p class="m-0 mt-3 text-sm leading-[1.75] text-body sm:text-base">
+                      {faq.a}
+                    </p>
+                  </details>
+                ))
+              }
+            </div>
+          </section>
+        )}
+
+        <!-- Mandatory End-of-Article Purchase CTA (amc.web.id/order & wa.me/27748304118) -->
+        <div class="mt-12">
+          <BlogCtaBox
+            summary={post.closingSummary}
+            botKeyword={post.botKeyword}
+            botCommandHint={post.botCommandHint}
+          />
+        </div>
+
+        <!-- Prev / Next Navigation -->
+        <nav
+          aria-label="Navigasi artikel sebelumnya dan berikutnya"
+          class="mt-10 grid grid-cols-1 gap-4 border-t border-line pt-8 sm:grid-cols-2"
+        >
+          {prev ? (
+            <a
+              href={withBase(`/blogs/${prev.slug}/`)}
+              data-page-link
+              class="group rounded-2xl border border-line bg-white p-4 text-ink no-underline transition-all hover:border-sky-deep hover:bg-bg-alt"
+            >
+              <span class="block font-display text-[11px] font-extrabold uppercase tracking-[0.14em] text-sky-ink">
+                ← Artikel Sebelumnya
+              </span>
+              <span class="mt-1.5 block font-display text-sm font-extrabold leading-snug text-navy group-hover:text-sky-ink">
+                {prev.title}
+              </span>
+            </a>
+          ) : (
+            <div></div>
+          )}
+
+          {next && (
+            <a
+              href={withBase(`/blogs/${next.slug}/`)}
+              data-page-link
+              class="group rounded-2xl border border-line bg-white p-4 text-left text-ink no-underline transition-all hover:border-sky-deep hover:bg-bg-alt sm:text-right"
+            >
+              <span class="block font-display text-[11px] font-extrabold uppercase tracking-[0.14em] text-sky-ink">
+                Artikel Berikutnya →
+              </span>
+              <span class="mt-1.5 block font-display text-sm font-extrabold leading-snug text-navy group-hover:text-sky-ink">
+                {next.title}
+              </span>
+            </a>
+          )}
+        </nav>
+      </article>
+
+      <!-- Right Sticky Sidebar (Desktop) -->
+      <aside class="space-y-6 lg:col-span-4">
+        <div class="sticky top-28 space-y-6">
+          <!-- Table of Contents -->
+          <div class="hidden rounded-card border border-line bg-white p-6 shadow-sm lg:block">
+            <p class="m-0 font-display text-xs font-extrabold uppercase tracking-[0.16em] text-sky-ink">
+              DAFTAR ISI PANDUAN
+            </p>
+            <ol class="m-0 mt-4 space-y-2.5 pl-4 text-sm font-semibold text-body">
+              {
+                post.sections.map((sec) => (
+                  <li>
+                    <a
+                      href={`#${sec.id}`}
+                      class="text-body no-underline transition-colors hover:text-sky-ink"
+                    >
+                      {sec.heading}
+                    </a>
+                  </li>
+                ))
+              }
+              <li>
+                <a href="#faq-artikel" class="text-body no-underline transition-colors hover:text-sky-ink">
+                  Pertanyaan Umum (FAQ)
+                </a>
+              </li>
+              <li>
+                <a href="#order-sekarang-cta" class="font-bold text-sky-ink no-underline hover:underline">
+                  Order via Website / Bot WA
+                </a>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Compact Sticky Order Card -->
+          <div class="rounded-card border border-[#7DD3FC] bg-bg-alt p-6 shadow-sm">
+            <div class="flex items-center gap-3">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-line bg-white p-1.5">
+                <img
+                  src={withBase(post.serviceLogo)}
+                  alt={`Logo ${post.categoryLabel}`}
+                  width="44"
+                  height="44"
+                  class="h-full w-full object-contain"
+                />
+              </span>
+              <div>
+                <p class="m-0 font-display text-[11px] font-extrabold uppercase tracking-[0.14em] text-sky-ink">
+                  ORDER OTOMATIS 24 JAM
+                </p>
+                <p class="m-0 font-display text-base font-extrabold text-navy">
+                  Al Muthi Creative
+                </p>
+              </div>
+            </div>
+
+            <p class="m-0 mt-3 text-xs leading-relaxed text-body sm:text-sm">
+              Proses kilat bayar QRIS tanpa kartu kredit, bergaransi penuh, dan didukung 1.266 ulasan terverifikasi (4.8/5).
+            </p>
+
+            <div class="mt-4 flex flex-col gap-2.5">
+              <a
+                href={AMC_ORDER_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="amc-btn-primary w-full !min-h-[46px] !px-4 !py-2.5 !text-sm"
+              >
+                <ActionIcon name="shop" size={17} />
+                <span>Beli di amc.web.id/order</span>
+              </a>
+
+              <a
+                href={waBotUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="amc-btn-wa w-full !min-h-[46px] !px-4 !py-2.5 !text-sm"
+              >
+                <ActionIcon name="bot" size={17} />
+                <span>Bot WA wa.me/27748304118</span>
+              </a>
+            </div>
+
+            <p class="m-0 mt-3 text-center text-[11px] font-semibold text-body">
+              Tips Bot WA: ketik <code class="rounded bg-white px-1.5 py-0.5 font-mono text-navy">{post.botCommandHint}</code> untuk cek harga live.
+            </p>
+          </div>
+
+          <!-- AI & Google Search Topic Coverage -->
+          <div class="rounded-card border border-line bg-white p-5 shadow-sm">
+            <p class="m-0 font-display text-[11px] font-extrabold uppercase tracking-[0.16em] text-sky-ink">
+              TOPIK YANG DIBAHAS
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              {[post.primaryKeyword, ...post.secondaryKeywords].map((kw) => (
+                <span class="rounded-full border border-line bg-bg-alt px-2.5 py-1 text-[11px] font-semibold text-navy">
+                  {kw}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Related Articles Silo -->
+  <section class="border-t border-line bg-bg-alt/55 py-14 md:py-20" aria-labelledby="related-blogs-heading">
+    <div class="mx-auto max-w-amc px-4 sm:px-6">
+      <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="eyebrow-label mb-1.5">BACA JUGA</p>
+          <h2
+            id="related-blogs-heading"
+            class="m-0 font-display text-2xl font-extrabold tracking-[-0.02em] text-navy sm:text-3xl"
+          >
+            Panduan Terkait dari Al Muthi Creative
+          </h2>
+        </div>
+        <a
+          href={withBase('/blogs/')}
+          data-page-link
+          class="inline-flex min-h-[44px] items-center font-display text-sm font-extrabold text-sky-ink no-underline hover:underline"
+        >
+          Semua 56+ Artikel Blog →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
+        {relatedPosts.map((rel) => <BlogCard post={rel} compact={true} />)}
+      </div>
+    </div>
+  </section>
+
+  <FooterSection />
+</BaseLayout>
