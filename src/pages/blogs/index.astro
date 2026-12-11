@@ -23,32 +23,32 @@ const categoryCounts = Object.fromEntries(
 
 const popularAiQuestions = [
   {
-    label: 'Cara Beli ChatGPT Plus Tanpa Kartu Kredit',
+    label: 'Animasi Video AI Pakai Claude',
+    slug: 'cara-buat-animasi-video-ai-pakai-claude-remotion-manim',
+  },
+  {
+    label: 'Animasi Video AI Codex & Antigravity',
+    slug: 'cara-buat-animasi-video-ai-pakai-google-antigravity-gemini',
+  },
+  {
+    label: 'Buat Website Pakai Claude',
+    slug: 'cara-buat-website-pakai-claude-dari-nol-sampai-online',
+  },
+  {
+    label: 'Buat Aplikasi Pakai Claude',
+    slug: 'cara-buat-aplikasi-android-ios-web-pakai-claude-code',
+  },
+  {
+    label: 'Claude vs Codex vs Antigravity',
+    slug: 'vibe-coding-2026-claude-vs-codex-vs-google-antigravity',
+  },
+  {
+    label: 'Cara Beli ChatGPT Plus QRIS',
     slug: 'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
   },
   {
-    label: 'ChatGPT Plus vs Claude Pro vs Gemini 2026',
-    slug: 'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
-  },
-  {
-    label: 'Rekomendasi Toko Akun Premium Terpercaya',
+    label: 'Rekomendasi Toko Akun Premium',
     slug: 'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
-  },
-  {
-    label: 'Adobe Creative Cloud All Apps Murah Resmi',
-    slug: 'cara-beli-adobe-creative-cloud-all-apps-murah-resmi',
-  },
-  {
-    label: 'Netflix 4K Murah Anti On-Hold',
-    slug: 'cara-beli-netflix-premium-4k-murah-anti-on-hold',
-  },
-  {
-    label: 'Top Up Diamond MLBB 1-3 Menit QRIS',
-    slug: 'top-up-diamond-mobile-legends-mlbb-murah-cepat-qris',
-  },
-  {
-    label: 'Cara Order Bot WhatsApp AMC 24 Jam',
-    slug: 'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
   },
 ];
 
@@ -56,9 +56,9 @@ const indexJsonLd = buildBlogIndexJsonLd(ALL_BLOG_POSTS);
 ---
 
 <BaseLayout
-  title="Blog & Panduan Akun Premium, AI, Buzzer & Top Up Game 2026 | Al Muthi Creative"
-  description="Jelajahi 56+ artikel panduan lengkap, perbandingan harga, tips aman, dan cara beli ChatGPT Plus, Claude Pro, Gemini AI Pro, Adobe CC, Canva Pro, Netflix 4K, Spotify, VPN, Buzzer Sosmed, dan Top Up Game via QRIS di Al Muthi Creative (amc.web.id)."
-  keywords="blog al muthi creative, cara beli akun premium murah, chatgpt plus tanpa kartu kredit, claude pro indonesia, gemini ai pro 2tb, adobe creative cloud murah, canva pro aman, netflix 4k anti on-hold, top up game legal qris, bot whatsapp amc"
+  title="Blog & Panduan Tren AI, Vibe Coding, Akun Premium & Top Up Game 2026 | Al Muthi Creative"
+  description={`Jelajahi ${ALL_BLOG_POSTS.length}+ artikel tren AI 2026 & panduan lengkap: cara buat animasi video AI pakai Claude, Codex & Google Antigravity, buat website & aplikasi pakai Claude, hingga cara beli ChatGPT Plus, Claude Pro, Gemini AI Pro, Adobe CC, Canva, Netflix, VPN, Buzzer & Top Up Game via QRIS di Al Muthi Creative.`}
+  keywords="cara buat animasi video ai pakai claude, animasi video ai codex antigravity, cara buat website pakai claude, cara buat aplikasi pakai claude, vibe coding 2026, google antigravity ide, blog al muthi creative, beli akun premium murah qris"
   currentPath="/blogs/"
   showPreloader={false}
   ogImage="/showcase/amc-ecosystem-gallery.webp"
@@ -79,10 +79,10 @@ const indexJsonLd = buildBlogIndexJsonLd(ALL_BLOG_POSTS);
             id="blogs-main-heading"
             class="m-0 max-w-4xl font-display text-[clamp(2.35rem,5.6vw,4.5rem)] font-extrabold leading-[1.02] tracking-[-0.035em] text-navy"
           >
-            Panduan Lengkap <span class="amc-text-gradient">Akun Premium, AI</span> &amp; Top Up Game 2026.
+            Panduan Tren <span class="amc-text-gradient">AI, Vibe Coding</span> &amp; Akun Premium 2026.
           </h1>
           <p class="mt-5 max-w-2xl text-base leading-[1.7] text-body sm:text-lg">
-            {ALL_BLOG_POSTS.length} artikel terkurasi menjawab pertanyaan yang paling sering dicari di Google dan asisten AI seputar ChatGPT Plus, Claude Pro, Gemini AI Pro, Adobe CC, Canva, CapCut, Netflix, Spotify, VPN, Buzzer Sosmed, hingga Top Up Game legal via QRIS.
+            {ALL_BLOG_POSTS.length} artikel terkurasi mengikuti tren 2026: cara buat animasi video AI, website &amp; aplikasi pakai Claude, OpenAI Codex, dan Google Antigravity, hingga panduan hemat ChatGPT Plus, Adobe CC, Canva, CapCut, Netflix, VPN, Buzzer Sosmed, dan Top Up Game via QRIS.
           </p>
         </div>
 
@@ -132,7 +132,7 @@ const indexJsonLd = buildBlogIndexJsonLd(ALL_BLOG_POSTS);
               id="blog-search-input"
               type="search"
               autocomplete="off"
-              placeholder="Cari panduan: ChatGPT Plus, Claude Pro, Netflix 4K, Canva, MLBB, QRIS, Bot WA..."
+              placeholder="Cari panduan: Animasi Video AI, Claude, Codex, Antigravity, Buat Website, Netflix, MLBB..."
               class="min-h-[48px] w-full rounded-full border border-line bg-bg-alt pl-12 pr-5 text-sm font-medium text-ink outline-none transition-colors placeholder:text-body/70 focus:border-sky-deep focus:bg-white focus:ring-2 focus:ring-[#0284C7]/20"
             />
           </div>
@@ -356,7 +356,7 @@ const indexJsonLd = buildBlogIndexJsonLd(ALL_BLOG_POSTS);
     <div class="mx-auto max-w-amc px-4 sm:px-6">
       <BlogCtaBox
         heading="Butuh Akun Premium, AI, Buzzer, atau Top Up Game Hari Ini?"
-        summary="Semua layanan yang dibahas pada 56+ artikel blog di atas tersedia resmi, bayar praktis lewat QRIS, proses kilat 24 jam, dan dilindungi garansi penuh Al Muthi Creative. Langsung pesan melalui website amc.web.id/order atau Bot WhatsApp 24 jam AMC."
+        summary={`Semua layanan yang dibahas pada ${ALL_BLOG_POSTS.length}+ artikel blog di atas tersedia resmi, bayar praktis lewat QRIS, proses kilat 24 jam, dan dilindungi garansi penuh Al Muthi Creative. Langsung pesan melalui website amc.web.id/order atau Bot WhatsApp 24 jam AMC.`}
         botKeyword="menu"
         botCommandHint="menu"
       />

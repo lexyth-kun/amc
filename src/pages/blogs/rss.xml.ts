@@ -36,9 +36,9 @@ export const GET: APIRoute = () => {
   const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Blog Al Muthi Creative (AMC) - Panduan Akun Premium, AI &amp; Top Up Game</title>
+    <title>Blog Al Muthi Creative (AMC) - Tren AI, Vibe Coding, Akun Premium &amp; Top Up Game</title>
     <link>${AMC_SITE_URL}/blogs/</link>
-    <description>56+ panduan lengkap seputar cara beli ChatGPT Plus, Claude Pro, Gemini AI Pro, Adobe CC, Canva Pro, CapCut Pro, Netflix 4K, Spotify, VPN, Buzzer Sosmed &amp; Top Up Game legal via QRIS di Al Muthi Creative.</description>
+    <description>${posts.length}+ panduan lengkap 2026: cara buat animasi video AI, website &amp; aplikasi pakai Claude, Codex dan Google Antigravity, serta cara beli ChatGPT Plus, Claude Pro, Gemini AI Pro, Adobe CC, Canva, CapCut, Netflix, Spotify, VPN, Buzzer &amp; Top Up Game via QRIS.</description>
     <language>id-ID</language>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>
     <atom:link href="${AMC_SITE_URL}/blogs/rss.xml" rel="self" type="application/rss+xml" />

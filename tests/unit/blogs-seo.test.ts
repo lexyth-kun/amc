@@ -28,10 +28,22 @@ function collectStrings(value: unknown): string[] {
   return [];
 }
 
-describe('AMC SEO & AI-Search Blog System (56+ Articles)', () => {
-  it('contains more than 50 unique SEO blog articles spanning all 7 topic clusters', () => {
-    expect(ALL_BLOG_POSTS.length).toBeGreaterThanOrEqual(55);
-    expect(BLOG_CATEGORIES).toHaveLength(7);
+describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
+  it('contains 68+ unique SEO blog articles spanning all 8 topic clusters including trending Claude, Codex & Antigravity guides', () => {
+    expect(ALL_BLOG_POSTS.length).toBeGreaterThanOrEqual(68);
+    expect(BLOG_CATEGORIES).toHaveLength(8);
+
+    const requiredTrendingSlugs = [
+      'cara-buat-animasi-video-ai-pakai-claude-remotion-manim',
+      'cara-buat-animasi-video-ai-pakai-codex-dan-chatgpt-plus',
+      'cara-buat-animasi-video-ai-pakai-google-antigravity-gemini',
+      'cara-buat-website-pakai-claude-dari-nol-sampai-online',
+      'cara-buat-aplikasi-android-ios-web-pakai-claude-code',
+      'vibe-coding-2026-claude-vs-codex-vs-google-antigravity',
+    ];
+    for (const reqSlug of requiredTrendingSlugs) {
+      expect(getBlogBySlug(reqSlug), `Missing trending article: ${reqSlug}`).toBeDefined();
+    }
 
     const slugSet = new Set<string>();
     for (const post of ALL_BLOG_POSTS) {

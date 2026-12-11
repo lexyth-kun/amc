@@ -7,6 +7,13 @@ export const AMC_WA_CS_URL = 'https://wa.me/6285117120101';
 
 export const BLOG_CATEGORIES: BlogCategoryMeta[] = [
   {
+    id: 'tren-ai-vibe-coding',
+    label: 'Tren AI & Vibe Coding',
+    shortLabel: 'Tren AI & Coding',
+    description: 'Tutorial viral 2026: buat animasi video AI, website, aplikasi, dan bot otomatis pakai Claude, OpenAI Codex & Google Antigravity.',
+    icon: '/logos/claude.svg',
+  },
+  {
     id: 'ai-produktivitas',
     label: 'AI & Produktivitas',
     shortLabel: 'AI & Produktivitas',
@@ -80,9 +87,9 @@ export function buildBlogIndexJsonLd(posts: BlogPost[]): Record<string, unknown>
       '@type': 'CollectionPage',
       '@id': `${blogUrl}#webpage`,
       url: blogUrl,
-      name: 'Blog Al Muthi Creative (AMC): Panduan Akun Premium, AI, Buzzer & Top Up Game 2026',
+      name: 'Blog Al Muthi Creative (AMC): Panduan Tren AI, Vibe Coding, Akun Premium & Top Up Game 2026',
       description:
-        'Kumpulan 56+ artikel panduan lengkap, perbandingan harga, tips aman, dan cara beli akun premium AI, desain, streaming, VPN, buzzer sosmed, serta top up game murah di Al Muthi Creative (amc.web.id).',
+        `Kumpulan ${posts.length}+ artikel tren AI 2026 (animasi video AI, website & aplikasi pakai Claude, Codex, Google Antigravity) serta panduan lengkap akun premium AI, desain, streaming, VPN, buzzer sosmed, dan top up game murah di Al Muthi Creative (amc.web.id).`,
       inLanguage: 'id-ID',
       isPartOf: {
         '@type': 'WebSite',

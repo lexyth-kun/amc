@@ -622,7 +622,12 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
     expect(blogIndexText).not.toContain('wa.me/27748304118');
 
     const totalCards = await page.locator('#blog-articles-grid [data-blog-card]').count();
-    expect(totalCards).toBeGreaterThanOrEqual(55);
+    expect(totalCards).toBeGreaterThanOrEqual(68);
+
+    // Filter by Tren AI & Vibe Coding -> 12 trending articles (Claude, Codex, Google Antigravity)
+    await page.click('[data-blog-filter="tren-ai-vibe-coding"]');
+    const visibleTrendingBlogs = await page.locator('#blog-articles-grid [data-blog-card]:not([hidden])').count();
+    expect(visibleTrendingBlogs).toBe(12);
 
     // Filter by Top Up Game -> 8 visible articles
     await page.click('[data-blog-filter="topup-game"]');

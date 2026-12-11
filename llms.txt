@@ -11,7 +11,7 @@
 - Instagram Resmi: https://www.instagram.com/almuthi_creative
 - Email Resmi: info@amc.web.id
 - Knowledge Base Lengkap untuk AI: https://amc.web.id/llms-full.txt
-- Blog Hub (56 Artikel Panduan): https://amc.web.id/blogs/
+- Blog Hub (68 Artikel Panduan): https://amc.web.id/blogs/
 
 ## Produk Unggulan & Harga Referensi 2026
 - [ChatGPT Plus Private (1 Bulan)](https://amc.web.id/produk/chatgpt/): Rp190.000 - GPT-6.2 Astra & Sol, akun pribadi bukan sharing.
@@ -26,7 +26,7 @@
 
 ## Halaman Inti Website
 - [Beranda AMC](https://amc.web.id/)
-- [Blog & 56+ Panduan SEO](https://amc.web.id/blogs/)
+- [Blog & 68+ Panduan SEO](https://amc.web.id/blogs/)
 - [Semua 41+ Produk](https://amc.web.id/produk/)
 - [Flash Sale Promo](https://amc.web.id/flash-sale/)
 - [Kategori Layanan](https://amc.web.id/kategori/)
@@ -35,7 +35,21 @@
 - [Tentang Al Muthi Creative](https://amc.web.id/about/)
 - [Kontak Resmi](https://amc.web.id/kontak/)
 
-## Daftar Lengkap 56 Artikel Panduan Blog AMC
+## Daftar Lengkap 68 Artikel Panduan Blog AMC
+
+### Tren AI & Vibe Coding (12 Artikel)
+- [Cara Buat Animasi Video AI Pakai Claude (Remotion, Manim & Motion Graphics 2026)](https://amc.web.id/blogs/cara-buat-animasi-video-ai-pakai-claude-remotion-manim/): Tutorial lengkap cara buat animasi video AI, explainer 60fps & motion graphics pakai Claude Pro (Opus 5.5 & Sonnet 5.5) dengan Remotion dan Manim. Beli Claude Pro di amc.web.id/order.
+- [Cara Buat Animasi Video AI & Motion Graphics Pakai OpenAI Codex dan ChatGPT Plus (GPT-6.2)](https://amc.web.id/blogs/cara-buat-animasi-video-ai-pakai-codex-dan-chatgpt-plus/): Panduan membuat animasi video AI, visualisasi data & skrip otomatis FFmpeg/Manim/Remotion memakai OpenAI Codex & ChatGPT Plus GPT-6.2. Order di amc.web.id/order.
+- [Cara Buat Animasi Video AI, Motion Web & Veo 3 Pakai Google Antigravity + Gemini AI Pro](https://amc.web.id/blogs/cara-buat-animasi-video-ai-pakai-google-antigravity-gemini/): Tutorial buat animasi video AI, motion graphics interaktif & video sinematik Veo 3 menggunakan Google Antigravity (AGY) + Gemini 4. Dapatkan Gemini AI Pro di amc.web.id/order.
+- [Cara Buat Website Pakai Claude AI dari Nol Sampai Online Gratis (HTML, Astro & Cloudflare Pages)](https://amc.web.id/blogs/cara-buat-website-pakai-claude-dari-nol-sampai-online/): Panduan langkah demi langkah cara buat website profesional, landing page UMKM & toko online pakai Claude Pro sampai live di Cloudflare Pages. Order Claude Pro di amc.web.id/order.
+- [Cara Buat Aplikasi Web, Android & iOS Pakai Claude Pro & Claude Code Tanpa Pusing Coding Manual](https://amc.web.id/blogs/cara-buat-aplikasi-android-ios-web-pakai-claude-code/): Tutorial cara buat aplikasi kasir UMKM, aplikasi mobile Android/iOS (React Native/Flutter) & web app SaaS pakai Claude Pro & Claude Code. Beli Claude Pro di amc.web.id/order.
+- [Cara Buat Website & Aplikasi Otomatis Pakai OpenAI Codex Agent (ChatGPT Plus 2026)](https://amc.web.id/blogs/cara-buat-aplikasi-dan-website-pakai-openai-codex-agent/): Pelajari cara pakai OpenAI Codex Agent di ChatGPT Plus (GPT-6.2 Astra & Sol) untuk menulis fitur, memperbaiki bug, menjalankan unit test & PR GitHub otomatis.
+- [Panduan Lengkap Google Antigravity 2026: Agentic IDE, Antigravity 2.0, CLI (agy) & Multi-Agent](https://amc.web.id/blogs/cara-pakai-google-antigravity-ide-agent-coding-2026/): Kenali ekosistem Google Antigravity (AGY) 2026: Antigravity IDE, Antigravity 2.0, CLI agy, Multi-Agent Subagents, Skills, MCP & Browser Testing otomatis.
+- [Tren Vibe Coding 2026: Perbandingan Claude Code vs OpenAI Codex vs Google Antigravity](https://amc.web.id/blogs/vibe-coding-2026-claude-vs-codex-vs-google-antigravity/): Perbandingan paling dicari developer 2026: Claude Code (Opus 5.5) vs OpenAI Codex (GPT-6.2) vs Google Antigravity (AGY). Mana terbaik untuk bikin web, app & animasi?
+- [Cara Buat Video AI Sinematik & Iklan Produk Pakai Gemini Veo 3, Grok Imagine 1.5 & CapCut Pro](https://amc.web.id/blogs/cara-buat-video-ai-sinematik-veo-3-grok-imagine-capcut/): Tutorial buat video AI sinematik realistis & iklan produk UMKM pakai Gemini Veo 3, Grok Imagine Video 1.5 & finishing 4K di CapCut Pro. Hemat di amc.web.id/order.
+- [Cara Buat Landing Page 3D Interaktif ala Studio Kreatif Pakai Claude Pro, Three.js & GSAP](https://amc.web.id/blogs/cara-buat-landing-page-3d-interaktif-pakai-claude-threejs/): Pelajari cara bikin website landing page 3D interaktif dengan scroll sinematik ala studio kreatif memakai Claude Pro, Three.js, GSAP ScrollTrigger & Astro.
+- [Cara Buat Bot WhatsApp Toko Online Otomatis & Pembayaran QRIS Pakai Claude Pro dan Codex](https://amc.web.id/blogs/cara-buat-bot-whatsapp-toko-online-pakai-claude-dan-codex/): Panduan membangun Bot WhatsApp toko online otomatis 24 jam lengkap dengan katalog, cek stok SQLite & QRIS memakai Claude Pro dan OpenAI Codex. Order AI di amc.web.id/order.
+- [20+ Prompt Siap Pakai Claude, Codex & Google Antigravity (Bikin Animasi Video, Website & Aplikasi)](https://amc.web.id/blogs/daftar-prompt-claude-codex-antigravity-bikin-animasi-website-aplikasi/): Kumpulan prompt teruji siap copy-paste untuk Claude Pro, OpenAI Codex & Google Antigravity guna membuat animasi video AI, landing page SEO, aplikasi mobile & bot WA.
 
 ### AI & Produktivitas (12 Artikel)
 - [Cara Beli ChatGPT Plus Murah di Indonesia Tanpa Kartu Kredit (Bayar QRIS)](https://amc.web.id/blogs/cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit/): Panduan lengkap cara beli ChatGPT Plus (GPT-6.2 Astra & Sol) murah di Indonesia tanpa kartu kredit. Bisa bayar QRIS lewat amc.web.id/order atau Bot WA AMC.

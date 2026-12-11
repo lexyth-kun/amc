@@ -1,4 +1,5 @@
 import type { BlogCategoryId, BlogPost } from '@/types/blog';
+import { TRENDING_AI_VIBE_CODING_POSTS } from './trending-ai-vibe-coding';
 import { AI_PRODUCTIVITY_POSTS } from './ai-productivity';
 import { DESIGN_EDITING_POSTS } from './design-editing';
 import { STREAMING_MUSIC_POSTS } from './streaming-music';
@@ -10,6 +11,7 @@ import { GUIDES_AMC_POSTS } from './guides-amc';
 export { BLOG_CATEGORIES } from '@/utils/blog-seo';
 
 export const ALL_BLOG_POSTS: BlogPost[] = [
+  ...TRENDING_AI_VIBE_CODING_POSTS,
   ...AI_PRODUCTIVITY_POSTS,
   ...DESIGN_EDITING_POSTS,
   ...STREAMING_MUSIC_POSTS,

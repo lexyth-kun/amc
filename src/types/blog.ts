@@ -1,4 +1,5 @@
 export type BlogCategoryId =
+  | 'tren-ai-vibe-coding'
   | 'ai-produktivitas'
   | 'desain-editing'
   | 'streaming-musik'
