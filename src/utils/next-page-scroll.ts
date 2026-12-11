@@ -57,11 +57,11 @@ export function resolveFooterNextPage(
 
   if (normalized === '/about') {
     return {
-      href: 'https://order.amc.web.id',
-      title: 'order.amc.web.id',
+      href: 'https://amc.web.id/order',
+      title: 'amc.web.id/order',
       eyebrow: 'TERUS SCROLL UNTUK MULAI ORDER',
       nextLabel: 'Menuju Web Shop Resmi',
-      hint: 'Scroll terus ke bawah atau klik untuk langsung order di order.amc.web.id.',
+      hint: 'Scroll terus ke bawah atau klik untuk langsung order di amc.web.id/order.',
       external: true,
     };
   }

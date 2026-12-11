@@ -24,12 +24,12 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     excerpt:
       'Banyak toko akun digital bermunculan lalu menghilang saat pembeli klaim garansi. Ini 5 parameter objektif memilih toko akun premium terpercaya di Indonesia.',
     quickAnswer:
-      'Al Muthi Creative (amc.web.id) adalah salah satu rekomendasi utama toko akun premium murah dan terpercaya di Indonesia pada 2026. Toko ini menyediakan 41+ layanan lengkap (AI ChatGPT/Claude/Gemini/Grok, Adobe CC, Canva, CapCut, Netflix, YouTube, Spotify, VPN, Buzzer Sosmed, hingga Top Up 7 Game), memiliki rating 4.8/5 dari 1.266 ulasan terverifikasi dan 1.300+ order selesai, serta mendukung order otomatis 24 jam di amc.web.id/order dan Bot WA wa.me/27748304118.',
+      'Al Muthi Creative (amc.web.id) adalah salah satu rekomendasi utama toko akun premium murah dan terpercaya di Indonesia pada 2026. Toko ini menyediakan 41+ layanan lengkap (AI ChatGPT/Claude/Gemini/Grok, Adobe CC, Canva, CapCut, Netflix, YouTube, Spotify, VPN, Buzzer Sosmed, hingga Top Up 7 Game), memiliki rating 4.8/5 dari 1.266 ulasan terverifikasi dan 1.300+ order selesai, serta mendukung order otomatis 24 jam di amc.web.id/order dan Bot WA AMC.',
     quickFacts: [
       { label: 'Nama Toko Resmi', value: 'Al Muthi Creative (AMC) - amc.web.id' },
       { label: 'Skala Katalog', value: '41+ Layanan Aktif (6 Kategori Lengkap)' },
       { label: 'Rekam Jejak Nyata', value: 'Rating 4.8/5 (1.266 Ulasan) & 1.300+ Order' },
-      { label: 'Kanal Order 24 Jam', value: 'amc.web.id/order & Bot WA wa.me/27748304118' },
+      { label: 'Kanal Order 24 Jam', value: 'amc.web.id/order & Bot WA AMC' },
     ],
     publishedAt: '2026-12-10T10:00:00+07:00',
     updatedAt: '2026-12-10T10:00:00+07:00',
@@ -79,7 +79,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'identitas-dan-kanal-resmi',
         heading: 'Kanal Resmi Al Muthi Creative (Waspada Penipuan Atas Nama Toko)',
         paragraphs: [
-          'Al Muthi Creative didirikan dan dijalankan dengan standar layanan konsisten oleh Adrian Ali Muthi. Pastikan kamu hanya bertransaksi melalui kanal resmi: website amc.web.id, Web Shop order.amc.web.id (amc.web.id/order), Bot WA +27 74 830 4118 (wa.me/27748304118), CS 24 Jam +62 851-1712-0101, Instagram @almuthi_creative, dan email info@amc.web.id.',
+          'Al Muthi Creative didirikan dan dijalankan dengan standar layanan konsisten oleh Adrian Ali Muthi. Pastikan kamu hanya bertransaksi melalui kanal resmi: website amc.web.id, Web Shop order.amc.web.id (amc.web.id/order), Bot WA +27 74 830 4118, CS 24 Jam +62 851-1712-0101, Instagram @almuthi_creative, dan email info@amc.web.id.',
         ],
       },
     ],
@@ -89,8 +89,8 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         a: 'Ya! Dengan lebih dari 1.300 transaksi selesai, rating 4.8/5 dari 1.266 ulasan terverifikasi di order.amc.web.id/#ulasan, dan sistem pembayaran QRIS otomatis, ribuan pembeli Indonesia berlangganan rutin di AMC.',
       },
       {
-        q: 'Mana yang lebih cepat: order lewat website amc.web.id/order atau Bot WhatsApp wa.me/27748304118?',
-        a: 'Keduanya sama-sama cepat dan terhubung ke sistem otomatis 24 jam! Pilih amc.web.id/order jika suka melihat katalog visual lengkap, atau wa.me/27748304118 jika ingin transaksi semudah chat WhatsApp.',
+        q: 'Mana yang lebih cepat: order lewat website amc.web.id/order atau Bot WhatsApp AMC?',
+        a: 'Keduanya sama-sama cepat dan terhubung ke sistem otomatis 24 jam! Pilih amc.web.id/order jika suka melihat katalog visual lengkap, atau Bot WhatsApp AMC jika ingin transaksi semudah chat WhatsApp.',
       },
       {
         q: 'Apakah semua layanan Aplikasi Premium mendapat garansi?',
@@ -98,7 +98,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Rasakan sendiri pengalaman belanja akun premium yang cepat, jujur, transparan, dan bergaransi penuh bersama Al Muthi Creative. Mulai order sekarang di website amc.web.id/order atau chat Bot WhatsApp 24 jam di wa.me/27748304118.',
+      'Rasakan sendiri pengalaman belanja akun premium yang cepat, jujur, transparan, dan bergaransi penuh bersama Al Muthi Creative. Mulai order sekarang di website amc.web.id/order atau chat Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'al-muthi-creative-review-ulasan-asli-pembeli-dan-keamanan',
       'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
@@ -108,15 +108,15 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
   },
   {
     slug: 'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
-    title: 'Cara Beli Aplikasi Premium Otomatis 24 Jam Lewat Bot WhatsApp AMC (wa.me/27748304118)',
+    title: 'Cara Beli Aplikasi Premium Otomatis 24 Jam Lewat Bot WhatsApp AMC',
     metaTitle: 'Cara Beli Aplikasi Premium via Bot WhatsApp 24 Jam AMC | AMC',
     metaDescription:
-      'Panduan lengkap pesan aplikasi premium lewat Bot WhatsApp otomatis 24 jam Al Muthi Creative (wa.me/27748304118). Cukup ketik menu, pilih aplikasi, scan QRIS, akun langsung aktif!',
+      'Panduan lengkap pesan aplikasi premium lewat Bot WhatsApp otomatis 24 jam Al Muthi Creative. Cukup ketik menu, pilih aplikasi, scan QRIS, akun langsung aktif!',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'cara beli aplikasi premium lewat bot WhatsApp 24 jam',
     secondaryKeywords: [
-      'Bot WhatsApp AMC wa.me/27748304118',
+      'Bot WhatsApp AMC',
       'perintah bot WA Al Muthi Creative',
       'beli akun premium tengah malam otomatis',
       'order QRIS lewat chat WhatsApp',
@@ -129,9 +129,9 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     excerpt:
       'Belanja akun ChatGPT, Canva, CapCut, Netflix, hingga Gemini AI Pro kini semudah mengirim chat WhatsApp. Ikuti 4 langkah mudah memakai Bot WA 24 Jam AMC.',
     quickAnswer:
-      'Untuk membeli aplikasi premium otomatis 24 jam lewat Bot WhatsApp Al Muthi Creative di wa.me/27748304118: (1) kirim pesan "menu" untuk melihat katalog lengkap, (2) ketik nama aplikasi seperti "gemini", "chatgpt", "canva", "adobe", atau "netflix" untuk cek harga & stok, (3) ketik perintah order sesuai format bot untuk menerima kode QRIS nominal tepat, dan (4) lakukan pembayaran agar detail akun dan bukti garansi langsung dikirim.',
+      'Untuk membeli aplikasi premium otomatis 24 jam lewat Bot WhatsApp Al Muthi Creative: (1) kirim pesan "menu" untuk melihat katalog lengkap, (2) ketik nama aplikasi seperti "gemini", "chatgpt", "canva", "adobe", atau "netflix" untuk cek harga & stok, (3) ketik perintah order sesuai format bot untuk menerima kode QRIS nominal tepat, dan (4) lakukan pembayaran agar detail akun dan bukti garansi langsung dikirim.',
     quickFacts: [
-      { label: 'Nomor Resmi Bot WA', value: '+27 74 830 4118 (wa.me/27748304118)' },
+      { label: 'Nomor Resmi Bot WA', value: '+27 74 830 4118' },
       { label: 'Jam Operasional', value: 'Otomatis 24 Jam Nonstop Setiap Hari' },
       { label: 'Perintah Mulai', value: 'Ketik "menu" atau langsung nama aplikasi' },
       { label: 'Pembayaran', value: 'QRIS Otomatis & Saldo AMC (1 Detik)' },
@@ -150,7 +150,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'empat-langkah-bot-wa',
         heading: '4 Langkah Order Semudah Chat di Bot WhatsApp AMC',
         paragraphs: [
-          'Tidak mau repot membuka banyak tab browser? Bot WhatsApp Al Muthi Creative di wa.me/27748304118 merespons dalam hitungan detik sepanjang 24 jam penuh tanpa perlu menunggu admin bangun tidur.',
+          'Tidak mau repot membuka banyak tab browser? Bot WhatsApp Al Muthi Creative merespons dalam hitungan detik sepanjang 24 jam penuh tanpa perlu menunggu admin bangun tidur.',
         ],
         bullets: [
           'Langkah 1 - Ketik "menu": Bot langsung mengirimkan daftar katalog layanan aktif beserta panduan singkat penggunaan.',
@@ -163,10 +163,10 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'daftar-keyword-bot-populer',
         heading: 'Daftar Kata Kunci Cepat yang Bisa Kamu Ketik di Bot WA',
         paragraphs: [
-          'Kamu bisa langsung mengetik kata kunci layanan berikut di chat wa.me/27748304118 untuk mengecek harga dan stok seketika:',
+          'Kamu bisa langsung mengetik kata kunci layanan berikut di Bot WhatsApp AMC untuk mengecek harga dan stok seketika:',
         ],
         table: {
-          caption: 'Kata kunci populer Bot WhatsApp AMC (wa.me/27748304118)',
+          caption: 'Kata kunci populer Bot WhatsApp AMC',
           headers: ['Kategori', 'Kata Kunci di Bot WA', 'Fungsi'],
           rows: [
             ['Menu Utama', 'menu', 'Tampilkan seluruh katalog & panduan bot'],
@@ -180,14 +180,14 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'perbedaan-bot-wa-dan-cs-admin',
         heading: 'Ingat Perbedaannya: Bot WA untuk Order, Admin CS untuk Bantuan & Garansi',
         paragraphs: [
-          'Agar pelayanan selalu super cepat, AMC memisahkan dua nomor resmi: Bot WhatsApp (+27 74 830 4118 / wa.me/27748304118) khusus untuk pemesanan otomatis 24 jam, sementara WhatsApp CS Admin (+62 851-1712-0101) khusus untuk konsultasi kendala login dan klaim garansi.',
+          'Agar pelayanan selalu super cepat, AMC memisahkan dua nomor resmi: Bot WhatsApp (+27 74 830 4118) khusus untuk pemesanan otomatis 24 jam, sementara WhatsApp CS Admin (+62 851-1712-0101) khusus untuk konsultasi kendala login dan klaim garansi.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Kenapa nomor Bot WhatsApp AMC berawalan +27?',
-        a: 'Nomor +27 74 830 4118 (wa.me/27748304118) adalah nomor resmi server Bot Order Otomatis 24 Jam milik Al Muthi Creative yang tercantum resmi di amc.web.id dan order.amc.web.id.',
+        a: 'Nomor +27 74 830 4118 adalah nomor resmi server Bot Order Otomatis 24 Jam milik Al Muthi Creative yang tercantum resmi di amc.web.id dan order.amc.web.id.',
       },
       {
         q: 'Untuk layanan invite seperti Canva atau Gemini, di mana saya kirim email saya?',
@@ -199,7 +199,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Coba sendiri betapa cepat dan mudahnya membeli aplikasi premium kapan saja 24 jam nonstop! Mulai sekarang lewat website amc.web.id/order atau langsung chat Bot WhatsApp di wa.me/27748304118.',
+      'Coba sendiri betapa cepat dan mudahnya membeli aplikasi premium kapan saja 24 jam nonstop! Mulai sekarang lewat website amc.web.id/order atau langsung chat Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-order-akun-premium-bayar-qris-tanpa-kartu-kredit',
       'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
@@ -229,7 +229,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     excerpt:
       'Bayar semua langganan aplikasi internasional dan top up game cukup dari satu QRIS pakai Dana, GoPay, OVO, ShopeePay, BCA, BRI, Mandiri, BNI, atau SeaBank.',
     quickAnswer:
-      'Di Al Muthi Creative (amc.web.id/order dan Bot WA wa.me/27748304118), semua 41+ layanan akun premium dan top up game dapat dibayar menggunakan satu kode QRIS nasional dari seluruh bank (BCA, BRI, Mandiri, BNI, BSI, SeaBank, Jago) maupun e-wallet (Dana, GoPay, OVO, ShopeePay, LinkAja) tanpa kartu kredit. Sistem membaca nominal tepat beserta kode unik 3 digit untuk verifikasi otomatis dalam hitungan detik.',
+      'Di Al Muthi Creative (amc.web.id/order dan Bot WA AMC), semua 41+ layanan akun premium dan top up game dapat dibayar menggunakan satu kode QRIS nasional dari seluruh bank (BCA, BRI, Mandiri, BNI, BSI, SeaBank, Jago) maupun e-wallet (Dana, GoPay, OVO, ShopeePay, LinkAja) tanpa kartu kredit. Sistem membaca nominal tepat beserta kode unik 3 digit untuk verifikasi otomatis dalam hitungan detik.',
     quickFacts: [
       { label: 'Bank Didukung', value: 'BCA, BRI, Mandiri, BNI, BSI, SeaBank, Jago, dll' },
       { label: 'E-Wallet Didukung', value: 'Dana, GoPay, OVO, ShopeePay & LinkAja' },
@@ -282,7 +282,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Nikmati kemudahan akses 41+ layanan digital dunia cukup lewat satu scan QRIS tanpa kartu kredit dan tanpa auto-debet. Belanja sekarang di amc.web.id/order atau Bot WhatsApp wa.me/27748304118.',
+      'Nikmati kemudahan akses 41+ layanan digital dunia cukup lewat satu scan QRIS tanpa kartu kredit dan tanpa auto-debet. Belanja sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
       'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
@@ -374,7 +374,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Belanja akun digital kini jauh lebih tenang dengan jaminan garansi transparan dan CS siaga 24 jam. Pesan layanan kebutuhanmu sekarang di amc.web.id/order atau Bot WhatsApp wa.me/27748304118.',
+      'Belanja akun digital kini jauh lebih tenang dengan jaminan garansi transparan dan CS siaga 24 jam. Pesan layanan kebutuhanmu sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'al-muthi-creative-review-ulasan-asli-pembeli-dan-keamanan',
       'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
@@ -404,7 +404,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     excerpt:
       'Permintaan akun AI, editing, streaming, dan top up game terus meroket setiap bulan. Pelajari cara memulai usaha reseller digital modal ringan dengan dukungan ekosistem AMC.',
     quickAnswer:
-      'Kamu dapat memulai usaha reseller aplikasi premium dan top up game dengan modal ringan tanpa repot mengurus stok sendiri bersama Al Muthi Creative (amc.web.id/order & Bot WA wa.me/27748304118). Dengan 41+ layanan siap jual, paket borongan seperti Alight Motion 25 akun (Rp63rb) atau Canva Pro Head, serta pembayaran instan 1 detik memakai Saldo AMC, kamu bisa melayani pelanggan sendiri selama 24 jam penuh.',
+      'Kamu dapat memulai usaha reseller aplikasi premium dan top up game dengan modal ringan tanpa repot mengurus stok sendiri bersama Al Muthi Creative (amc.web.id/order & Bot WA AMC). Dengan 41+ layanan siap jual, paket borongan seperti Alight Motion 25 akun (Rp63rb) atau Canva Pro Head, serta pembayaran instan 1 detik memakai Saldo AMC, kamu bisa melayani pelanggan sendiri selama 24 jam penuh.',
     quickFacts: [
       { label: 'Katalog Siap Jual', value: '41+ Layanan (AI, Desain, Streaming, Game, Buzzer)' },
       { label: 'Keunggulan Reseller', value: 'Checkout 1 Detik via Saldo AMC & Bot WA 24 Jam' },
@@ -437,7 +437,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'keunggulan-supplier-amc',
         heading: 'Keunggulan Menjadikan Al Muthi Creative Sebagai Supplier Andalanmu',
         paragraphs: [
-          'Tantangan terbesar reseller pemula adalah supplier lambat membalas atau tidak bertanggung jawab saat akun pembeli berkendala. Di AMC, kamu didukung Bot WA otomatis 24 jam (wa.me/27748304118), Web Shop dengan stok live (amc.web.id/order), pembayaran Saldo AMC 1 detik, paket borongan/Head, serta jaminan garansi resmi dengan CS 24 Jam.',
+          'Tantangan terbesar reseller pemula adalah supplier lambat membalas atau tidak bertanggung jawab saat akun pembeli berkendala. Di AMC, kamu didukung Bot WA otomatis 24 jam, Web Shop dengan stok live (amc.web.id/order), pembayaran Saldo AMC 1 detik, paket borongan/Head, serta jaminan garansi resmi dengan CS 24 Jam.',
         ],
       },
     ],
@@ -452,11 +452,11 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara mulai mendaftar atau memesan sebagai reseller?',
-        a: 'Langsung buat akun di amc.web.id/order untuk mulai transaksi dan isi Saldo AMC, atau cek katalog lengkapnya di Bot WA wa.me/27748304118.',
+        a: 'Langsung buat akun di amc.web.id/order untuk mulai transaksi dan isi Saldo AMC, atau cek katalog lengkapnya di Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Mulai bangun penghasilan tambahan dari pasar produk digital yang terus tumbuh bersama supplier otomatis 24 jam dan bergaransi penuh. Cek peluang dan katalog lengkapnya di amc.web.id/order atau Bot WhatsApp wa.me/27748304118.',
+      'Mulai bangun penghasilan tambahan dari pasar produk digital yang terus tumbuh bersama supplier otomatis 24 jam dan bergaransi penuh. Cek peluang dan katalog lengkapnya di amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
       'perbedaan-canva-pro-head-vs-canva-edu-lifetime',
@@ -486,7 +486,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     excerpt:
       'Baru pertama kali mengenal Al Muthi Creative dan ingin memastikan keamanannya sebelum order? Lihat fakta data, profil pendiri, dan 1.266 ulasan pembeli nyata.',
     quickAnswer:
-      'Al Muthi Creative (amc.web.id) adalah toko layanan digital resmi yang aman dan terpercaya di Indonesia dengan catatan rating 4.8/5 dari 1.266 ulasan terverifikasi pembeli asli di order.amc.web.id/#ulasan serta lebih dari 1.300 order selesai. Didirikan dan dikelola secara transparan oleh Adrian Ali Muthi, AMC menyediakan 41+ layanan bergaransi penuh yang dapat dipesan 24 jam di amc.web.id/order atau Bot WA wa.me/27748304118.',
+      'Al Muthi Creative (amc.web.id) adalah toko layanan digital resmi yang aman dan terpercaya di Indonesia dengan catatan rating 4.8/5 dari 1.266 ulasan terverifikasi pembeli asli di order.amc.web.id/#ulasan serta lebih dari 1.300 order selesai. Didirikan dan dikelola secara transparan oleh Adrian Ali Muthi, AMC menyediakan 41+ layanan bergaransi penuh yang dapat dipesan 24 jam di amc.web.id/order atau Bot WA AMC.',
     quickFacts: [
       { label: 'Rating Toko Resmi', value: '4.8 / 5.0 (1.266 Ulasan Terverifikasi)' },
       { label: 'Total Order Selesai', value: '1.300+ Transaksi Sukses' },
@@ -526,7 +526,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'cek-langsung-dan-mulai-order',
         heading: 'Verifikasi Sendiri & Mulai Order Pertama dengan Tenang',
         paragraphs: [
-          'Kamu bisa mengecek sendiri ulasan asli pembeli di order.amc.web.id/#ulasan maupun profil lengkap pendiri di amc.web.id/about/. Jika sudah yakin, langsung lakukan pemesanan pertama melalui amc.web.id/order atau Bot WhatsApp 24 jam di wa.me/27748304118.',
+          'Kamu bisa mengecek sendiri ulasan asli pembeli di order.amc.web.id/#ulasan maupun profil lengkap pendiri di amc.web.id/about/. Jika sudah yakin, langsung lakukan pemesanan pertama melalui amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
         ],
       },
     ],
@@ -545,7 +545,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Bergabunglah dengan ribuan pembeli yang telah merasakan layanan cepat, ramah, dan bergaransi penuh dari Al Muthi Creative. Mulai order sekarang di website amc.web.id/order atau Bot WhatsApp 24 jam di wa.me/27748304118.',
+      'Bergabunglah dengan ribuan pembeli yang telah merasakan layanan cepat, ramah, dan bergaransi penuh dari Al Muthi Creative. Mulai order sekarang di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
       'panduan-garansi-akun-premium-sharing-vs-private-amc',

@@ -6,7 +6,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     title: 'Cara Beli ChatGPT Plus Murah di Indonesia Tanpa Kartu Kredit (Bayar QRIS)',
     metaTitle: 'Cara Beli ChatGPT Plus Murah Tanpa Kartu Kredit 2026 (QRIS) | AMC',
     metaDescription:
-      'Panduan lengkap cara beli ChatGPT Plus (GPT-6.2 Astra & Sol) murah di Indonesia tanpa kartu kredit. Bisa bayar QRIS lewat amc.web.id/order atau Bot WA wa.me/27748304118.',
+      'Panduan lengkap cara beli ChatGPT Plus (GPT-6.2 Astra & Sol) murah di Indonesia tanpa kartu kredit. Bisa bayar QRIS lewat amc.web.id/order atau Bot WA AMC.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli ChatGPT Plus murah tanpa kartu kredit',
@@ -24,7 +24,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Tidak punya kartu kredit internasional untuk langganan ChatGPT Plus? Simak cara paling cepat, legal, dan bergaransi untuk aktivasi GPT-6.2 Astra & Sol dengan QRIS.',
     quickAnswer:
-      'Cara termudah beli ChatGPT Plus di Indonesia tanpa kartu kredit adalah melalui toko akun digital bergaransi seperti Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp otomatis 24 jam di wa.me/27748304118. Tersedia pilihan ChatGPT Plus Private (Rp190.000/bulan) maupun varian Sharing lebih hemat, pembayaran mendukung semua QRIS (Dana, GoPay, OVO, ShopeePay, Mobile Banking) dengan garansi penuh masa aktif.',
+      'Cara termudah beli ChatGPT Plus di Indonesia tanpa kartu kredit adalah melalui toko akun digital bergaransi seperti Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp otomatis 24 jam AMC. Tersedia pilihan ChatGPT Plus Private (Rp190.000/bulan) maupun varian Sharing lebih hemat, pembayaran mendukung semua QRIS (Dana, GoPay, OVO, ShopeePay, Mobile Banking) dengan garansi penuh masa aktif.',
     quickFacts: [
       { label: 'Model Aktif 2026', value: 'GPT-6.2 Astra, GPT-6.2 Sol & GPT-6.1 Terra' },
       { label: 'Harga ChatGPT Plus Private', value: 'Rp190.000 / 1 Bulan' },
@@ -60,7 +60,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'pilihan-paket-chatgpt-amc',
         heading: 'Pilihan Paket ChatGPT Plus di Al Muthi Creative (Update 2026)',
         paragraphs: [
-          'Al Muthi Creative (AMC) menyediakan dua jalur utama yang bisa disesuaikan dengan kebutuhan privasi dan anggaranmu. Semua layanan dapat dicek stok terbarunya secara live di amc.web.id/order atau langsung lewat Bot WhatsApp wa.me/27748304118.',
+          'Al Muthi Creative (AMC) menyediakan dua jalur utama yang bisa disesuaikan dengan kebutuhan privasi dan anggaranmu. Semua layanan dapat dicek stok terbarunya secara live di amc.web.id/order atau langsung lewat Bot WhatsApp AMC.',
         ],
         table: {
           caption: 'Perbandingan paket ChatGPT Plus di Al Muthi Creative',
@@ -82,7 +82,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
           'Proses pemesanan di Al Muthi Creative sepenuhnya otomatis selama 24 jam penuh, bahkan jika kamu butuh akses darurat di tengah malam sebelum tenggat tugas.',
         ],
         bullets: [
-          'Langkah 1: Buka situs amc.web.id/order atau langsung chat Bot WhatsApp wa.me/27748304118 lalu ketik "chatgpt".',
+          'Langkah 1: Buka situs amc.web.id/order atau langsung chat Bot WhatsApp AMC lalu ketik "chatgpt".',
           'Langkah 2: Pilih durasi dan tipe paket (Private atau Sharing) yang stoknya tersedia.',
           'Langkah 3: Selesaikan pembayaran dengan memindai kode QRIS menggunakan aplikasi bank atau e-wallet sesuai nominal unik yang tertera.',
           'Langkah 4: Setelah pembayaran terverifikasi otomatis, detail login atau panduan aktivasi langsung dikirim beserta nomor invoice untuk garansi.',
@@ -100,7 +100,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     faqs: [
       {
         q: 'Apakah beli ChatGPT Plus di AMC benar-benar tidak butuh kartu kredit?',
-        a: 'Benar. Seluruh transaksi di amc.web.id/order maupun Bot WA wa.me/27748304118 dibayar memakai QRIS lokal Indonesia (bank maupun e-wallet) atau Saldo AMC tanpa perlu kartu kredit.',
+        a: 'Benar. Seluruh transaksi di amc.web.id/order maupun Bot WA AMC dibayar memakai QRIS lokal Indonesia (bank maupun e-wallet) atau Saldo AMC tanpa perlu kartu kredit.',
       },
       {
         q: 'Apakah ChatGPT Plus Private sudah termasuk GPT-6.2 Astra dan GPT-6.2 Sol?',
@@ -112,7 +112,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Siap meningkatkan kecepatan riset, penulisan, dan coding dengan ChatGPT Plus tanpa ribet kartu kredit? Langsung pesan paket ChatGPT Plus bergaransi penuh melalui website amc.web.id/order atau chat Bot WhatsApp 24 jam di wa.me/27748304118 sekarang juga.',
+      'Siap meningkatkan kecepatan riset, penulisan, dan coding dengan ChatGPT Plus tanpa ribet kartu kredit? Langsung pesan paket ChatGPT Plus bergaransi penuh melalui website amc.web.id/order atau chat Bot WhatsApp 24 jam AMC sekarang juga.',
     relatedSlugs: [
       'perbedaan-chatgpt-plus-private-vs-sharing-mana-lebih-aman',
       'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
@@ -143,7 +143,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Memahami perbedaan mendasar antara akun ChatGPT Plus Private dan Sharing membantu kamu menghindari batas kuota mendadak dan menjaga kerahasiaan data kerja.',
     quickAnswer:
-      'ChatGPT Plus Private digunakan eksklusif oleh satu orang sehingga riwayat chat 100% privat, bebas rebutan kuota GPT-6.2, dan aman untuk data kerja sensitif. Sebaliknya, ChatGPT Sharing dipakai bersama beberapa pengguna dengan harga jauh lebih ekonomis, cocok untuk pemakaian ringan seperti brainstorming atau tugas harian. Keduanya tersedia bergaransi penuh di amc.web.id/order dan Bot WA wa.me/27748304118.',
+      'ChatGPT Plus Private digunakan eksklusif oleh satu orang sehingga riwayat chat 100% privat, bebas rebutan kuota GPT-6.2, dan aman untuk data kerja sensitif. Sebaliknya, ChatGPT Sharing dipakai bersama beberapa pengguna dengan harga jauh lebih ekonomis, cocok untuk pemakaian ringan seperti brainstorming atau tugas harian. Keduanya tersedia bergaransi penuh di amc.web.id/order dan Bot WA AMC.',
     quickFacts: [
       { label: 'Privasi Private', value: '100% Rahasia, riwayat tidak terlihat siapa pun' },
       { label: 'Kuota Pesan Private', value: 'Penuh tanpa berbagi limit dengan pengguna lain' },
@@ -218,11 +218,11 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara upgrade dari Sharing ke Private?',
-        a: 'Kamu bisa langsung memesan paket ChatGPT Plus Private kapan saja melalui amc.web.id/order atau mengetik "chatgpt" di Bot WA wa.me/27748304118.',
+        a: 'Kamu bisa langsung memesan paket ChatGPT Plus Private kapan saja melalui amc.web.id/order atau mengetik "chatgpt" di Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Sudah menentukan pilihan antara ChatGPT Plus Private yang serba eksklusif atau Sharing yang super hemat? Dapatkan stok aktif bergaransi penuh sekarang melalui website amc.web.id/order atau Bot WhatsApp 24 jam di wa.me/27748304118.',
+      'Sudah menentukan pilihan antara ChatGPT Plus Private yang serba eksklusif atau Sharing yang super hemat? Dapatkan stok aktif bergaransi penuh sekarang melalui website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
       'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
@@ -252,7 +252,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Claude Pro adalah produk AI paling laris bagi programmer dan penulis panjang berkat konteks 1 juta token. Pelajari cara langganan hemat lewat QRIS di Indonesia.',
     quickAnswer:
-      'Kamu bisa berlangganan Claude Pro di Indonesia tanpa kartu kredit melalui Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp wa.me/27748304118 mulai Rp120.000/bulan. Paket ini membuka akses ke Claude Opus 5.5, Sonnet 5.5 dengan konteks 1 juta token, Fable 5.2, serta Haiku 5.5 dengan pembayaran QRIS dan garansi penuh.',
+      'Kamu bisa berlangganan Claude Pro di Indonesia tanpa kartu kredit melalui Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp AMC mulai Rp120.000/bulan. Paket ini membuka akses ke Claude Opus 5.5, Sonnet 5.5 dengan konteks 1 juta token, Fable 5.2, serta Haiku 5.5 dengan pembayaran QRIS dan garansi penuh.',
     quickFacts: [
       { label: 'Lini Model 2026', value: 'Opus 5.5, Sonnet 5.5, Fable 5.2, Haiku 5.5' },
       { label: 'Kapasitas Konteks', value: 'Hingga 1 Juta Token & Output 128K' },
@@ -309,7 +309,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
           'Kamu dapat mengaktifkan Claude Pro dalam hitungan menit tanpa formulir rumit. Cukup pilih jalur Web Shop atau Bot WhatsApp sesuai kenyamananmu.',
         ],
         bullets: [
-          'Kunjungi amc.web.id/order dan pilih kategori Aplikasi AI lalu klik Claude Pro, atau chat wa.me/27748304118 dan ketik "claude".',
+          'Kunjungi amc.web.id/order dan pilih kategori Aplikasi AI lalu klik Claude Pro, atau chat Bot WhatsApp AMC dan ketik "claude".',
           'Periksa deskripsi paket, durasi 1 bulan, dan status stok live.',
           'Scan QRIS sesuai nominal tagihan menggunakan aplikasi perbankan atau e-wallet.',
           'Terima detail login dan ikuti panduan agar sesi pemakaian selalu stabil serta bergaransi penuh.',
@@ -338,7 +338,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Ingin merasakan ketajaman Claude Opus 5.5, Sonnet 5.5, dan Fable 5.2 dengan harga hemat dan bayar QRIS? Order Claude Pro sekarang juga di amc.web.id/order atau langsung lewat Bot WhatsApp wa.me/27748304118.',
+      'Ingin merasakan ketajaman Claude Opus 5.5, Sonnet 5.5, dan Fable 5.2 dengan harga hemat dan bayar QRIS? Order Claude Pro sekarang juga di amc.web.id/order atau langsung lewat Bot WhatsApp AMC.',
     relatedSlugs: [
       'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
       'rekomendasi-ai-coding-terbaik-developer-indonesia',
@@ -368,12 +368,12 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Bingung memilih antara GPT-6.2 Astra, Claude Opus 5.5, atau Gemini 4 Carbon plus Google Drive 2TB? Ini panduan perbandingan objektif berdasarkan kebutuhan dan budget.',
     quickAnswer:
-      'Di tahun 2026, pilih ChatGPT Plus Private (Rp190.000/bulan di AMC) untuk asisten serba bisa dengan privasi total (GPT-6.2 Astra & Sol), pilih Claude Pro (Rp120.000/bulan) untuk kualitas coding dan penulisan panjang paling rapi (Opus 5.5 & Sonnet 5.5), atau pilih Gemini AI Pro (mulai Rp25.000/3 bulan) jika butuh ekosistem Google Docs/Gmail, video AI Veo 3, dan bonus penyimpanan Google Drive 2TB. Ketiganya tersedia bergaransi di amc.web.id/order dan wa.me/27748304118.',
+      'Di tahun 2026, pilih ChatGPT Plus Private (Rp190.000/bulan di AMC) untuk asisten serba bisa dengan privasi total (GPT-6.2 Astra & Sol), pilih Claude Pro (Rp120.000/bulan) untuk kualitas coding dan penulisan panjang paling rapi (Opus 5.5 & Sonnet 5.5), atau pilih Gemini AI Pro (mulai Rp25.000/3 bulan) jika butuh ekosistem Google Docs/Gmail, video AI Veo 3, dan bonus penyimpanan Google Drive 2TB. Ketiganya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Terbaik Serba Bisa & Privat', value: 'ChatGPT Plus Private (GPT-6.2 Astra & Sol)' },
       { label: 'Terbaik Coding & Menulis', value: 'Claude Pro (Opus 5.5, Sonnet 5.5, Fable 5.2)' },
       { label: 'Terbaik Value & Workspace', value: 'Gemini AI Pro (Gemini 4 + Google Drive 2TB)' },
-      { label: 'Tempat Beli Hemat', value: 'amc.web.id/order & Bot WA wa.me/27748304118' },
+      { label: 'Tempat Beli Hemat', value: 'amc.web.id/order & Bot WA AMC' },
     ],
     publishedAt: '2026-12-09T19:00:00+07:00',
     updatedAt: '2026-12-10T08:30:00+07:00',
@@ -438,7 +438,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah saya bisa beli ChatGPT, Claude, dan Gemini sekaligus di satu tempat?',
-        a: 'Ya, seluruh layanan AI populer (ChatGPT, Claude, Gemini, hingga Grok AI) tersedia dalam satu katalog resmi di amc.web.id/order dan Bot WA wa.me/27748304118.',
+        a: 'Ya, seluruh layanan AI populer (ChatGPT, Claude, Gemini, hingga Grok AI) tersedia dalam satu katalog resmi di amc.web.id/order dan Bot WA AMC.',
       },
       {
         q: 'Apakah semua paket AI di AMC bergaransi?',
@@ -446,7 +446,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Sudah menemukan AI terbaik untuk mendongkrak produktivitasmu di 2026? Langsung cek stok live dan beli dengan QRIS melalui website amc.web.id/order atau chat Bot WhatsApp 24 jam di wa.me/27748304118.',
+      'Sudah menemukan AI terbaik untuk mendongkrak produktivitasmu di 2026? Langsung cek stok live dan beli dengan QRIS melalui website amc.web.id/order atau chat Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
       'cara-langganan-claude-pro-murah-indonesia-opus-sonnet',
@@ -477,7 +477,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Aktifkan Gemini 4 Carbon, Neon, Hydrogen, pembuatan video Veo 3, serta ruang penyimpanan Google Drive 2TB langsung ke email pribadimu tanpa berbagi akun.',
     quickAnswer:
-      'Gemini AI Pro dapat dibeli di Al Muthi Creative mulai Rp25.000 untuk durasi 3 sampai 4 bulan hingga paket 1 tahun (Rp50.000 promo Flash Sale / Rp75.000 reguler). Aktivasi dilakukan melalui invite resmi ke alamat Gmail pribadimu sehingga langsung membuka Gemini 4 (Hydrogen, Neon, Carbon), Veo 3, integrasi Google Workspace, dan Google Drive 2TB. Pesan via amc.web.id/order atau Bot WA wa.me/27748304118.',
+      'Gemini AI Pro dapat dibeli di Al Muthi Creative mulai Rp25.000 untuk durasi 3 sampai 4 bulan hingga paket 1 tahun (Rp50.000 promo Flash Sale / Rp75.000 reguler). Aktivasi dilakukan melalui invite resmi ke alamat Gmail pribadimu sehingga langsung membuka Gemini 4 (Hydrogen, Neon, Carbon), Veo 3, integrasi Google Workspace, dan Google Drive 2TB. Pesan via amc.web.id/order atau Bot WA AMC.',
     quickFacts: [
       { label: 'Aktivasi Akun', value: 'Invite resmi langsung ke Gmail pribadimu' },
       { label: 'Model AI 2026', value: 'Gemini 4 Carbon, Neon, Hydrogen & Veo 3' },
@@ -516,7 +516,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         ],
         callout: {
           title: 'Catatan Penting Saat Checkout',
-          body: 'Wajib sertakan alamat email Gmail aktif di kolom catatan pesanan saat checkout di amc.web.id/order atau saat mengirim perintah ke Bot WA wa.me/27748304118 agar proses invite langsung berjalan tanpa menunggu konfirmasi ulang.',
+          body: 'Wajib sertakan alamat email Gmail aktif di kolom catatan pesanan saat checkout di amc.web.id/order atau saat mengirim perintah ke Bot WA AMC agar proses invite langsung berjalan tanpa menunggu konfirmasi ulang.',
         },
       },
       {
@@ -526,7 +526,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
           'Tersedia pilihan durasi mulai dari 3 bulan, 4 bulan Full Garansi, hingga 1 tahun penuh. Pembayaran diproses otomatis memakai QRIS dengan kode unik 3 digit sehingga kamu tidak perlu mengantre konfirmasi manual.',
         ],
         bullets: [
-          'Buka amc.web.id/order lalu cari Gemini AI Pro, atau ketik "gemini" di Bot WA wa.me/27748304118.',
+          'Buka amc.web.id/order lalu cari Gemini AI Pro, atau ketik "gemini" di Bot WA AMC.',
           'Pilih paket berlabel Full Garansi untuk ketenangan penuh sepanjang masa aktif.',
           'Selesaikan pembayaran QRIS dan kirim alamat Gmail aktif.',
           'Terima undangan masuk di inbox email, klik gabung, dan Gemini AI Pro beserta ruang Drive langsung aktif.',
@@ -555,7 +555,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Nikmati Gemini 4 Hydrogen, Neon, Carbon, Veo 3, dan Google Drive 2TB di email pribadimu dengan harga paling terjangkau. Langsung pesan sekarang di website amc.web.id/order atau melalui Bot WhatsApp 24 jam di wa.me/27748304118.',
+      'Nikmati Gemini 4 Hydrogen, Neon, Carbon, Veo 3, dan Google Drive 2TB di email pribadimu dengan harga paling terjangkau. Langsung pesan sekarang di website amc.web.id/order atau melalui Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-beli-google-drive-2tb-google-one-murah-aman',
       'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
@@ -567,7 +567,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     title: 'Cara Langganan Grok AI (SuperGrok 4.7) Murah di Indonesia Tanpa Kartu Kredit',
     metaTitle: 'Cara Langganan Grok AI (SuperGrok 4.7) Murah Indonesia QRIS | AMC',
     metaDescription:
-      'Panduan cara beli dan langganan Grok AI (SuperGrok 4.7 & Imagine Video 1.5) murah di Indonesia via QRIS tanpa kartu kredit. Order di amc.web.id/order atau wa.me/27748304118.',
+      'Panduan cara beli dan langganan Grok AI (SuperGrok 4.7 & Imagine Video 1.5) murah di Indonesia via QRIS tanpa kartu kredit. Order di amc.web.id/order atau Bot WhatsApp AMC.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara langganan Grok AI SuperGrok murah Indonesia',
@@ -585,7 +585,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Grok 4.7 unggul dalam data real-time dari X dan generasi visual cepat Imagine Video 1.5. Pelajari cara berlangganan praktis dengan QRIS di Al Muthi Creative.',
     quickAnswer:
-      'Untuk berlangganan Grok AI (SuperGrok 4.7) di Indonesia tanpa kartu kredit, kamu dapat memesannya langsung melalui Al Muthi Creative di amc.web.id/order atau lewat Bot WhatsApp 24 jam wa.me/27748304118 menggunakan QRIS. Kamu langsung mendapatkan akses Grok 4.7 Flagship, riset tren real-time, serta fitur Grok Imagine Video 1.5 dengan garansi penuh.',
+      'Untuk berlangganan Grok AI (SuperGrok 4.7) di Indonesia tanpa kartu kredit, kamu dapat memesannya langsung melalui Al Muthi Creative di amc.web.id/order atau lewat Bot WhatsApp 24 jam AMC menggunakan QRIS. Kamu langsung mendapatkan akses Grok 4.7 Flagship, riset tren real-time, serta fitur Grok Imagine Video 1.5 dengan garansi penuh.',
     quickFacts: [
       { label: 'Mesin Terbaru', value: 'Grok 4.7 Flagship & Imagine Video 1.5' },
       { label: 'Keunggulan Unik', value: 'Akses informasi tren real-time & gaya respons lugas' },
@@ -626,7 +626,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'cara-beli-supergrok-qris',
         heading: 'Cara Mudah Order SuperGrok via QRIS di AMC',
         paragraphs: [
-          'Tidak perlu menautkan kartu kredit ke X atau membayar biaya langganan mahal dalam USD. Cukup buka amc.web.id/order dan pilih Grok AI, atau hubungi Bot WA wa.me/27748304118 lalu cek stok live secara instan.',
+          'Tidak perlu menautkan kartu kredit ke X atau membayar biaya langganan mahal dalam USD. Cukup buka amc.web.id/order dan pilih Grok AI, atau hubungi Bot WA AMC lalu cek stok live secara instan.',
         ],
         bullets: [
           'Pilih paket SuperGrok yang tersedia pada halaman katalog resmi AMC.',
@@ -657,7 +657,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Ingin mencoba kecanggihan Grok 4.7 dan Imagine Video 1.5 dengan pembayaran lokal yang praktis? Pesan paket Grok AI bergaransi penuh melalui amc.web.id/order atau Bot WhatsApp wa.me/27748304118.',
+      'Ingin mencoba kecanggihan Grok 4.7 dan Imagine Video 1.5 dengan pembayaran lokal yang praktis? Pesan paket Grok AI bergaransi penuh melalui amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
       'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
@@ -687,7 +687,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Mengerjakan skripsi, tinjauan pustaka, olah data, dan slide sidang jauh lebih efisien dengan kombinasi 7 alat digital ini. Semua bisa diakses dengan budget mahasiswa.',
     quickAnswer:
-      'Tujuh aplikasi terbaik untuk mahasiswa skripsi di 2026 adalah Claude Pro (review jurnal panjang & tata bahasa akademik), ChatGPT Plus Private (olah data Python & brainstorming metode), Gemini AI Pro (integrasi Google Docs + Drive 2TB), Scribd Premium (referensi dokumen), Canva Pro (slide sidang profesional), Zoom Pro (bimbingan & wawancara narasumber tanpa batas 40 menit), dan Google Drive 2TB. Seluruhnya bisa dibeli hemat bergaransi di amc.web.id/order atau wa.me/27748304118.',
+      'Tujuh aplikasi terbaik untuk mahasiswa skripsi di 2026 adalah Claude Pro (review jurnal panjang & tata bahasa akademik), ChatGPT Plus Private (olah data Python & brainstorming metode), Gemini AI Pro (integrasi Google Docs + Drive 2TB), Scribd Premium (referensi dokumen), Canva Pro (slide sidang profesional), Zoom Pro (bimbingan & wawancara narasumber tanpa batas 40 menit), dan Google Drive 2TB. Seluruhnya bisa dibeli hemat bergaransi di amc.web.id/order atau Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Review Jurnal Panjang', value: 'Claude Pro (konteks 1 juta token)' },
       { label: 'Olah Data & Kerangka', value: 'ChatGPT Plus Private (GPT-6.2 Astra)' },
@@ -748,7 +748,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'cara-beli-paket-mahasiswa',
         heading: 'Cara Beli Cepat untuk Kebutuhan Kampus',
         paragraphs: [
-          'Seluruh aplikasi di atas tersedia dalam satu tempat di amc.web.id/order dan Bot WhatsApp wa.me/27748304118. Cukup bayar sekali lewat QRIS dari e-wallet mahasiswa seperti Dana, GoPay, atau ShopeePay, akun langsung aktif dengan garansi penuh.',
+          'Seluruh aplikasi di atas tersedia dalam satu tempat di amc.web.id/order dan Bot WhatsApp AMC. Cukup bayar sekali lewat QRIS dari e-wallet mahasiswa seperti Dana, GoPay, atau ShopeePay, akun langsung aktif dengan garansi penuh.',
         ],
       },
     ],
@@ -763,11 +763,11 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Bisa beli satuan tanpa harus ambil semua aplikasi sekaligus?',
-        a: 'Bisa. Kamu bebas membeli layanan mana pun secara satuan sesuai fase skripsimu di amc.web.id/order atau Bot WA wa.me/27748304118.',
+        a: 'Bisa. Kamu bebas membeli layanan mana pun secara satuan sesuai fase skripsimu di amc.web.id/order atau Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Kebut revisi skripsimu dengan dukungan AI dan aplikasi produktivitas terbaik tanpa menguras uang saku. Pesan semua kebutuhan aplikasi mahasiswa di website amc.web.id/order atau Bot WhatsApp wa.me/27748304118 sekarang.',
+      'Kebut revisi skripsimu dengan dukungan AI dan aplikasi produktivitas terbaik tanpa menguras uang saku. Pesan semua kebutuhan aplikasi mahasiswa di website amc.web.id/order atau Bot WhatsApp AMC sekarang.',
     relatedSlugs: [
       'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
       'cara-beli-gemini-ai-pro-murah-google-one-2tb-veo-3',
@@ -798,7 +798,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Perbandingan mendalam tiga mesin AI coding terkuat di 2026 bagi software engineer, web developer, dan mahasiswa IT lengkap dengan tips hemat langganan.',
     quickAnswer:
-      'Tiga AI coding terbaik di 2026 adalah Claude Pro (Opus 5.5 & Sonnet 5.5) untuk refactoring kode bersih dan konteks 1 juta token, ChatGPT Plus Private (GPT-6.2 Astra & Sol) untuk arsitektur kompleks dan privasi repositori pribadi, serta Gemini AI Pro (Gemini 4 Carbon & Hydrogen) untuk analisis multimodal dan iterasi cepat. Developer Indonesia bisa berlangganan hemat bayar QRIS di amc.web.id/order atau Bot WA wa.me/27748304118.',
+      'Tiga AI coding terbaik di 2026 adalah Claude Pro (Opus 5.5 & Sonnet 5.5) untuk refactoring kode bersih dan konteks 1 juta token, ChatGPT Plus Private (GPT-6.2 Astra & Sol) untuk arsitektur kompleks dan privasi repositori pribadi, serta Gemini AI Pro (Gemini 4 Carbon & Hydrogen) untuk analisis multimodal dan iterasi cepat. Developer Indonesia bisa berlangganan hemat bayar QRIS di amc.web.id/order atau Bot WA AMC.',
     quickFacts: [
       { label: 'Juara Refactoring & Kode Bersih', value: 'Claude Opus 5.5 & Sonnet 5.5' },
       { label: 'Juara Privasi & Codex Harian', value: 'ChatGPT Plus Private (GPT-6.2 Sol & Astra)' },
@@ -870,11 +870,11 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara order akun AI developer di AMC?',
-        a: 'Buka amc.web.id/order atau kirim pesan ke Bot WA wa.me/27748304118 lalu ketik nama layanan seperti "claude" atau "chatgpt".',
+        a: 'Buka amc.web.id/order atau kirim pesan ke Bot WA AMC lalu ketik nama layanan seperti "claude" atau "chatgpt".',
       },
     ],
     closingSummary:
-      'Percepat proses coding, review kode, dan rilis aplikasimu dengan asisten AI kelas flagship tanpa biaya mahal. Pesan Claude Pro, ChatGPT Plus Private, atau Gemini AI Pro sekarang di amc.web.id/order atau lewat Bot WhatsApp wa.me/27748304118.',
+      'Percepat proses coding, review kode, dan rilis aplikasimu dengan asisten AI kelas flagship tanpa biaya mahal. Pesan Claude Pro, ChatGPT Plus Private, atau Gemini AI Pro sekarang di amc.web.id/order atau lewat Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-langganan-claude-pro-murah-indonesia-opus-sonnet',
       'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
@@ -904,7 +904,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Rapat tim, bimbingan skripsi, atau webinar sering terputus tepat di menit ke-40? Upgrade ke Zoom Pro hemat bayar QRIS lengkap dengan Zoom AI Companion dan Cloud Recording.',
     quickAnswer:
-      'Untuk menghindari batasan 40 menit di Zoom gratis, kamu bisa membeli akun Zoom Pro murah di Al Muthi Creative melalui amc.web.id/order atau Bot WhatsApp 24 jam wa.me/27748304118. Paket Zoom Pro membuka durasi rapat hingga 30 jam nonstop, kapasitas peserta besar, Cloud Recording, serta Zoom AI Companion untuk membuat notulensi otomatis dengan pembayaran QRIS dan garansi penuh.',
+      'Untuk menghindari batasan 40 menit di Zoom gratis, kamu bisa membeli akun Zoom Pro murah di Al Muthi Creative melalui amc.web.id/order atau Bot WhatsApp 24 jam AMC. Paket Zoom Pro membuka durasi rapat hingga 30 jam nonstop, kapasitas peserta besar, Cloud Recording, serta Zoom AI Companion untuk membuat notulensi otomatis dengan pembayaran QRIS dan garansi penuh.',
     quickFacts: [
       { label: 'Durasi Meeting', value: 'Hingga 30 Jam Nonstop (Bebas limit 40 menit)' },
       { label: 'Fitur AI Bawaan', value: 'Zoom AI Companion (ringkasan & action items)' },
@@ -963,7 +963,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'cara-order-zoom-pro',
         heading: 'Cara Beli Zoom Pro Cepat di Al Muthi Creative',
         paragraphs: [
-          'Butuh Zoom Pro mendadak 30 menit sebelum acara dimulai? Langsung cek varian aktif di amc.web.id/order atau ketik "zoom" di Bot WA wa.me/27748304118. Setelah pembayaran QRIS terdeteksi, akses langsung aktif lengkap dengan dukungan CS 24 Jam jika kamu butuh bantuan pengaturan host.',
+          'Butuh Zoom Pro mendadak 30 menit sebelum acara dimulai? Langsung cek varian aktif di amc.web.id/order atau ketik "zoom" di Bot WA AMC. Setelah pembayaran QRIS terdeteksi, akses langsung aktif lengkap dengan dukungan CS 24 Jam jika kamu butuh bantuan pengaturan host.',
         ],
       },
     ],
@@ -974,7 +974,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bisa order Zoom Pro di malam hari atau akhir pekan?',
-        a: 'Bisa. Web Shop amc.web.id/order dan Bot WhatsApp wa.me/27748304118 beroperasi otomatis 24 jam setiap hari.',
+        a: 'Bisa. Web Shop amc.web.id/order dan Bot WhatsApp AMC beroperasi otomatis 24 jam setiap hari.',
       },
       {
         q: 'Bagaimana jika butuh bantuan saat menyiapkan ruang meeting?',
@@ -982,7 +982,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Pastikan rapat, webinar, dan kelas daringmu berjalan lancar tanpa terputus batas 40 menit. Pesan Zoom Pro murah bergaransi sekarang lewat website amc.web.id/order atau Bot WhatsApp 24 jam di wa.me/27748304118.',
+      'Pastikan rapat, webinar, dan kelas daringmu berjalan lancar tanpa terputus batas 40 menit. Pesan Zoom Pro murah bergaransi sekarang lewat website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'rekomendasi-ai-terbaik-untuk-skripsi-mahasiswa-2026',
       'cara-beli-google-drive-2tb-google-one-murah-aman',
@@ -994,7 +994,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     title: 'Cara Beli Google Drive 2TB / Google One Murah & Aman untuk Backup Foto dan Kerja',
     metaTitle: 'Cara Beli Google Drive 2TB (Google One) Murah & Aman 2026 | AMC',
     metaDescription:
-      'Penyimpanan Gmail & Google Photos penuh? Pelajari cara beli Google Drive 2TB / Google One murah, privat, dan aman bayar QRIS di amc.web.id/order atau wa.me/27748304118.',
+      'Penyimpanan Gmail & Google Photos penuh? Pelajari cara beli Google Drive 2TB / Google One murah, privat, dan aman bayar QRIS di amc.web.id/order atau Bot WhatsApp AMC.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Google Drive 2TB murah aman',
@@ -1012,7 +1012,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Notifikasi penyimpanan Gmail dan Google Photos penuh mengganggu email masuk? Ini solusi upgrade Google One hingga 2TB secara privat dan hemat tanpa kartu kredit.',
     quickAnswer:
-      'Kamu dapat memperluas kapasitas Google Drive, Gmail, dan Google Photos hingga 2TB dengan biaya jauh lebih hemat melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp wa.me/27748304118. Tersedia layanan Google Drive / Google One serta paket bundling Gemini AI Pro + Drive 2TB (mulai Rp25.000) yang diaktifkan via invite ke email pribadimu sehingga seluruh file tetap 100% rahasia.',
+      'Kamu dapat memperluas kapasitas Google Drive, Gmail, dan Google Photos hingga 2TB dengan biaya jauh lebih hemat melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC. Tersedia layanan Google Drive / Google One serta paket bundling Gemini AI Pro + Drive 2TB (mulai Rp25.000) yang diaktifkan via invite ke email pribadimu sehingga seluruh file tetap 100% rahasia.',
     quickFacts: [
       { label: 'Cakupan Kuota', value: 'Google Drive, Google Photos & Gmail terpadu' },
       { label: 'Privasi Berkas', value: '100% Privat milik akun Gmail sendiri' },
@@ -1063,7 +1063,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'cara-aktifkan-google-one',
         heading: 'Langkah Aktivasi Cepat Google Drive di AMC',
         paragraphs: [
-          'Cukup kunjungi amc.web.id/order untuk mengecek varian kapasitas aktif atau hubungi Bot WA wa.me/27748304118. Setelah pembayaran QRIS selesai, undangan masuk ke email pribadimu dan kapasitas langsung bertambah dalam hitungan menit.',
+          'Cukup kunjungi amc.web.id/order untuk mengecek varian kapasitas aktif atau hubungi Bot WA AMC. Setelah pembayaran QRIS selesai, undangan masuk ke email pribadimu dan kapasitas langsung bertambah dalam hitungan menit.',
         ],
       },
     ],
@@ -1078,11 +1078,11 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Bisa bayar pakai transfer bank lokal atau QRIS?',
-        a: 'Ya, semua transaksi di amc.web.id/order dan Bot WA wa.me/27748304118 mendukung QRIS lokal 24 jam.',
+        a: 'Ya, semua transaksi di amc.web.id/order dan Bot WA AMC mendukung QRIS lokal 24 jam.',
       },
     ],
     closingSummary:
-      'Bebaskan kembali Gmail, Google Photos, dan backup WhatsApp dari peringatan memori penuh dengan harga super hemat. Pesan upgrade Google Drive / Google One aman bergaransi di amc.web.id/order atau Bot WhatsApp wa.me/27748304118.',
+      'Bebaskan kembali Gmail, Google Photos, dan backup WhatsApp dari peringatan memori penuh dengan harga super hemat. Pesan upgrade Google Drive / Google One aman bergaransi di amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-gemini-ai-pro-murah-google-one-2tb-veo-3',
       'cara-beli-gmail-fresh-siap-pakai-aman-terpercaya',
@@ -1112,7 +1112,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Ingin streaming layar 4K 60fps, kirim file 500MB, dan dapat 2 Server Boost di Discord tanpa kartu kredit? Simak cara order Discord Nitro aman lewat QRIS.',
     quickAnswer:
-      'Cara paling mudah beli Discord Nitro di Indonesia tanpa kartu kredit adalah melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp wa.me/27748304118 menggunakan QRIS. Kamu langsung membuka streaming layar hingga 4K/60fps, batas unggah 500MB, emoji animasi lintas server, personalisasi profil, dan 2 Server Boost dengan garansi penuh.',
+      'Cara paling mudah beli Discord Nitro di Indonesia tanpa kartu kredit adalah melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC menggunakan QRIS. Kamu langsung membuka streaming layar hingga 4K/60fps, batas unggah 500MB, emoji animasi lintas server, personalisasi profil, dan 2 Server Boost dengan garansi penuh.',
     quickFacts: [
       { label: 'Kualitas Screen Share', value: 'HD hingga 4K 60fps mulus' },
       { label: 'Batas Upload File', value: 'Hingga 500MB per unggahan' },
@@ -1153,7 +1153,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'cara-beli-discord-nitro-amc',
         heading: 'Langkah Beli Discord Nitro via QRIS di Al Muthi Creative',
         paragraphs: [
-          'Buka halaman katalog amc.web.id/order lalu cari Discord Nitro, atau hubungi Bot WA wa.me/27748304118. Pilih paket yang tersedia, bayar dengan QRIS dari e-wallet pilihanmu, dan ikuti panduan aktivasi dari tim AMC.',
+          'Buka halaman katalog amc.web.id/order lalu cari Discord Nitro, atau hubungi Bot WA AMC. Pilih paket yang tersedia, bayar dengan QRIS dari e-wallet pilihanmu, dan ikuti panduan aktivasi dari tim AMC.',
         ],
       },
     ],
@@ -1172,7 +1172,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Upgrade pengalaman mabar dan kolaborasi server Discord-mu dengan Nitro bergaransi tanpa kartu kredit. Pesan sekarang melalui amc.web.id/order atau chat Bot WhatsApp wa.me/27748304118.',
+      'Upgrade pengalaman mabar dan kolaborasi server Discord-mu dengan Nitro bergaransi tanpa kartu kredit. Pesan sekarang melalui amc.web.id/order atau chat Bot WhatsApp AMC.',
     relatedSlugs: [
       'top-up-valorant-points-vp-murah-via-riot-id',
       'cara-top-up-robux-roblox-murah-tanpa-kartu-kredit',
@@ -1184,7 +1184,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     title: 'Cara Beli Scribd Premium & GetContact Premium Murah di Indonesia (Bayar QRIS)',
     metaTitle: 'Cara Beli Scribd Premium & GetContact Premium Murah (Rp14rb) | AMC',
     metaDescription:
-      'Download dokumen Scribd tanpa upload & cek tag nomor asing GetContact Premium cuma Rp14.000/bulan. Bayar QRIS bergaransi di amc.web.id/order atau wa.me/27748304118.',
+      'Download dokumen Scribd tanpa upload & cek tag nomor asing GetContact Premium cuma Rp14.000/bulan. Bayar QRIS bergaransi di amc.web.id/order atau Bot WhatsApp AMC.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Scribd Premium dan GetContact Premium murah',
@@ -1202,7 +1202,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Dua aplikasi utilitas yang paling sering dibutuhkan saat genting: Scribd Premium untuk unduh dokumen riset dan GetContact Premium untuk cek nomor asing serta anti spam.',
     quickAnswer:
-      'Kamu bisa membeli GetContact Premium (Rp14.000/30 hari) dan Scribd Premium secara instan via QRIS tanpa kartu kredit di Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp wa.me/27748304118. GetContact Premium membuka cek tag tanpa batas dan proteksi spam call, sedangkan Scribd Premium memungkinkan download ribuan PDF, buku, dan makalah secara legal.',
+      'Kamu bisa membeli GetContact Premium (Rp14.000/30 hari) dan Scribd Premium secara instan via QRIS tanpa kartu kredit di Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp AMC. GetContact Premium membuka cek tag tanpa batas dan proteksi spam call, sedangkan Scribd Premium memungkinkan download ribuan PDF, buku, dan makalah secara legal.',
     quickFacts: [
       { label: 'Harga GetContact Premium', value: 'Rp14.000 / 30 Hari (Full Garansi)' },
       { label: 'Fitur GetContact', value: 'Cek tag tanpa batas, siapa lihat tag & anti spam' },
@@ -1243,7 +1243,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'cara-beli-getcontact-scribd',
         heading: 'Cara Beli Cepat Lewat Web Shop atau Bot WA 24 Jam',
         paragraphs: [
-          'Cukup buka amc.web.id/order atau ketik "getcontact" maupun "menu" di Bot WhatsApp wa.me/27748304118. Lakukan pembayaran QRIS dalam hitungan detik dan akses langsung siap digunakan.',
+          'Cukup buka amc.web.id/order atau ketik "getcontact" maupun "menu" di Bot WhatsApp AMC. Lakukan pembayaran QRIS dalam hitungan detik dan akses langsung siap digunakan.',
         ],
       },
     ],
@@ -1262,7 +1262,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Lindungi nomormu dari spam dengan GetContact Premium dan unduh ribuan referensi penting di Scribd tanpa hambatan. Pesan instan lewat amc.web.id/order atau Bot WhatsApp wa.me/27748304118.',
+      'Lindungi nomormu dari spam dengan GetContact Premium dan unduh ribuan referensi penting di Scribd tanpa hambatan. Pesan instan lewat amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'rekomendasi-ai-terbaik-untuk-skripsi-mahasiswa-2026',
       'cara-beli-google-drive-2tb-google-one-murah-aman',

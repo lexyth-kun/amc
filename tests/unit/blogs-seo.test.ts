@@ -49,7 +49,7 @@ describe('AMC SEO & AI-Search Blog System (56+ Articles)', () => {
     }
   });
 
-  it('directs every single blog article closing CTA to both amc.web.id/order and wa.me/27748304118', () => {
+  it('directs every single blog article closing CTA to amc.web.id/order and Bot WhatsApp without exposing raw wa.me text', () => {
     expect(AMC_ORDER_URL).toBe('https://amc.web.id/order');
     expect(AMC_WA_BOT_BASE).toBe('https://wa.me/27748304118');
 
@@ -60,8 +60,8 @@ describe('AMC SEO & AI-Search Blog System (56+ Articles)', () => {
       ).toContain('amc.web.id/order');
       expect(
         post.closingSummary,
-        `Missing wa.me/27748304118 in closingSummary of ${post.slug}`
-      ).toContain('wa.me/27748304118');
+        `Missing Bot WhatsApp / Bot WA reference in closingSummary of ${post.slug}`
+      ).toMatch(/Bot (WhatsApp|WA)/i);
       expect(
         post.quickAnswer,
         `quickAnswer of ${post.slug} should be rich (>= 120 chars) for AI Overviews`
@@ -75,6 +75,13 @@ describe('AMC SEO & AI-Search Blog System (56+ Articles)', () => {
       const botUrl = buildBlogWaBotUrl(post.botKeyword);
       expect(botUrl.startsWith('https://wa.me/27748304118?text=')).toBe(true);
       expect(botUrl).not.toContain('6285117120101');
+    }
+
+    const allStrings = collectStrings(ALL_BLOG_POSTS);
+    for (const str of allStrings) {
+      expect(str, `Found raw wa.me/27748304118 text in blog copy: "${str}"`).not.toContain(
+        'wa.me/27748304118'
+      );
     }
   });
 

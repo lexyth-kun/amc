@@ -560,11 +560,12 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
     await expect(orderCta.locator('a[href="https://order.amc.web.id"]')).toContainText('Order di Web Shop');
     await expect(page.locator('#about-cta-particles-canvas')).toBeVisible();
 
-    // Integrated footer NextPageScrollGate on /about/ points directly to https://order.amc.web.id
+    // Integrated footer NextPageScrollGate on /about/ points directly to https://amc.web.id/order
     const aboutGate = page.locator('footer#kontak #next-page-scroll-gate');
-    await expect(aboutGate).toHaveAttribute('data-next-page-href', 'https://order.amc.web.id');
+    await expect(aboutGate).toHaveAttribute('data-next-page-href', 'https://amc.web.id/order');
     await expect(aboutGate).toHaveAttribute('data-next-page-external', 'true');
-    await expect(aboutGate).toContainText('order.amc.web.id');
+    await expect(aboutGate).toContainText('amc.web.id/order');
+    await expect(aboutGate).not.toContainText('order.amc.web.id');
 
     // Mobile 390px zero horizontal overflow on /about/
     await page.setViewportSize({ width: 390, height: 844 });
@@ -573,9 +574,9 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
     );
     expect(mOverflow).toBeLessThanOrEqual(1);
 
-    // Real overscroll at bottom of /about/ footer redirects directly to https://order.amc.web.id
+    // Real overscroll at bottom of /about/ footer redirects directly to https://amc.web.id/order
     await page.setViewportSize({ width: 1440, height: 900 });
-    await page.route('https://order.amc.web.id/**', async (route) => {
+    await page.route('https://amc.web.id/order**', async (route) => {
       await route.fulfill({
         status: 200,
         contentType: 'text/html',
@@ -596,7 +597,7 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
       await page.waitForTimeout(45);
     }
 
-    await expect(page).toHaveURL(/^https:\/\/order\.amc\.web\.id\/?$/, { timeout: 6000 });
+    await expect(page).toHaveURL(/^https:\/\/amc\.web\.id\/order\/?$/, { timeout: 6000 });
     expect(errors).toEqual([]);
     await ctx.close();
   });
@@ -616,6 +617,9 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
     await page.goto('/blogs/', { waitUntil: 'load' });
     await expect(page.locator('#blogs-main-heading')).toContainText('Akun Premium');
     await expect(page.locator('header nav a[href="/blogs/"]')).toHaveAttribute('aria-current', 'page');
+
+    const blogIndexText = await page.evaluate(() => document.body.innerText);
+    expect(blogIndexText).not.toContain('wa.me/27748304118');
 
     const totalCards = await page.locator('#blog-articles-grid [data-blog-card]').count();
     expect(totalCards).toBeGreaterThanOrEqual(55);
@@ -648,15 +652,21 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
     expect(ldTypes).toContain('FAQPage');
     expect(ldTypes).toContain('BreadcrumbList');
 
-    // Verify mandatory end-of-article CTAs to amc.web.id/order and wa.me/27748304118
+    // Verify mandatory end-of-article CTAs link cleanly to amc.web.id/order and wa.me/27748304118 without exposing raw wa.me text
     const ctaBox = page.locator('#order-sekarang-cta');
     await expect(ctaBox).toBeVisible();
-    await expect(ctaBox.locator('a[href="https://amc.web.id/order"]').first()).toBeVisible();
-    await expect(ctaBox.locator('a[href^="https://wa.me/27748304118"]').first()).toBeVisible();
+    await expect(ctaBox.locator('a[href="https://amc.web.id/order"]').first()).toContainText('Order di Web Shop');
+    await expect(ctaBox.locator('a[href^="https://wa.me/27748304118"]').first()).toContainText('Order Via Bot WA');
 
-    // Anti-slop check on rendered article text
+    // Verify footer NextPageScrollGate displays amc.web.id/order
+    const blogGate = page.locator('footer#kontak #next-page-scroll-gate');
+    await expect(blogGate).toContainText('amc.web.id/order');
+    await expect(blogGate).not.toContainText('order.amc.web.id');
+
+    // Anti-slop & clean link-text check on rendered article text
     const articleText = await page.evaluate(() => document.body.innerText);
     expect(articleText).not.toContain('—');
+    expect(articleText).not.toContain('wa.me/27748304118');
     expect(articleText).not.toMatch(/\b(project|projects|portofolio|klien studio|case study)\b/i);
 
     // Mobile 390px zero horizontal overflow on article page

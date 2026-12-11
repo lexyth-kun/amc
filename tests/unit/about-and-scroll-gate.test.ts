@@ -180,7 +180,7 @@ describe('About Page (Hologram Solo Creator, 3D Flip Reviews, Movable Spheres & 
     expect(decayOverscrollCharge(0.05, 1.0, 0.8)).toBe(0);
   });
 
-  it('routes footer auto-scroll from landing/info pages to /about/ and from /about/ directly to https://order.amc.web.id', () => {
+  it('routes footer auto-scroll from landing/info pages to /about/ and from /about/ directly to https://amc.web.id/order', () => {
     const fromHome = resolveFooterNextPage('/', '/');
     expect(fromHome.href).toBe('/about/');
     expect(fromHome.title).toContain('Tentang');
@@ -190,12 +190,13 @@ describe('About Page (Hologram Solo Creator, 3D Flip Reviews, Movable Spheres & 
     expect(fromSubpathHome.href).toBe('/about/');
 
     const fromAbout = resolveFooterNextPage('/about/', '/');
-    expect(fromAbout.href).toBe('https://order.amc.web.id');
-    expect(fromAbout.title).toContain('order.amc.web.id');
+    expect(fromAbout.href).toBe('https://amc.web.id/order');
+    expect(fromAbout.title).toBe('amc.web.id/order');
+    expect(fromAbout.title).not.toContain('order.amc.web.id');
     expect(fromAbout.external).toBe(true);
 
     const fromSubpathAbout = resolveFooterNextPage('/amc/about/', '/amc');
-    expect(fromSubpathAbout.href).toBe('https://order.amc.web.id');
+    expect(fromSubpathAbout.href).toBe('https://amc.web.id/order');
     expect(fromSubpathAbout.external).toBe(true);
 
     const fromKategori = resolveFooterNextPage('/kategori/', '/');

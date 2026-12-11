@@ -364,12 +364,13 @@ const postJsonLd = buildBlogPostJsonLd(post);
           </section>
         )}
 
-        <!-- Mandatory End-of-Article Purchase CTA (amc.web.id/order & wa.me/27748304118) -->
+        <!-- Mandatory End-of-Article Purchase CTA -->
         <div class="mt-12">
           <BlogCtaBox
             summary={post.closingSummary}
             botKeyword={post.botKeyword}
             botCommandHint={post.botCommandHint}
+            serviceLogo={post.serviceLogo}
           />
         </div>
 
@@ -446,10 +447,10 @@ const postJsonLd = buildBlogPostJsonLd(post);
             </ol>
           </div>
 
-          <!-- Compact Sticky Order Card -->
-          <div class="rounded-card border border-[#7DD3FC] bg-bg-alt p-6 shadow-sm">
-            <div class="flex items-center gap-3">
-              <span class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-line bg-white p-1.5">
+          <!-- Compact Sticky Order Card (Matches /produk/chatgpt/ button style) -->
+          <div class="rounded-card border border-line bg-white p-6 shadow-sm">
+            <div class="flex items-center gap-3 border-b border-line pb-4">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-line bg-bg-alt p-1.5">
                 <img
                   src={withBase(post.serviceLogo)}
                   alt={`Logo ${post.categoryLabel}`}
@@ -468,34 +469,34 @@ const postJsonLd = buildBlogPostJsonLd(post);
               </div>
             </div>
 
-            <p class="m-0 mt-3 text-xs leading-relaxed text-body sm:text-sm">
+            <p class="m-0 mt-3.5 text-xs leading-relaxed text-body sm:text-sm">
               Proses kilat bayar QRIS tanpa kartu kredit, bergaransi penuh, dan didukung 1.266 ulasan terverifikasi (4.8/5).
             </p>
 
             <div class="mt-4 flex flex-col gap-2.5">
               <a
-                href={AMC_ORDER_URL}
+                href={waBotUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="amc-btn-primary w-full !min-h-[46px] !px-4 !py-2.5 !text-sm"
               >
-                <ActionIcon name="shop" size={17} />
-                <span>Beli di amc.web.id/order</span>
+                <ActionIcon name="bot" size={17} />
+                <span>Order Via Bot WA</span>
               </a>
 
               <a
-                href={waBotUrl}
+                href={AMC_ORDER_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="amc-btn-wa w-full !min-h-[46px] !px-4 !py-2.5 !text-sm"
+                class="amc-btn-ghost w-full !min-h-[46px] !px-4 !py-2.5 !text-sm"
               >
-                <ActionIcon name="bot" size={17} />
-                <span>Bot WA wa.me/27748304118</span>
+                <ActionIcon name="shop" size={17} />
+                <span>Order di Web Shop</span>
               </a>
             </div>
 
-            <p class="m-0 mt-3 text-center text-[11px] font-semibold text-body">
-              Tips Bot WA: ketik <code class="rounded bg-white px-1.5 py-0.5 font-mono text-navy">{post.botCommandHint}</code> untuk cek harga live.
+            <p class="m-0 mt-3.5 rounded-xl bg-bg-alt px-3 py-2 text-center text-[11px] font-semibold text-body">
+              Ketik <code class="rounded bg-white px-1.5 py-0.5 font-mono text-navy">{post.botCommandHint}</code> di Bot WA untuk cek stok live.
             </p>
           </div>
 
