@@ -3,11 +3,18 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { computeCardTilt, lerpNumber, nextReelStepIndex } from '@/utils/interaction-math';
 import { computeCountdownParts } from '@/utils/countdown';
 import { formatAnimatedCounter, validateWhatsappOptIn } from '@/utils/newsletter';
+import {
+  computeLiveOrderCount,
+  computeLiveReviewCount,
+  formatLiveOrderLabel,
+  formatLiveReviewLabel,
+} from '@/utils/live-metrics';
 import { getLenis, prefersReducedMotion } from './motion-core';
 
 gsap.registerPlugin(ScrollTrigger);
 
 export function initMilestoneBInteractions(): void {
+  initLiveMetrics();
   initFadeUpBlocks();
   initStaggerGroups();
   initProductCardStaggerAndTilt();
@@ -21,6 +28,21 @@ export function initMilestoneBInteractions(): void {
   initBlogDirectoryControls();
   initBlogReadingProgress();
   initFooterReveal();
+}
+
+function initLiveMetrics(): void {
+  const reviewLabel = formatLiveReviewLabel();
+  const orderLabel = formatLiveOrderLabel();
+
+  document.querySelectorAll<HTMLElement>('[data-live-reviews]').forEach((el) => {
+    const tpl = el.dataset.liveReviews || '{count}';
+    el.textContent = tpl.replace(/\{count\}/g, reviewLabel);
+  });
+
+  document.querySelectorAll<HTMLElement>('[data-live-orders]').forEach((el) => {
+    const tpl = el.dataset.liveOrders || '{count}';
+    el.textContent = tpl.replace(/\{count\}/g, orderLabel);
+  });
 }
 
 function initFadeUpBlocks(): void {
@@ -320,7 +342,14 @@ function initAnimatedCounters(): void {
   if (!els.length) return;
 
   els.forEach((el) => {
-    const target = parseFloat(el.dataset.counterTarget || '0');
+    const liveType = el.dataset.liveCounter;
+    const baseTarget = parseFloat(el.dataset.counterTarget || '0');
+    const target =
+      liveType === 'orders'
+        ? computeLiveOrderCount()
+        : liveType === 'reviews'
+          ? computeLiveReviewCount()
+          : baseTarget;
     const decimals = parseInt(el.dataset.counterDecimals || '0', 10);
     const suffix = el.dataset.counterSuffix || '';
 

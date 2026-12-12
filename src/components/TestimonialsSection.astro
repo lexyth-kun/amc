@@ -54,10 +54,16 @@ import BlueLine from './BlueLine.astro';
           <p class="tabular-nums mt-4 mb-0 font-display text-5xl font-extrabold leading-none tracking-[-0.03em] text-navy">
             {content.testimonials.ratingValue}
           </p>
-          <p class="mt-2 mb-0 text-sm font-bold text-sky-ink">
+          <p
+            data-live-reviews="{count} ulasan terverifikasi"
+            class="mt-2 mb-0 text-sm font-bold text-sky-ink"
+          >
             {content.testimonials.reviewCountLabel}
           </p>
-          <p class="mt-1 mb-0 text-xs font-semibold text-body">
+          <p
+            data-live-orders="{count} order selesai"
+            class="mt-1 mb-0 text-xs font-semibold text-body"
+          >
             {content.testimonials.ordersCountLabel}
           </p>
 

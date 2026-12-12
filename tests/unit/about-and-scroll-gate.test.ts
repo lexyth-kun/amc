@@ -70,7 +70,7 @@ describe('About Page (Hologram Solo Creator, 3D Flip Reviews, Movable Spheres & 
     }
 
     const joined = allStrings.join(' ');
-    expect(joined).toContain('1.266');
+    expect(joined).toContain('2.000+');
     expect(joined).toContain('4.8');
     expect(joined).toContain('500.000++');
   });

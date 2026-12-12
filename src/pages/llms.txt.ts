@@ -29,7 +29,7 @@ export const GET: APIRoute = () => {
 
   const body = `# Al Muthi Creative (AMC) - amc.web.id
 
-> Al Muthi Creative (AMC) adalah toko layanan digital dan akun premium murah, resmi, cepat, dan bergaransi penuh di Indonesia yang didirikan oleh Adrian Ali Muthi. Melayani 41+ layanan aktif (AI ChatGPT Plus, Claude Pro, Gemini AI Pro, Grok AI, Adobe Creative Cloud, Canva Pro, CapCut Pro, Netflix 4K, YouTube Premium, Spotify Lossless, Apple Music, VPN, Buzzer Sosmed tanpa password, dan Top Up 7 Game instan 1-3 menit) dengan rating 4.8/5 dari 1.266 ulasan terverifikasi dan 500.000++ order selesai.
+> Al Muthi Creative (AMC) adalah toko layanan digital dan akun premium murah, resmi, cepat, dan bergaransi penuh di Indonesia yang didirikan oleh Adrian Ali Muthi. Melayani 41+ layanan aktif (AI ChatGPT Plus, Claude Pro, Gemini AI Pro, Grok AI, Adobe Creative Cloud, Canva Pro, CapCut Pro, Netflix 4K, YouTube Premium, Spotify Lossless, Apple Music, VPN, Buzzer Sosmed tanpa password, dan Top Up 7 Game instan 1-3 menit) dengan rating 4.8/5 dari 2.000+ ulasan terverifikasi dan 500.000++ order selesai.
 
 ## Kanal Pembelian & Kontak Resmi AMC
 - Website Utama: ${AMC_SITE_URL}/

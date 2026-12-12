@@ -26,17 +26,21 @@ import BlueLine from './BlueLine.astro';
     <!-- Animated Tabular Counters -->
     <div class="mb-10 grid grid-cols-2 gap-4 lg:grid-cols-4 md:mb-14">
       {
-        content.benefits.counters.map((counter) => (
+        content.benefits.counters.map((counter, idx) => (
           <div class="rounded-card border border-line bg-white p-5 sm:p-7">
             <div
               data-counter-target={counter.target}
               data-counter-decimals={counter.decimals}
               data-counter-suffix={counter.suffix}
+              data-live-counter={idx === 0 ? 'orders' : undefined}
               class="tabular-nums font-display text-3xl font-extrabold tracking-[-0.03em] text-amc sm:text-5xl"
             >
               0{counter.suffix}
             </div>
-            <p class="mt-2 mb-0 text-xs font-bold uppercase tracking-[0.12em] text-navy sm:text-sm">
+            <p
+              data-live-reviews={idx === 1 ? 'Rating toko ({count} ulasan)' : undefined}
+              class="mt-2 mb-0 text-xs font-bold uppercase tracking-[0.12em] text-navy sm:text-sm"
+            >
               {counter.label}
             </p>
           </div>

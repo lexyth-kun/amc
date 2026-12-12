@@ -92,7 +92,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'keamanan-dan-garansi',
         heading: 'Jaminan Garansi dan Dukungan CS 24 Jam',
         paragraphs: [
-          'Salah satu risiko membeli akun murah di tempat tidak jelas adalah penjual menghilang saat akun terkendala login atau sesi terputus. Di Al Muthi Creative, rekam jejak toko terbuka melalui 1.266 ulasan terverifikasi dengan rating 4.8/5 dan lebih dari 500.000++ transaksi sukses.',
+          'Salah satu risiko membeli akun murah di tempat tidak jelas adalah penjual menghilang saat akun terkendala login atau sesi terputus. Di Al Muthi Creative, rekam jejak toko terbuka melalui 2.000+ ulasan terverifikasi dengan rating 4.8/5 dan lebih dari 500.000++ transaksi sukses.',
           'Jika terjadi kendala teknis selama masa aktif, kamu cukup menghubungi Admin CS resmi (+62 851-1712-0101) dengan melampirkan nomor invoice agar tim segera memperbaiki atau mengganti akses sesuai ketentuan garansi.',
         ],
       },
@@ -1146,7 +1146,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'hindari-nitro-ilegal',
         heading: 'Waspada Link Phishing "Free Nitro" dan Pilih Jalur Aman',
         paragraphs: [
-          'Salah satu penipuan paling marak di Discord adalah tautan "Free Discord Nitro" yang mencuri token akunmu. Jangan pernah memindai QR login Discord dari orang asing. Selalu lakukan pembelian melalui toko bereputasi jelas seperti Al Muthi Creative yang memiliki 1.266 ulasan terverifikasi dan panduan aktivasi transparan.',
+          'Salah satu penipuan paling marak di Discord adalah tautan "Free Discord Nitro" yang mencuri token akunmu. Jangan pernah memindai QR login Discord dari orang asing. Selalu lakukan pembelian melalui toko bereputasi jelas seperti Al Muthi Creative yang memiliki 2.000+ ulasan terverifikasi dan panduan aktivasi transparan.',
         ],
       },
       {

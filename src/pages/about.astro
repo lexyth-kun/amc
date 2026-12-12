@@ -405,7 +405,11 @@ const fiveStarIndices = [0, 1, 2, 3, 4];
                 <ul class="m-0 list-none divide-y divide-line border-y border-line p-0">
                   {group.rows.map((row) => (
                     <li class="grid grid-cols-12 items-baseline gap-3 py-4 transition-colors duration-200 hover:bg-white/70 sm:px-3">
-                      <span class="col-span-3 tabular-nums font-display text-base font-extrabold text-sky-ink sm:col-span-2 sm:text-lg">
+                      <span
+                        data-live-reviews={row.label === 'Ulasan Terverifikasi' ? '{count}' : undefined}
+                        data-live-orders={row.label === 'Order Selesai' ? '{count}' : undefined}
+                        class="col-span-3 tabular-nums font-display text-base font-extrabold text-sky-ink sm:col-span-2 sm:text-lg"
+                      >
                         {row.code}
                       </span>
                       <span class="col-span-9 font-display text-sm font-extrabold text-navy sm:col-span-5 sm:text-base">
@@ -671,9 +675,10 @@ const fiveStarIndices = [0, 1, 2, 3, 4];
             href="https://order.amc.web.id/#ulasan"
             target="_blank"
             rel="noopener noreferrer"
+            data-live-reviews="Buka seluruh {count} ulasan di order.amc.web.id/#ulasan →"
             class="inline-flex min-h-[40px] items-center font-display font-extrabold text-sky-ink no-underline hover:underline"
           >
-            Buka seluruh 1.266 ulasan di order.amc.web.id/#ulasan →
+            Buka seluruh 2.000+ ulasan di order.amc.web.id/#ulasan →
           </a>
         </div>
       </div>

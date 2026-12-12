@@ -385,25 +385,15 @@ function initCustomCursor(): void {
       }
       trailCtx.closePath();
 
-      // 1. Pure white clear-water interior + soft light-blue caustic outer shadow ONLY
-      trailCtx.shadowColor = colors.shadowBlue;
-      trailCtx.shadowBlur = 16;
-      trailCtx.shadowOffsetX = 2;
-      trailCtx.shadowOffsetY = 4;
-      trailCtx.fillStyle = `rgba(255, 255, 255, ${(avgLife * 0.88).toFixed(3)})`;
-      trailCtx.fill();
-
-      // 2. Crisp continuous refractive light-blue oil-on-water contour outline (no internal seams)
+      // Single uniform translucent Sky Blue ribbon (consistent across light & dark Flash Sale sections)
       trailCtx.shadowBlur = 0;
       trailCtx.shadowOffsetX = 0;
       trailCtx.shadowOffsetY = 0;
-      const rimGrad = trailCtx.createLinearGradient(tail.x, tail.y, head.x, head.y);
-      rimGrad.addColorStop(0, 'rgba(125, 211, 252, 0)');
-      rimGrad.addColorStop(0.35, colors.outlinePrism);
-      rimGrad.addColorStop(0.75, colors.outlineBlue);
-      rimGrad.addColorStop(1, colors.outlineLight);
-      trailCtx.strokeStyle = rimGrad;
-      trailCtx.lineWidth = 1.35;
+      trailCtx.fillStyle = `rgba(56, 189, 248, ${(avgLife * 0.24).toFixed(3)})`;
+      trailCtx.fill();
+
+      trailCtx.strokeStyle = colors.outlineBlue;
+      trailCtx.lineWidth = 1.25;
       trailCtx.lineJoin = 'round';
       trailCtx.stroke();
 

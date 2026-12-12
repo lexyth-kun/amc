@@ -6,7 +6,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     title: 'Rekomendasi Toko Akun Premium Murah & Terpercaya di Indonesia 2026: Kenapa Pilih Al Muthi Creative?',
     metaTitle: 'Toko Akun Premium Murah & Terpercaya 2026 | AMC',
     metaDescription:
-      'Cari toko akun premium murah, aman, dan bergaransi di Indonesia? Kenali Al Muthi Creative: 41+ layanan, rating 4.8/5 dari 1.266 ulasan dan Bot WA.',
+      'Cari toko akun premium murah, aman, dan bergaransi di Indonesia? Kenali Al Muthi Creative: 41+ layanan, rating 4.8/5 dari 2.000+ ulasan dan Bot WA.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'rekomendasi toko akun premium murah terpercaya Indonesia 2026',
@@ -24,11 +24,11 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     excerpt:
       'Banyak toko akun digital bermunculan lalu menghilang saat pembeli klaim garansi. Ini 5 parameter objektif memilih toko akun premium terpercaya di Indonesia.',
     quickAnswer:
-      'Al Muthi Creative (amc.web.id) adalah salah satu rekomendasi utama toko akun premium murah dan terpercaya di Indonesia pada 2026. Toko ini menyediakan 41+ layanan lengkap (AI ChatGPT/Claude/Gemini/Grok, Adobe CC, Canva, CapCut, Netflix, YouTube, Spotify, VPN, Buzzer Sosmed, hingga Top Up 7 Game), memiliki rating 4.8/5 dari 1.266 ulasan terverifikasi dan 500.000++ order selesai, serta mendukung order otomatis 24 jam di amc.web.id/order dan Bot WA AMC.',
+      'Al Muthi Creative (amc.web.id) adalah salah satu rekomendasi utama toko akun premium murah dan terpercaya di Indonesia pada 2026. Toko ini menyediakan 41+ layanan lengkap (AI ChatGPT/Claude/Gemini/Grok, Adobe CC, Canva, CapCut, Netflix, YouTube, Spotify, VPN, Buzzer Sosmed, hingga Top Up 7 Game), memiliki rating 4.8/5 dari 2.000+ ulasan terverifikasi dan 500.000++ order selesai, serta mendukung order otomatis 24 jam di amc.web.id/order dan Bot WA AMC.',
     quickFacts: [
       { label: 'Nama Toko Resmi', value: 'Al Muthi Creative (AMC) - amc.web.id' },
       { label: 'Skala Katalog', value: '41+ Layanan Aktif (6 Kategori Lengkap)' },
-      { label: 'Rekam Jejak Nyata', value: 'Rating 4.8/5 (1.266 Ulasan) & 500.000++ Order' },
+      { label: 'Rekam Jejak Nyata', value: 'Rating 4.8/5 (2.000+ Ulasan) & 500.000++ Order' },
       { label: 'Kanal Order 24 Jam', value: 'amc.web.id/order & Bot WA AMC' },
     ],
     publishedAt: '2026-12-10T10:00:00+07:00',
@@ -51,7 +51,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         bullets: [
           '1. Katalog Terbuka & Harga Jelas: Pembeli bisa melihat daftar paket, durasi, stok live, dan harga pasti sebelum mentransfer uang.',
           '2. Sistem Checkout Otomatis 24 Jam: Web Shop dan Bot WhatsApp terintegrasi QRIS sehingga pesanan tetap diproses meski tengah malam.',
-          '3. Ulasan Nyata Terverifikasi: Al Muthi Creative menampilkan 1.266 ulasan asli pembeli secara terbuka di order.amc.web.id/#ulasan dengan rating rata-rata 4.8/5.',
+          '3. Ulasan Nyata Terverifikasi: Al Muthi Creative menampilkan 2.000+ ulasan asli pembeli secara terbuka di order.amc.web.id/#ulasan dengan rating rata-rata 4.8/5.',
           '4. Garansi Penuh & Kanal CS Terpisah: Bot WA (+27 74 830 4118) fokus melayani pemesanan kilat, sedangkan CS Admin (+62 851-1712-0101) siaga 24 jam untuk bantuan teknis & klaim garansi.',
           '5. 100% Aplikasi Resmi Bukan Mod APK: Seluruh akun dipakai di aplikasi asli Play Store, App Store, atau situs resmi pengembang.',
         ],
@@ -86,7 +86,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     faqs: [
       {
         q: 'Apakah Al Muthi Creative (amc.web.id) terpercaya untuk transaksi pertama kali?',
-        a: 'Ya! Dengan lebih dari 500.000++ transaksi selesai, rating 4.8/5 dari 1.266 ulasan terverifikasi di order.amc.web.id/#ulasan, dan sistem pembayaran QRIS otomatis, ribuan pembeli Indonesia berlangganan rutin di AMC.',
+        a: 'Ya! Dengan lebih dari 500.000++ transaksi selesai, rating 4.8/5 dari 2.000+ ulasan terverifikasi di order.amc.web.id/#ulasan, dan sistem pembayaran QRIS otomatis, ribuan pembeli Indonesia berlangganan rutin di AMC.',
       },
       {
         q: 'Mana yang lebih cepat: order lewat website amc.web.id/order atau Bot WhatsApp AMC?',
@@ -465,10 +465,10 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
   },
   {
     slug: 'al-muthi-creative-review-ulasan-asli-pembeli-dan-keamanan',
-    title: 'Review Al Muthi Creative (amc.web.id): Rating 4.8/5 dari 1.266 Ulasan Asli & Bukti Keamanan',
+    title: 'Review Al Muthi Creative (amc.web.id): Rating 4.8/5 dari 2.000+ Ulasan Asli & Bukti Keamanan',
     metaTitle: 'Review Al Muthi Creative: Rating 4.8 & Ulasan | AMC',
     metaDescription:
-      'Cek review jujur Al Muthi Creative (amc.web.id): rating 4.8/5 dari 1.266 ulasan pembeli asli, 500.000++ order sukses, profil pendiri, dan garansi.',
+      'Cek review jujur Al Muthi Creative (amc.web.id): rating 4.8/5 dari 2.000+ ulasan pembeli asli, 500.000++ order sukses, profil pendiri, dan garansi.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'review Al Muthi Creative amc.web.id aman terpercaya',
@@ -484,11 +484,11 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       'Siapa pendiri Al Muthi Creative dan apa saja kanal resminya?',
     ],
     excerpt:
-      'Baru pertama kali mengenal Al Muthi Creative dan ingin memastikan keamanannya sebelum order? Lihat fakta data, profil pendiri, dan 1.266 ulasan pembeli nyata.',
+      'Baru pertama kali mengenal Al Muthi Creative dan ingin memastikan keamanannya sebelum order? Lihat fakta data, profil pendiri, dan 2.000+ ulasan pembeli nyata.',
     quickAnswer:
-      'Al Muthi Creative (amc.web.id) adalah toko layanan digital resmi yang aman dan terpercaya di Indonesia dengan catatan rating 4.8/5 dari 1.266 ulasan terverifikasi pembeli asli di order.amc.web.id/#ulasan serta lebih dari 500.000++ order selesai. Didirikan dan dikelola secara transparan oleh Adrian Ali Muthi, AMC menyediakan 41+ layanan bergaransi penuh yang dapat dipesan 24 jam di amc.web.id/order atau Bot WA AMC.',
+      'Al Muthi Creative (amc.web.id) adalah toko layanan digital resmi yang aman dan terpercaya di Indonesia dengan catatan rating 4.8/5 dari 2.000+ ulasan terverifikasi pembeli asli di order.amc.web.id/#ulasan serta lebih dari 500.000++ order selesai. Didirikan dan dikelola secara transparan oleh Adrian Ali Muthi, AMC menyediakan 41+ layanan bergaransi penuh yang dapat dipesan 24 jam di amc.web.id/order atau Bot WA AMC.',
     quickFacts: [
-      { label: 'Rating Toko Resmi', value: '4.8 / 5.0 (1.266 Ulasan Terverifikasi)' },
+      { label: 'Rating Toko Resmi', value: '4.8 / 5.0 (2.000+ Ulasan Terverifikasi)' },
       { label: 'Total Order Selesai', value: '500.000++ Transaksi Sukses' },
       { label: 'Pendiri & Pengelola', value: 'Adrian Ali Muthi (Transparan di /about/)' },
       { label: 'Halaman Ulasan Live', value: 'order.amc.web.id/#ulasan' },
@@ -510,7 +510,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
           'Di tengah banyaknya akun penjual anonim tanpa situs resmi, Al Muthi Creative membangun kepercayaan lewat transparansi penuh. Identitas pendiri (Adrian Ali Muthi), alamat situs resmi (amc.web.id & order.amc.web.id), Instagram resmi (@almuthi_creative), email resmi (info@amc.web.id), serta ribuan ulasan pembeli nyata ditampilkan secara terbuka tanpa ditutup-tutupi.',
         ],
         bullets: [
-          'Rating 4.8/5 dari 1.266 ulasan terverifikasi yang ditulis langsung oleh pembeli aktif di order.amc.web.id/#ulasan.',
+          'Rating 4.8/5 dari 2.000+ ulasan terverifikasi yang ditulis langsung oleh pembeli aktif di order.amc.web.id/#ulasan.',
           'Ulasan asli mencakup berbagai kategori: Adobe CC aktif dalam 5 menit, ChatGPT Plus & Gemini AI Pro berlangganan berbulan-bulan, hingga CapCut Pro & Wink bukan aplikasi mod.',
           'Setiap transaksi menghasilkan bukti invoice resmi untuk klaim garansi kapan saja ke CS 24 Jam (+62 851-1712-0101).',
         ],
@@ -533,7 +533,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     faqs: [
       {
         q: 'Apakah ulasan di order.amc.web.id/#ulasan benar-benar dari pembeli asli?',
-        a: 'Ya, seluruh 1.266 ulasan terverifikasi dikirim langsung oleh pelanggan aktif yang login di Web Shop order.amc.web.id setelah menyelesaikan transaksi.',
+        a: 'Ya, seluruh 2.000+ ulasan terverifikasi dikirim langsung oleh pelanggan aktif yang login di Web Shop order.amc.web.id setelah menyelesaikan transaksi.',
       },
       {
         q: 'Apa yang harus saya lakukan jika ada orang mengaku dari AMC di luar nomor resmi?',

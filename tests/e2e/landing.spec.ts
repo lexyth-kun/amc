@@ -481,7 +481,7 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
     expect(aboutText).toContain('[[ 001 ]]');
     expect(aboutText).toContain('Adrian Ali Muthi');
     expect(aboutText).toContain('PEMBUAT TUNGGAL');
-    expect(aboutText).toContain('1.266');
+    expect(aboutText).toContain('2.000+');
     expect(aboutText).toContain('500.000++');
     expect(aboutText).not.toContain('—');
     expect(aboutText.toLowerCase()).not.toContain('gerakkan bola-bola 3d');

@@ -78,7 +78,7 @@ describe('Single Source of Truth, Official White-Bg Logos, Multi-Page Nav & Anti
   it('links testimonials & reviews directly to official live reviews at https://order.amc.web.id/#ulasan (R-18)', () => {
     expect(content.testimonials.reviewsUrl).toBe('https://order.amc.web.id/#ulasan');
     expect(content.testimonials.ratingValue).toBe('4.8/5');
-    expect(content.testimonials.reviewCountLabel).toContain('1.266');
+    expect(content.testimonials.reviewCountLabel).toContain('2.000+');
   });
 
   it('ensures every local logo path referenced in products.json exists inside public/', () => {

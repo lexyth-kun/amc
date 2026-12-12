@@ -26,20 +26,19 @@ export interface OilWaterColorStops {
  * outline shimmer in light sky blue with a whisper of water-oil iridescence.
  */
 export function computeOilWaterStopColors(
-  phase: number,
+  _phase: number,
   life: number,
-  velocityNorm = 0.5
+  _velocityNorm = 0.5
 ): OilWaterColorStops {
   const alpha = Math.max(0, Math.min(1, life));
-  const blueHue = Math.round(199 + Math.sin(phase * 0.65) * 6);
-  const prismHue = Math.round(206 + Math.sin(phase * 0.95 + velocityNorm) * 28);
+  const skyHue = 199;
 
   return {
     coreWhite: `rgba(255, 255, 255, ${(alpha * 0.56).toFixed(3)})`,
-    outlineLight: `rgba(255, 255, 255, ${(alpha * 0.82).toFixed(3)})`,
-    outlineBlue: `hsla(${blueHue}, 94%, 62%, ${(alpha * 0.58).toFixed(3)})`,
-    outlinePrism: `hsla(${prismHue}, 88%, 74%, ${(alpha * 0.36).toFixed(3)})`,
-    shadowBlue: `hsla(${blueHue}, 92%, 68%, ${(alpha * 0.24).toFixed(3)})`,
+    outlineLight: `hsla(${skyHue}, 93%, 60%, ${(alpha * 0.42).toFixed(3)})`,
+    outlineBlue: `hsla(${skyHue}, 93%, 60%, ${(alpha * 0.42).toFixed(3)})`,
+    outlinePrism: `hsla(${skyHue}, 93%, 60%, ${(alpha * 0.42).toFixed(3)})`,
+    shadowBlue: `hsla(${skyHue}, 93%, 60%, ${(alpha * 0.16).toFixed(3)})`,
   };
 }
 

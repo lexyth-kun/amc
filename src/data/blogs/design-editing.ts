@@ -519,7 +519,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       { label: 'Risiko Mod APK', value: 'Spyware, pencurian OTP, fitur cloud AI mati' },
       { label: 'Keunggulan Akun Resmi', value: 'Unduh dari Play Store/App Store asli, 100% aman' },
       { label: 'Harga Akun Resmi AMC', value: 'Mulai Rp7.000 - Rp30.000 (bukan mod)' },
-      { label: 'Bukti Pembeli', value: 'Rating 4.8/5 dari 1.266 ulasan terverifikasi' },
+      { label: 'Bukti Pembeli', value: 'Rating 4.8/5 dari 2.000+ ulasan terverifikasi' },
     ],
     publishedAt: '2026-12-08T09:00:00+07:00',
     updatedAt: '2026-12-08T09:00:00+07:00',
