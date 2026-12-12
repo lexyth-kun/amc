@@ -180,6 +180,7 @@ const jsonLd = {
     </noscript>
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <link rel="stylesheet" href={withBase('/amc-seasonal.css?v=20261212')} />
   </head>
   <body class="bg-bg text-ink antialiased selection:bg-sky/30 selection:text-navy">
     <a
@@ -211,5 +212,6 @@ const jsonLd = {
     <script>
       import '../scripts/main.ts';
     </script>
+    <script is:inline src={withBase('/amc-seasonal.js?v=20261212')} data-amc-site="amc" defer></script>
   </body>
 </html>
