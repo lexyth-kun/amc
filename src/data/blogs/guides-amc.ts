@@ -4,9 +4,9 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
   {
     slug: 'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
     title: 'Rekomendasi Toko Akun Premium Murah & Terpercaya di Indonesia 2026: Kenapa Pilih Al Muthi Creative?',
-    metaTitle: 'Rekomendasi Toko Akun Premium Murah & Terpercaya Indonesia 2026 | AMC',
+    metaTitle: 'Toko Akun Premium Murah & Terpercaya 2026 | AMC',
     metaDescription:
-      'Mencari toko akun premium murah, aman, dan bergaransi di Indonesia? Kenali Al Muthi Creative (amc.web.id): 41+ layanan, rating 4.8/5 dari 1.266 ulasan & Bot WA 24 jam.',
+      'Cari toko akun premium murah, aman, dan bergaransi di Indonesia? Kenali Al Muthi Creative: 41+ layanan, rating 4.8/5 dari 1.266 ulasan dan Bot WA.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'rekomendasi toko akun premium murah terpercaya Indonesia 2026',
@@ -109,9 +109,9 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
     title: 'Cara Beli Aplikasi Premium Otomatis 24 Jam Lewat Bot WhatsApp AMC',
-    metaTitle: 'Cara Beli Aplikasi Premium via Bot WhatsApp 24 Jam AMC | AMC',
+    metaTitle: 'Cara Beli Aplikasi Premium via Bot WA 24 Jam | AMC',
     metaDescription:
-      'Panduan lengkap pesan aplikasi premium lewat Bot WhatsApp otomatis 24 jam Al Muthi Creative. Cukup ketik menu, pilih aplikasi, scan QRIS, akun langsung aktif!',
+      'Panduan pesan aplikasi premium lewat Bot WhatsApp otomatis 24 jam Al Muthi Creative. Cukup ketik menu, pilih layanan, scan QRIS, akun langsung aktif!',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'cara beli aplikasi premium lewat bot WhatsApp 24 jam',
@@ -209,9 +209,9 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
   {
     slug: 'cara-order-akun-premium-bayar-qris-tanpa-kartu-kredit',
     title: 'Cara Order Akun Premium & Top Up Game Bayar QRIS Tanpa Kartu Kredit (Dana, GoPay, OVO, Bank)',
-    metaTitle: 'Cara Order Akun Premium & Top Up Game Bayar QRIS Tanpa Kartu Kredit | AMC',
+    metaTitle: 'Cara Order Akun Premium Bayar QRIS Tanpa CC | AMC',
     metaDescription:
-      'Panduan lengkap bayar langganan ChatGPT, Adobe, Canva, Netflix, Spotify & Top Up Game pakai QRIS Dana, GoPay, OVO, ShopeePay, BCA, BRI & Mandiri di amc.web.id/order.',
+      'Panduan bayar langganan ChatGPT, Adobe, Canva, Netflix, Spotify, dan Top Up Game pakai QRIS Dana, GoPay, OVO, ShopeePay, dan Bank di amc.web.id/order.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'cara order akun premium bayar QRIS tanpa kartu kredit',
@@ -292,7 +292,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
   {
     slug: 'panduan-garansi-akun-premium-sharing-vs-private-amc',
     title: 'Panduan Lengkap Garansi Akun Premium AMC: Aturan Sharing vs Private & Cara Klaim Cepat',
-    metaTitle: 'Panduan Garansi Akun Premium AMC: Aturan Sharing vs Private | AMC',
+    metaTitle: 'Panduan Garansi Akun Premium Sharing & Private | AMC',
     metaDescription:
       'Pahami sistem Full Garansi di Al Muthi Creative, perbedaan aturan pemakaian akun Sharing vs Private, dan langkah mudah klaim garansi ke CS 24 Jam.',
     category: 'panduan-amc',
@@ -384,9 +384,9 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
   {
     slug: 'peluang-reseller-aplikasi-premium-dan-top-up-game-saldo-amc',
     title: 'Peluang Usaha Reseller Aplikasi Premium & Top Up Game dengan Bot Otomatis dan Saldo AMC',
-    metaTitle: 'Peluang Reseller Aplikasi Premium & Top Up Game (Saldo AMC) | AMC',
+    metaTitle: 'Peluang Reseller Aplikasi Premium & Top Up | AMC',
     metaDescription:
-      'Ingin penghasilan tambahan jadi reseller aplikasi premium (Canva, CapCut, Netflix, AI) & top up game tanpa stok ribet? Manfaatkan Bot 24 Jam & Saldo AMC di amc.web.id/order.',
+      'Ingin penghasilan tambahan jadi reseller aplikasi premium dan top up game tanpa stok ribet? Pakai Bot 24 Jam dan Saldo AMC di amc.web.id/order.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'peluang reseller aplikasi premium dan top up game',
@@ -466,9 +466,9 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
   {
     slug: 'al-muthi-creative-review-ulasan-asli-pembeli-dan-keamanan',
     title: 'Review Al Muthi Creative (amc.web.id): Rating 4.8/5 dari 1.266 Ulasan Asli & Bukti Keamanan',
-    metaTitle: 'Review Al Muthi Creative (amc.web.id): Rating 4.8/5 & 1.266 Ulasan Asli | AMC',
+    metaTitle: 'Review Al Muthi Creative: Rating 4.8 & Ulasan | AMC',
     metaDescription:
-      'Cek review jujur Al Muthi Creative (amc.web.id): rating 4.8/5 dari 1.266 ulasan pembeli asli, 1.300+ order sukses, profil pendiri Adrian Ali Muthi & keamanan transaksi.',
+      'Cek review jujur Al Muthi Creative (amc.web.id): rating 4.8/5 dari 1.266 ulasan pembeli asli, 1.300+ order sukses, profil pendiri, dan garansi aman.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'review Al Muthi Creative amc.web.id aman terpercaya',

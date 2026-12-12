@@ -4,9 +4,9 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
   {
     slug: 'jasa-buzzer-instagram-aman-tanpa-password-followers-likes',
     title: 'Jasa Buzzer Instagram Aman Tanpa Password: Tambah Followers, Likes & Views Reels Terpercaya',
-    metaTitle: 'Jasa Buzzer Instagram Aman Tanpa Password 2026 (Followers & Reels) | AMC',
+    metaTitle: 'Jasa Buzzer Instagram Aman Tanpa Password 2026 | AMC',
     metaDescription:
-      'Tingkatkan kredibilitas akun bisnis & kreator dengan jasa buzzer Instagram aman tanpa password! Tambah followers, likes & views Reels transparan di amc.web.id/order.',
+      'Tingkatkan kredibilitas akun bisnis dengan jasa buzzer Instagram aman tanpa password. Tambah followers, likes, dan views Reels di amc.web.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'jasa buzzer Instagram aman tanpa password',
@@ -99,9 +99,9 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
   {
     slug: 'jasa-buzzer-tiktok-naikkan-views-fyp-tanpa-login',
     title: 'Jasa Buzzer TikTok Aman Tanpa Login: Dorong Views, Likes & Followers Agar Masuk FYP',
-    metaTitle: 'Jasa Buzzer TikTok Aman Tanpa Login 2026 (Views, Likes & Followers) | AMC',
+    metaTitle: 'Jasa Buzzer TikTok Aman Tanpa Login 2026 | AMC',
     metaDescription:
-      'Dorong jangkauan video TikTok dan kredibilitas toko TikTok Shop tanpa login akun! Jasa views, likes & followers TikTok aman via QRIS di amc.web.id/order.',
+      'Dorong jangkauan video TikTok dan kredibilitas TikTok Shop tanpa login akun! Jasa views, likes, dan followers TikTok aman QRIS di amc.web.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'jasa buzzer TikTok aman tanpa login',
@@ -188,9 +188,9 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
   {
     slug: 'jasa-buzzer-shopee-followers-favorit-toko-umkm',
     title: 'Jasa Buzzer Shopee untuk UMKM: Tambah Followers & Favorit Toko Aman Tanpa Seller Centre',
-    metaTitle: 'Jasa Buzzer Shopee UMKM Aman Tanpa Seller Centre 2026 | AMC',
+    metaTitle: 'Jasa Buzzer Shopee UMKM Aman Tanpa Login 2026 | AMC',
     metaDescription:
-      'Bantu toko Shopee barumu tampil lebih meyakinkan bagi calon pembeli! Jasa followers dan favorit produk Shopee 100% aman tanpa akses Seller Centre di amc.web.id/order.',
+      'Bantu toko Shopee barumu tampil lebih meyakinkan! Jasa followers dan favorit produk Shopee 100% aman tanpa akses Seller Centre di amc.web.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'jasa buzzer Shopee followers favorit toko UMKM',
@@ -270,9 +270,9 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
   {
     slug: 'jasa-buzzer-telegram-dan-facebook-tanpa-otp-aman',
     title: 'Jasa Buzzer Telegram (Channel & Grup) dan Facebook Fanpage Aman Tanpa OTP atau Akses Admin',
-    metaTitle: 'Jasa Buzzer Telegram & Facebook Fanpage Aman Tanpa OTP 2026 | AMC',
+    metaTitle: 'Jasa Buzzer Telegram & Facebook Tanpa OTP 2026 | AMC',
     metaDescription:
-      'Bangun komunitas Channel/Grup Telegram dan Facebook Fanpage atau Mode Profesional tanpa kode OTP dan tanpa akses admin! Order aman via QRIS di amc.web.id/order.',
+      'Bangun komunitas Channel/Grup Telegram dan Facebook Fanpage atau Mode Profesional tanpa kode OTP dan akses admin via QRIS di amc.web.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'jasa buzzer Telegram dan Facebook aman tanpa OTP',
@@ -352,9 +352,9 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
   {
     slug: 'cara-aman-menggunakan-jasa-buzzer-sosmed-anti-banned',
     title: 'Cara Aman Menggunakan Jasa Buzzer Sosial Media untuk UMKM & Kreator Agar Akun Tetap Sehat',
-    metaTitle: 'Cara Aman Pakai Jasa Buzzer Sosmed Anti Banned (Panduan 2026) | AMC',
+    metaTitle: 'Cara Aman Pakai Jasa Buzzer Sosmed Anti Banned | AMC',
     metaDescription:
-      'Pelajari 5 aturan aman memakai jasa buzzer Instagram, TikTok, Shopee, FB & Telegram agar akun bisnis tidak kena shadowban dan terhindar dari penipuan login.',
+      'Pelajari 5 aturan aman memakai jasa buzzer Instagram, TikTok, Shopee, FB, dan Telegram agar akun bisnis bebas shadowban dan aman tanpa login.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'cara aman menggunakan jasa buzzer sosmed anti banned',
@@ -436,9 +436,9 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
   {
     slug: 'strategi-naikkan-engagement-sosmed-kombinasi-konten-buzzer',
     title: 'Strategi Naikkan Engagement Instagram, TikTok & Shopee: Kombinasi Konten Pro + Buzzer Aman',
-    metaTitle: 'Strategi Naikkan Engagement Sosmed 2026: Konten Pro + Buzzer Aman | AMC',
+    metaTitle: 'Strategi Naikkan Engagement Sosmed 2026 | AMC',
     metaDescription:
-      'Blueprint lengkap menaikkan engagement Instagram, TikTok & Shopee di 2026: gabungkan desain Canva/CapCut Pro, riset hook AI, dan pemicu Buzzer aman di amc.web.id/order.',
+      'Blueprint naikkan engagement Instagram, TikTok, dan Shopee 2026: padukan Canva/CapCut Pro, riset hook AI, dan Buzzer aman di amc.web.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'strategi naikkan engagement Instagram TikTok Shopee',

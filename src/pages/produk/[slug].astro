@@ -35,7 +35,7 @@ const flashStockPct = detail.flashSale
 ---
 
 <BaseLayout
-  title={`${detail.name} (Update Nov 2026) | Al Muthi Creative`}
+  title={`${detail.name} (2026) | Al Muthi Creative`}
   description={`${detail.tagline} Proses cepat, pembayaran QRIS, garansi penuh AMC.`}
   currentPath={`/produk/${detail.slug}/`}
   showPreloader={false}
@@ -360,7 +360,7 @@ const flashStockPct = detail.flashSale
                   <span class="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-1.5">
                     <img
                       src={withBase(detail.logo)}
-                      alt=""
+                      alt={`Logo ${detail.name}`}
                       width="36"
                       height="36"
                       loading="lazy"

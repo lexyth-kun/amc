@@ -4,9 +4,9 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-expressvpn-murah-indonesia-protokol-lightway',
     title: 'Cara Beli ExpressVPN Murah di Indonesia: Protokol Lightway Cepat, Aman Wi-Fi Publik & No-Logs',
-    metaTitle: 'Cara Beli ExpressVPN Murah Indonesia 2026 (Lightway & No-Logs) | AMC',
+    metaTitle: 'Cara Beli ExpressVPN Murah Lightway 2026 | AMC',
     metaDescription:
-      'Cara beli ExpressVPN murah dan bergaransi di Indonesia bayar QRIS tanpa kartu kredit. Kecepatan tinggi protokol Lightway, kebijakan No-Logs & multi-platform di amc.web.id/order.',
+      'Cara beli ExpressVPN murah dan bergaransi di Indonesia bayar QRIS tanpa kartu kredit. Protokol Lightway cepat dan No-Logs resmi di amc.web.id/order.',
     category: 'vpn-keamanan',
     categoryLabel: 'VPN & Keamanan',
     primaryKeyword: 'cara beli ExpressVPN murah Indonesia',
@@ -87,9 +87,9 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-surfshark-vpn-murah-multi-device',
     title: 'Cara Beli Surfshark VPN Murah di Indonesia: WireGuard, CleanWeb Anti-Iklan & Multi Perangkat',
-    metaTitle: 'Cara Beli Surfshark VPN Murah Indonesia 2026 (WireGuard & CleanWeb) | AMC',
+    metaTitle: 'Cara Beli Surfshark VPN Murah WireGuard 2026 | AMC',
     metaDescription:
-      'Beli Surfshark VPN murah dan bergaransi di Indonesia bayar QRIS. Nikmati kecepatan WireGuard, pemblokir iklan/pelacak CleanWeb & akses katalog global di amc.web.id/order.',
+      'Beli Surfshark VPN murah bergaransi di Indonesia bayar QRIS. Nikmati kecepatan WireGuard, blokir iklan CleanWeb, dan akses global di amc.web.id/order.',
     category: 'vpn-keamanan',
     categoryLabel: 'VPN & Keamanan',
     primaryKeyword: 'cara beli Surfshark VPN murah Indonesia',
@@ -170,9 +170,9 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
   {
     slug: 'expressvpn-vs-surfshark-vpn-mana-terbaik-indonesia',
     title: 'ExpressVPN vs Surfshark VPN 2026: Perbandingan Kecepatan, Privasi & Harga Terbaik di Indonesia',
-    metaTitle: 'ExpressVPN vs Surfshark VPN 2026: Mana Lebih Bagus di Indonesia? | AMC',
+    metaTitle: 'ExpressVPN vs Surfshark VPN 2026 Indonesia | AMC',
     metaDescription:
-      'Bandingkan ExpressVPN (Lightway) vs Surfshark VPN (WireGuard & CleanWeb) dari sisi kecepatan server Singapura/US, privasi, dan harga hemat di amc.web.id/order.',
+      'Bandingkan ExpressVPN (Lightway) vs Surfshark VPN (WireGuard & CleanWeb) dari kecepatan server Singapura/US, privasi, dan harga di amc.web.id/order.',
     category: 'vpn-keamanan',
     categoryLabel: 'VPN & Keamanan',
     primaryKeyword: 'ExpressVPN vs Surfshark VPN 2026 Indonesia',
@@ -257,9 +257,9 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
   {
     slug: 'kapan-butuh-vpn-premium-dan-risiko-vpn-gratisan',
     title: 'Bahaya VPN Gratisan vs VPN Premium Murah: Cara Jaga Privasi Data & Akses Stabil 2026',
-    metaTitle: 'Bahaya VPN Gratisan vs VPN Premium Murah 2026: Fakta Privasi | AMC',
+    metaTitle: 'Bahaya VPN Gratisan vs VPN Premium Murah 2026 | AMC',
     metaDescription:
-      'Kenapa VPN gratisan berbahaya bagi data pribadimu? Pelajari risiko pencatatan log, kebocoran IP & jual data dibanding VPN premium murah di amc.web.id/order.',
+      'Kenapa VPN gratisan berbahaya bagi data pribadimu? Pelajari risiko log, kebocoran IP, dan jual data dibanding VPN premium murah di amc.web.id/order.',
     category: 'vpn-keamanan',
     categoryLabel: 'VPN & Keamanan',
     primaryKeyword: 'bahaya VPN gratisan vs VPN premium murah',

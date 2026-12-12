@@ -208,6 +208,7 @@ export function finishProductPortalEntry(onRevealStart?: () => void): void {
   heroImg.alt = stored.title;
   if (logoImg && stored.logo) {
     logoImg.src = stored.logo;
+    logoImg.alt = `Logo ${stored.title}`;
   }
   if (categoryEl) categoryEl.textContent = stored.category;
   if (titleEl) titleEl.textContent = stored.title;

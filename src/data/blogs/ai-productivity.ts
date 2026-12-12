@@ -4,9 +4,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
     title: 'Cara Beli ChatGPT Plus Murah di Indonesia Tanpa Kartu Kredit (Bayar QRIS)',
-    metaTitle: 'Cara Beli ChatGPT Plus Murah Tanpa Kartu Kredit 2026 (QRIS) | AMC',
+    metaTitle: 'Cara Beli ChatGPT Plus Murah via QRIS 2026 | AMC',
     metaDescription:
-      'Panduan lengkap cara beli ChatGPT Plus (GPT-6.2 Astra & Sol) murah di Indonesia tanpa kartu kredit. Bisa bayar QRIS lewat amc.web.id/order atau Bot WA AMC.',
+      'Panduan cara beli ChatGPT Plus (GPT-6.2 Astra & Sol) murah di Indonesia tanpa kartu kredit. Bayar praktis pakai QRIS lewat amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli ChatGPT Plus murah tanpa kartu kredit',
@@ -123,9 +123,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'perbedaan-chatgpt-plus-private-vs-sharing-mana-lebih-aman',
     title: 'Perbedaan ChatGPT Plus Private vs Sharing: Harga, Privasi & Mana yang Lebih Aman?',
-    metaTitle: 'ChatGPT Plus Private vs Sharing: Perbedaan & Tips Pilih 2026 | AMC',
+    metaTitle: 'ChatGPT Plus Private vs Sharing: Beda & Tips | AMC',
     metaDescription:
-      'Bingung pilih ChatGPT Plus Private atau Sharing? Simak perbandingan lengkap privasi, kuota pesan, risiko limit, harga, dan cara beli bergaransi di amc.web.id/order.',
+      'Bingung pilih ChatGPT Plus Private atau Sharing? Simak perbandingan privasi, kuota pesan, risiko limit, harga, dan garansi resmi di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'perbedaan ChatGPT Plus Private vs Sharing',
@@ -232,9 +232,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-langganan-claude-pro-murah-indonesia-opus-sonnet',
     title: 'Cara Langganan Claude Pro Murah di Indonesia: Akses Opus 5.5, Sonnet 5.5 & Fable 5.2',
-    metaTitle: 'Cara Langganan Claude Pro Murah Indonesia (Opus 5.5 & Sonnet 5.5) | AMC',
+    metaTitle: 'Cara Langganan Claude Pro Murah Indonesia 2026 | AMC',
     metaDescription:
-      'Cara beli dan langganan Claude Pro murah di Indonesia bayar QRIS. Nikmati Claude Opus 5.5, Sonnet 5.5 1M konteks & Fable 5.2 bergaransi di amc.web.id/order.',
+      'Cara beli dan langganan Claude Pro murah di Indonesia bayar QRIS. Nikmati Claude Opus 5.5, Sonnet 5.5 1M konteks, dan Fable 5.2 di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara langganan Claude Pro murah Indonesia',
@@ -348,9 +348,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
     title: 'ChatGPT Plus vs Claude Pro vs Gemini AI Pro 2026: Mana AI Terbaik untuk Kamu?',
-    metaTitle: 'ChatGPT Plus vs Claude Pro vs Gemini AI Pro 2026: Perbandingan Lengkap | AMC',
+    metaTitle: 'ChatGPT Plus vs Claude Pro vs Gemini Pro 2026 | AMC',
     metaDescription:
-      'Perbandingan jujur ChatGPT Plus (GPT-6.2), Claude Pro (Opus 5.5) vs Gemini AI Pro (Gemini 4 & 2TB Drive) untuk coding, skripsi, konten & bisnis. Cek harga di AMC.',
+      'Perbandingan jujur ChatGPT Plus (GPT-6.2), Claude Pro (Opus 5.5), dan Gemini AI Pro 2TB untuk coding, skripsi, konten, dan bisnis. Cek di AMC.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'ChatGPT Plus vs Claude Pro vs Gemini AI Pro 2026',
@@ -457,9 +457,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-gemini-ai-pro-murah-google-one-2tb-veo-3',
     title: 'Cara Beli Gemini AI Pro Murah dengan Bonus Google Drive 2TB & Veo 3 (Invite Email Pribadi)',
-    metaTitle: 'Cara Beli Gemini AI Pro Murah + Google Drive 2TB & Veo 3 | AMC',
+    metaTitle: 'Cara Beli Gemini AI Pro + Google Drive 2TB | AMC',
     metaDescription:
-      'Beli Gemini AI Pro (Gemini 4 Hydrogen, Neon, Carbon) invite resmi ke email pribadimu plus Google Drive 2TB & Veo 3 mulai Rp25.000. Order di amc.web.id/order.',
+      'Beli Gemini AI Pro (Gemini 4) invite resmi ke email pribadi plus Google Drive 2TB dan Veo 3 mulai Rp25.000 bayar QRIS di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Gemini AI Pro murah Google Drive 2TB',
@@ -565,9 +565,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-langganan-grok-ai-supergrok-murah-indonesia',
     title: 'Cara Langganan Grok AI (SuperGrok 4.7) Murah di Indonesia Tanpa Kartu Kredit',
-    metaTitle: 'Cara Langganan Grok AI (SuperGrok 4.7) Murah Indonesia QRIS | AMC',
+    metaTitle: 'Cara Langganan Grok AI (SuperGrok 4.7) QRIS | AMC',
     metaDescription:
-      'Panduan cara beli dan langganan Grok AI (SuperGrok 4.7 & Imagine Video 1.5) murah di Indonesia via QRIS tanpa kartu kredit. Order di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Panduan cara beli dan langganan Grok AI (SuperGrok 4.7 & Imagine Video 1.5) murah di Indonesia via QRIS tanpa kartu kredit di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara langganan Grok AI SuperGrok murah Indonesia',
@@ -667,9 +667,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'rekomendasi-ai-terbaik-untuk-skripsi-mahasiswa-2026',
     title: '7 Rekomendasi AI & Aplikasi Premium Terbaik untuk Skripsi Mahasiswa 2026',
-    metaTitle: '7 AI & Aplikasi Terbaik untuk Skripsi Mahasiswa 2026 (Hemat) | AMC',
+    metaTitle: '7 AI & Aplikasi Terbaik untuk Skripsi 2026 | AMC',
     metaDescription:
-      'Daftar 7 AI dan aplikasi premium wajib mahasiswa untuk skripsi 2026: Claude Pro, ChatGPT Plus, Gemini AI Pro 2TB, Scribd, Canva Pro & Zoom Pro. Hemat di amc.web.id/order.',
+      'Daftar 7 AI dan aplikasi wajib mahasiswa untuk skripsi 2026: Claude Pro, ChatGPT Plus, Gemini AI Pro 2TB, Scribd, Canva, dan Zoom di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'rekomendasi AI terbaik untuk skripsi mahasiswa 2026',
@@ -778,9 +778,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'rekomendasi-ai-coding-terbaik-developer-indonesia',
     title: 'Rekomendasi AI Coding Terbaik untuk Programmer & Developer Indonesia 2026',
-    metaTitle: 'AI Coding Terbaik untuk Programmer Indonesia 2026 (Claude, GPT, Gemini) | AMC',
+    metaTitle: 'AI Coding Terbaik untuk Programmer 2026 | AMC',
     metaDescription:
-      'Ulasan AI coding terbaik 2026: Claude Opus 5.5, ChatGPT Plus GPT-6.2 Sol & Gemini 4 Carbon. Bandingkan performa debugging, arsitektur & cara beli hemat di amc.web.id/order.',
+      'Ulasan AI coding terbaik 2026: Claude Opus 5.5, ChatGPT GPT-6.2 Sol, dan Gemini 4 Carbon. Bandingkan performa dan harga hemat di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'rekomendasi AI coding terbaik 2026',
@@ -884,9 +884,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-zoom-pro-murah-tanpa-batas-40-menit',
     title: 'Cara Beli Zoom Pro Murah di Indonesia: Meeting 30 Jam Tanpa Terputus & AI Companion',
-    metaTitle: 'Cara Beli Zoom Pro Murah Indonesia (Tanpa Batas 40 Menit) | AMC',
+    metaTitle: 'Cara Beli Zoom Pro Murah Bebas 40 Menit 2026 | AMC',
     metaDescription:
-      'Cara beli Zoom Pro murah di Indonesia bayar QRIS. Bebas batas 40 menit (meeting hingga 30 jam), Cloud Recording & Zoom AI Companion. Order di amc.web.id/order.',
+      'Cara beli Zoom Pro murah di Indonesia bayar QRIS. Bebas batas 40 menit (meeting hingga 30 jam), Cloud Recording, dan AI Companion di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Zoom Pro murah Indonesia',
@@ -992,9 +992,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-google-drive-2tb-google-one-murah-aman',
     title: 'Cara Beli Google Drive 2TB / Google One Murah & Aman untuk Backup Foto dan Kerja',
-    metaTitle: 'Cara Beli Google Drive 2TB (Google One) Murah & Aman 2026 | AMC',
+    metaTitle: 'Cara Beli Google Drive 2TB (Google One) 2026 | AMC',
     metaDescription:
-      'Penyimpanan Gmail & Google Photos penuh? Pelajari cara beli Google Drive 2TB / Google One murah, privat, dan aman bayar QRIS di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Penyimpanan Gmail dan Google Photos penuh? Pelajari cara beli Google Drive 2TB / Google One murah, privat, dan aman bayar QRIS di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Google Drive 2TB murah aman',
@@ -1092,9 +1092,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-discord-nitro-murah-indonesia-qris',
     title: 'Cara Beli Discord Nitro Murah di Indonesia via QRIS: Server Boost & Streaming 4K',
-    metaTitle: 'Cara Beli Discord Nitro Murah Indonesia QRIS (2 Server Boost) | AMC',
+    metaTitle: 'Cara Beli Discord Nitro Murah QRIS (2 Boost) | AMC',
     metaDescription:
-      'Cara beli Discord Nitro murah di Indonesia via QRIS tanpa kartu kredit. Nikmati streaming 4K 60fps, upload 500MB, 2 Server Boost & profil animasi di amc.web.id/order.',
+      'Cara beli Discord Nitro murah di Indonesia via QRIS tanpa kartu kredit. Nikmati streaming 4K, upload 500MB, dan 2 Server Boost di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Discord Nitro murah QRIS',
@@ -1182,9 +1182,9 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-scribd-premium-dan-getcontact-premium-murah',
     title: 'Cara Beli Scribd Premium & GetContact Premium Murah di Indonesia (Bayar QRIS)',
-    metaTitle: 'Cara Beli Scribd Premium & GetContact Premium Murah (Rp14rb) | AMC',
+    metaTitle: 'Beli Scribd & GetContact Premium Rp14rb 2026 | AMC',
     metaDescription:
-      'Download dokumen Scribd tanpa upload & cek tag nomor asing GetContact Premium cuma Rp14.000/bulan. Bayar QRIS bergaransi di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Download dokumen Scribd tanpa upload dan cek tag nomor asing GetContact Premium cuma Rp14.000/bulan via QRIS bergaransi di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Scribd Premium dan GetContact Premium murah',

@@ -4,9 +4,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-animasi-video-ai-pakai-claude-remotion-manim',
     title: 'Cara Buat Animasi Video AI Pakai Claude (Remotion, Manim & Motion Graphics 2026)',
-    metaTitle: 'Cara Buat Animasi Video AI Pakai Claude (Remotion & Manim 2026) | AMC',
+    metaTitle: 'Cara Buat Animasi Video AI Pakai Claude 2026 | AMC',
     metaDescription:
-      'Tutorial lengkap cara buat animasi video AI, explainer 60fps & motion graphics pakai Claude Pro (Opus 5.5 & Sonnet 5.5) dengan Remotion dan Manim. Beli Claude Pro di amc.web.id/order.',
+      'Tutorial cara buat animasi video AI 60fps pakai Claude Pro (Opus 5.5 & Sonnet 5.5) dengan Remotion dan Manim. Order Claude Pro di amc.web.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat animasi video AI pakai Claude',
@@ -123,9 +123,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-animasi-video-ai-pakai-codex-dan-chatgpt-plus',
     title: 'Cara Buat Animasi Video AI & Motion Graphics Pakai OpenAI Codex dan ChatGPT Plus (GPT-6.2)',
-    metaTitle: 'Cara Buat Animasi Video AI Pakai Codex & ChatGPT Plus 2026 | AMC',
+    metaTitle: 'Cara Buat Animasi Video AI Pakai Codex & GPT 2026 | AMC',
     metaDescription:
-      'Panduan membuat animasi video AI, visualisasi data & skrip otomatis FFmpeg/Manim/Remotion memakai OpenAI Codex & ChatGPT Plus GPT-6.2. Order di amc.web.id/order.',
+      'Panduan membuat animasi video AI dan visualisasi data otomatis pakai OpenAI Codex dan ChatGPT Plus GPT-6.2. Beli akun hemat di amc.web.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat animasi video AI pakai Codex',
@@ -220,9 +220,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-animasi-video-ai-pakai-google-antigravity-gemini',
     title: 'Cara Buat Animasi Video AI, Motion Web & Veo 3 Pakai Google Antigravity + Gemini AI Pro',
-    metaTitle: 'Cara Buat Animasi Video AI Pakai Google Antigravity & Gemini 2026 | AMC',
+    metaTitle: 'Animasi Video AI Pakai Google Antigravity 2026 | AMC',
     metaDescription:
-      'Tutorial buat animasi video AI, motion graphics interaktif & video sinematik Veo 3 menggunakan Google Antigravity (AGY) + Gemini 4. Dapatkan Gemini AI Pro di amc.web.id/order.',
+      'Tutorial buat animasi video AI dan video sinematik Veo 3 dengan Google Antigravity (AGY) dan Gemini 4. Beli Gemini AI Pro di amc.web.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat animasi video AI pakai Google Antigravity',
@@ -321,9 +321,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-website-pakai-claude-dari-nol-sampai-online',
     title: 'Cara Buat Website Pakai Claude AI dari Nol Sampai Online Gratis (HTML, Astro & Cloudflare Pages)',
-    metaTitle: 'Cara Buat Website Pakai Claude AI dari Nol Sampai Online 2026 | AMC',
+    metaTitle: 'Cara Buat Website Pakai Claude dari Nol 2026 | AMC',
     metaDescription:
-      'Panduan langkah demi langkah cara buat website profesional, landing page UMKM & toko online pakai Claude Pro sampai live di Cloudflare Pages. Order Claude Pro di amc.web.id/order.',
+      'Panduan cara buat website profesional, landing page UMKM, dan toko online pakai Claude Pro sampai live di Cloudflare Pages. Order di amc.web.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat website pakai Claude',
@@ -419,9 +419,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-aplikasi-android-ios-web-pakai-claude-code',
     title: 'Cara Buat Aplikasi Web, Android & iOS Pakai Claude Pro & Claude Code Tanpa Pusing Coding Manual',
-    metaTitle: 'Cara Buat Aplikasi Android, iOS & Web Pakai Claude AI 2026 | AMC',
+    metaTitle: 'Cara Buat Aplikasi Android & Web Pakai Claude | AMC',
     metaDescription:
-      'Tutorial cara buat aplikasi kasir UMKM, aplikasi mobile Android/iOS (React Native/Flutter) & web app SaaS pakai Claude Pro & Claude Code. Beli Claude Pro di amc.web.id/order.',
+      'Tutorial cara buat aplikasi kasir UMKM, aplikasi Android/iOS, dan web app SaaS pakai Claude Pro dan Claude Code. Beli Claude Pro di amc.web.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat aplikasi pakai Claude',
@@ -519,9 +519,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-aplikasi-dan-website-pakai-openai-codex-agent',
     title: 'Cara Buat Website & Aplikasi Otomatis Pakai OpenAI Codex Agent (ChatGPT Plus 2026)',
-    metaTitle: 'Cara Buat Website & Aplikasi Pakai OpenAI Codex Agent 2026 | AMC',
+    metaTitle: 'Buat Website & Aplikasi Pakai OpenAI Codex 2026 | AMC',
     metaDescription:
-      'Pelajari cara pakai OpenAI Codex Agent di ChatGPT Plus (GPT-6.2 Astra & Sol) untuk menulis fitur, memperbaiki bug, menjalankan unit test & PR GitHub otomatis.',
+      'Pelajari cara pakai OpenAI Codex Agent di ChatGPT Plus (GPT-6.2) untuk menulis fitur, perbaiki bug, jalankan unit test, dan buat PR GitHub otomatis.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat aplikasi dan website pakai OpenAI Codex',
@@ -608,9 +608,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-pakai-google-antigravity-ide-agent-coding-2026',
     title: 'Panduan Lengkap Google Antigravity 2026: Agentic IDE, Antigravity 2.0, CLI (agy) & Multi-Agent',
-    metaTitle: 'Panduan Google Antigravity 2026: IDE, App 2.0, CLI agy & Skills | AMC',
+    metaTitle: 'Panduan Google Antigravity 2026: IDE & CLI agy | AMC',
     metaDescription:
-      'Kenali ekosistem Google Antigravity (AGY) 2026: Antigravity IDE, Antigravity 2.0, CLI agy, Multi-Agent Subagents, Skills, MCP & Browser Testing otomatis.',
+      'Kenali ekosistem Google Antigravity (AGY) 2026: Antigravity IDE, App 2.0, CLI agy, Multi-Agent Subagents, Skills, MCP, dan Browser Testing otomatis.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'panduan lengkap Google Antigravity 2026',
@@ -708,9 +708,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'vibe-coding-2026-claude-vs-codex-vs-google-antigravity',
     title: 'Tren Vibe Coding 2026: Perbandingan Claude Code vs OpenAI Codex vs Google Antigravity',
-    metaTitle: 'Vibe Coding 2026: Claude Code vs OpenAI Codex vs Google Antigravity | AMC',
+    metaTitle: 'Claude Code vs OpenAI Codex vs Antigravity 2026 | AMC',
     metaDescription:
-      'Perbandingan paling dicari developer 2026: Claude Code (Opus 5.5) vs OpenAI Codex (GPT-6.2) vs Google Antigravity (AGY). Mana terbaik untuk bikin web, app & animasi?',
+      'Perbandingan lengkap developer 2026: Claude Code (Opus 5.5) vs OpenAI Codex (GPT-6.2) vs Google Antigravity (AGY) untuk bikin web, app, dan animasi.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'vibe coding 2026 Claude vs Codex vs Google Antigravity',
@@ -802,9 +802,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-video-ai-sinematik-veo-3-grok-imagine-capcut',
     title: 'Cara Buat Video AI Sinematik & Iklan Produk Pakai Gemini Veo 3, Grok Imagine 1.5 & CapCut Pro',
-    metaTitle: 'Cara Buat Video AI Sinematik: Veo 3, Grok Imagine 1.5 & CapCut Pro | AMC',
+    metaTitle: 'Buat Video AI Sinematik: Veo 3, Grok & CapCut | AMC',
     metaDescription:
-      'Tutorial buat video AI sinematik realistis & iklan produk UMKM pakai Gemini Veo 3, Grok Imagine Video 1.5 & finishing 4K di CapCut Pro. Hemat di amc.web.id/order.',
+      'Tutorial buat video AI sinematik realistis dan iklan UMKM pakai Gemini Veo 3, Grok Imagine 1.5, plus finishing 4K CapCut Pro di amc.web.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat video AI sinematik Veo 3 Grok Imagine',
@@ -886,9 +886,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-landing-page-3d-interaktif-pakai-claude-threejs',
     title: 'Cara Buat Landing Page 3D Interaktif ala Studio Kreatif Pakai Claude Pro, Three.js & GSAP',
-    metaTitle: 'Cara Buat Landing Page 3D Interaktif Pakai Claude, Three.js & GSAP | AMC',
+    metaTitle: 'Buat Landing Page 3D Pakai Claude & Three.js | AMC',
     metaDescription:
-      'Pelajari cara bikin website landing page 3D interaktif dengan scroll sinematik ala studio kreatif memakai Claude Pro, Three.js, GSAP ScrollTrigger & Astro.',
+      'Pelajari cara bikin landing page 3D interaktif dengan scroll sinematik ala studio kreatif memakai Claude Pro, Three.js, GSAP ScrollTrigger, dan Astro.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat landing page 3D interaktif pakai Claude',
@@ -969,9 +969,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'cara-buat-bot-whatsapp-toko-online-pakai-claude-dan-codex',
     title: 'Cara Buat Bot WhatsApp Toko Online Otomatis & Pembayaran QRIS Pakai Claude Pro dan Codex',
-    metaTitle: 'Cara Buat Bot WhatsApp Toko Online & QRIS Pakai Claude & Codex | AMC',
+    metaTitle: 'Buat Bot WhatsApp Toko Online Pakai Claude AI | AMC',
     metaDescription:
-      'Panduan membangun Bot WhatsApp toko online otomatis 24 jam lengkap dengan katalog, cek stok SQLite & QRIS memakai Claude Pro dan OpenAI Codex. Order AI di amc.web.id/order.',
+      'Panduan bikin Bot WhatsApp toko online otomatis 24 jam dengan katalog, stok SQLite, dan QRIS pakai Claude Pro dan Codex. Cek di amc.web.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat bot WhatsApp toko online pakai Claude dan Codex',
@@ -1053,9 +1053,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
   {
     slug: 'daftar-prompt-claude-codex-antigravity-bikin-animasi-website-aplikasi',
     title: '20+ Prompt Siap Pakai Claude, Codex & Google Antigravity (Bikin Animasi Video, Website & Aplikasi)',
-    metaTitle: '20+ Prompt Claude, Codex & Antigravity: Animasi, Web & App 2026 | AMC',
+    metaTitle: '20+ Prompt Claude, Codex & Antigravity 2026 | AMC',
     metaDescription:
-      'Kumpulan prompt teruji siap copy-paste untuk Claude Pro, OpenAI Codex & Google Antigravity guna membuat animasi video AI, landing page SEO, aplikasi mobile & bot WA.',
+      'Kumpulan prompt siap pakai untuk Claude Pro, OpenAI Codex, dan Google Antigravity guna membuat animasi video AI, website SEO, aplikasi, dan bot WA.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'prompt Claude Codex Antigravity buat animasi website aplikasi',

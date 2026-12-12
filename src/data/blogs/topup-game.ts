@@ -4,9 +4,9 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
   {
     slug: 'top-up-diamond-mobile-legends-mlbb-murah-cepat-qris',
     title: 'Top Up Diamond Mobile Legends (MLBB) & Weekly Diamond Pass Murah via QRIS (Masuk 1-3 Menit)',
-    metaTitle: 'Top Up Diamond MLBB & Weekly Diamond Pass Murah QRIS 1-3 Menit | AMC',
+    metaTitle: 'Top Up Diamond MLBB & WDP Murah QRIS 1-3 Menit | AMC',
     metaDescription:
-      'Top up Diamond Mobile Legends (MLBB) dan Weekly Diamond Pass (WDP) murah, 100% legal tanpa login akun, proses kilat 1-3 menit via QRIS di amc.web.id/order.',
+      'Top up Diamond Mobile Legends (MLBB) dan Weekly Diamond Pass (WDP) murah, legal tanpa login akun, proses kilat 1-3 menit QRIS di amc.web.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up diamond Mobile Legends MLBB murah QRIS',
@@ -94,9 +94,9 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
   {
     slug: 'cara-top-up-robux-roblox-murah-tanpa-kartu-kredit',
     title: 'Cara Top Up Robux Roblox Murah di Indonesia Tanpa Kartu Kredit: Bayar QRIS & Proses Cepat',
-    metaTitle: 'Cara Top Up Robux Roblox Murah Tanpa Kartu Kredit 2026 (QRIS) | AMC',
+    metaTitle: 'Cara Top Up Robux Roblox Murah QRIS 2026 | AMC',
     metaDescription:
-      'Cara beli Robux Roblox & voucher resmi murah di Indonesia tanpa kartu kredit. Bayar mudah pakai QRIS Dana, GoPay, OVO atau Bank di amc.web.id/order.',
+      'Cara beli Robux Roblox dan voucher resmi murah di Indonesia tanpa kartu kredit. Bayar pakai QRIS Dana, GoPay, OVO, atau Bank di amc.web.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'cara top up Robux Roblox murah tanpa kartu kredit',
@@ -172,9 +172,9 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
   {
     slug: 'top-up-valorant-points-vp-murah-via-riot-id',
     title: 'Top Up Valorant Points (VP) Murah & Aman via Riot ID Tanpa Password (Aktif 1-3 Menit)',
-    metaTitle: 'Top Up Valorant Points (VP) Murah via Riot ID 1-3 Menit (QRIS) | AMC',
+    metaTitle: 'Top Up Valorant Points (VP) Murah via Riot ID | AMC',
     metaDescription:
-      'Beli Valorant Points (VP) murah untuk Battle Pass, Night Market & skin bundle! Cukup pakai Riot ID#Tag tanpa password, proses 1-3 menit via QRIS di amc.web.id/order.',
+      'Beli Valorant Points (VP) murah untuk Battle Pass, Night Market, dan skin bundle via Riot ID#Tag tanpa password. Proses 1-3 menit di amc.web.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up Valorant Points VP murah via Riot ID',
@@ -254,9 +254,9 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
   {
     slug: 'top-up-diamond-free-fire-ff-dan-membership-murah',
     title: 'Top Up Diamond Free Fire (FF) & Membership Mingguan/Bulanan Murah 24 Jam via QRIS',
-    metaTitle: 'Top Up Diamond Free Fire (FF) & Membership Murah 24 Jam QRIS | AMC',
+    metaTitle: 'Top Up Diamond Free Fire (FF) Murah QRIS | AMC',
     metaDescription:
-      'Top up Diamond Free Fire (FF) dan Membership Mingguan/Bulanan murah, legal via Player ID tanpa login, masuk 1-3 menit 24 jam via QRIS di amc.web.id/order.',
+      'Top up Diamond Free Fire (FF) dan Membership Mingguan/Bulanan murah, legal via Player ID tanpa login, masuk 1-3 menit via QRIS di amc.web.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up diamond Free Fire FF murah 24 jam',
@@ -336,9 +336,9 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
   {
     slug: 'top-up-uc-pubg-mobile-murah-royale-pass-instan',
     title: 'Top Up UC PUBG Mobile Murah untuk Royale Pass: Proses Otomatis 1-3 Menit Tanpa Login Akun',
-    metaTitle: 'Top Up UC PUBG Mobile Murah Royale Pass 1-3 Menit (QRIS) | AMC',
+    metaTitle: 'Top Up UC PUBG Mobile Murah 1-3 Menit QRIS | AMC',
     metaDescription:
-      'Top up Unknown Cash (UC) PUBG Mobile Indonesia murah & legal via Character ID tanpa login akun! Siap untuk Royale Pass & Lucky Spin 24 jam di amc.web.id/order.',
+      'Top up Unknown Cash (UC) PUBG Mobile murah dan legal via Character ID tanpa login akun! Siap untuk Royale Pass dan Lucky Spin di amc.web.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up UC PUBG Mobile murah Royale Pass',
@@ -414,9 +414,9 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
   {
     slug: 'top-up-genshin-impact-welkin-moon-genesis-crystals-legal',
     title: 'Top Up Genshin Impact Legal (Welkin Moon & Genesis Crystals) via UID & Server: Anti Minus!',
-    metaTitle: 'Top Up Genshin Impact Legal (Welkin & Genesis Crystals) Anti Minus | AMC',
+    metaTitle: 'Top Up Genshin Impact Legal (Welkin & GC) | AMC',
     metaDescription:
-      'Top up Blessing of the Welkin Moon dan Genesis Crystals Genshin Impact 100% legal cukup pakai UID & Server! Anti Primogem minus, bayar QRIS 24 jam di amc.web.id/order.',
+      'Top up Welkin Moon dan Genesis Crystals Genshin Impact 100% legal cukup pakai UID dan Server! Anti minus, bayar QRIS 24 jam di amc.web.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up Genshin Impact legal Welkin Moon anti minus',
@@ -497,7 +497,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
   {
     slug: 'top-up-honor-of-kings-hok-tokens-murah-24-jam',
     title: 'Top Up Honor of Kings (HOK Tokens & Honor Pass) Murah 24 Jam via QRIS di Indonesia',
-    metaTitle: 'Top Up Honor of Kings (HOK Tokens & Honor Pass) Murah 24 Jam | AMC',
+    metaTitle: 'Top Up Honor of Kings (HOK Tokens) Murah QRIS | AMC',
     metaDescription:
       'Top up HOK Tokens dan Honor Pass Honor of Kings murah, legal, proses 1-3 menit 24 jam via QRIS tanpa login akun. Order mudah di amc.web.id/order.',
     category: 'topup-game',
@@ -579,9 +579,9 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
   {
     slug: 'tips-memilih-tempat-top-up-game-legal-anti-banned',
     title: '6 Ciri Tempat Top Up Game Legal, Murah & Anti Banned di Indonesia (Hindari Diamond Ilegal!)',
-    metaTitle: '6 Ciri Tempat Top Up Game Legal & Anti Banned Indonesia 2026 | AMC',
+    metaTitle: '6 Ciri Tempat Top Up Game Legal Anti Banned | AMC',
     metaDescription:
-      'Jangan sampai akun game kesayangan kena ban atau minus diamond! Pelajari 6 ciri toko top up game legal, cepat 1-3 menit & terpercaya seperti Al Muthi Creative.',
+      'Jangan sampai akun game kena ban atau minus diamond! Cek 6 ciri toko top up game legal, proses 1-3 menit, dan terpercaya seperti Al Muthi Creative.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'ciri tempat top up game legal anti banned Indonesia',

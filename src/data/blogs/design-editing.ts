@@ -4,9 +4,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-adobe-creative-cloud-all-apps-murah-resmi',
     title: 'Cara Beli Adobe Creative Cloud All Apps Murah & Bergaransi (Photoshop, Premiere, After Effects)',
-    metaTitle: 'Cara Beli Adobe Creative Cloud All Apps Murah 2026 (Firefly AI) | AMC',
+    metaTitle: 'Cara Beli Adobe Creative Cloud All Apps 2026 | AMC',
     metaDescription:
-      'Beli Adobe Creative Cloud All Apps 20+ (Photoshop, Premiere, After Effects, Illustrator & Firefly AI MAX 2026) mulai Rp75rb-Rp125rb bayar QRIS di amc.web.id/order.',
+      'Beli Adobe Creative Cloud All Apps 20+ (Photoshop, Premiere, After Effects, Firefly AI 2026) mulai Rp75rb-Rp125rb bayar QRIS di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Adobe Creative Cloud All Apps murah',
@@ -113,9 +113,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'adobe-cc-vs-adobe-express-perbedaan-dan-harga-2026',
     title: 'Adobe Creative Cloud vs Adobe Express 2026: Perbedaan Fitur Firefly AI, Harga & Cara Pilih',
-    metaTitle: 'Adobe CC vs Adobe Express 2026: Perbedaan, Harga & Mana Cocok? | AMC',
+    metaTitle: 'Adobe CC vs Adobe Express 2026: Beda & Harga | AMC',
     metaDescription:
-      'Bingung pilih Adobe Creative Cloud (Rp125rb/bln) atau Adobe Express (Rp60rb/tahun)? Bandingkan fitur Firefly Quick Actions, kebutuhan spek laptop & cara beli di AMC.',
+      'Bingung pilih Adobe CC (Rp125rb/bln) atau Adobe Express (Rp60rb/thn)? Bandingkan fitur Firefly, kebutuhan spek laptop, dan harga di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'Adobe Creative Cloud vs Adobe Express 2026',
@@ -207,9 +207,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-canva-pro-murah-aman-full-garansi',
     title: 'Cara Beli Canva Pro Murah & Aman di Indonesia: Canva AI Studio, Brand Kit & Affinity',
-    metaTitle: 'Cara Beli Canva Pro Murah & Aman 2026 (Mulai Rp15rb Full Garansi) | AMC',
+    metaTitle: 'Cara Beli Canva Pro Murah & Bergaransi 2026 | AMC',
     metaDescription:
-      'Cara beli Canva Pro murah dan aman di Indonesia mulai Rp15.000-Rp30.000 via QRIS. Buka Canva AI Studio, Affinity Studio, Brand Kit & Background Remover di amc.web.id/order.',
+      'Cara beli Canva Pro murah di Indonesia mulai Rp15rb-Rp30rb via QRIS. Buka Canva AI Studio, Affinity, Brand Kit, dan Magic Studio di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Canva Pro murah aman',
@@ -304,9 +304,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'perbedaan-canva-pro-head-vs-canva-edu-lifetime',
     title: 'Perbedaan Canva Pro Head vs Canva Edu Lifetime: Mana yang Paling Menguntungkan?',
-    metaTitle: 'Canva Pro Head vs Canva Edu Lifetime: Perbedaan & Harga 2026 | AMC',
+    metaTitle: 'Canva Pro Head vs Canva Edu Lifetime 2026 | AMC',
     metaDescription:
-      'Bandingkan Canva Pro Head (bisa invite tim/jual lagi) vs Canva Edu Lifetime (sekali bayar). Ketahui fitur, batasan & cara beli aman di amc.web.id/order.',
+      'Bandingkan Canva Pro Head (bisa invite tim dan jual lagi) vs Canva Edu Lifetime (sekali bayar). Cek fitur, batasan, dan harganya di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'perbedaan Canva Pro Head vs Canva Edu Lifetime',
@@ -398,9 +398,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-capcut-pro-murah-tanpa-watermark-4k',
     title: 'Cara Beli CapCut Pro Murah & Aman: Ekspor Video 4K 60fps & AI Auto-Caption Tanpa Watermark',
-    metaTitle: 'Cara Beli CapCut Pro Murah 2026 (Mulai Rp10rb, 4K Tanpa Watermark) | AMC',
+    metaTitle: 'Cara Beli CapCut Pro Murah 4K Tanpa Watermark | AMC',
     metaDescription:
-      'Cara beli CapCut Pro Team murah dan bergaransi penuh di Indonesia. Mulai Rp10rb (7 hari) & Rp30rb-Rp60rb (30 hari), bukan Mod APK! Order di amc.web.id/order.',
+      'Cara beli CapCut Pro Team murah dan bergaransi penuh mulai Rp10rb (7 hari) dan Rp30rb-Rp60rb (30 hari), bukan Mod APK! Order di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli CapCut Pro murah tanpa watermark',
@@ -494,9 +494,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'bahaya-aplikasi-mod-apk-vs-akun-premium-resmi',
     title: 'Bahaya Aplikasi Mod APK (CapCut, Spotify, Netflix Mod) vs Akun Premium Resmi Murah',
-    metaTitle: 'Bahaya Aplikasi Mod APK vs Akun Premium Resmi Murah 2026 | AMC',
+    metaTitle: 'Bahaya Mod APK vs Akun Premium Resmi 2026 | AMC',
     metaDescription:
-      'Ketahui 5 bahaya nyata memakai Mod APK (malware m-banking, gagal update, banned akun) dibanding membeli akun premium resmi bergaransi mulai Rp7.000 di amc.web.id/order.',
+      'Ketahui 5 bahaya nyata Mod APK (malware m-banking, gagal update, banned akun) dibanding akun premium resmi bergaransi mulai Rp7rb di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'bahaya aplikasi Mod APK vs akun premium resmi',
@@ -595,9 +595,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-alight-motion-pro-1-tahun-murah-xml-preset',
     title: 'Cara Beli Alight Motion Pro 1 Tahun Murah (Rp10.000): Bebas Watermark & Support XML Preset',
-    metaTitle: 'Cara Beli Alight Motion Pro 1 Tahun Murah Rp10.000 (XML Preset) | AMC',
+    metaTitle: 'Cara Beli Alight Motion Pro 1 Tahun Rp10rb | AMC',
     metaDescription:
-      'Beli Alight Motion Pro 1 Tahun cuma Rp10.000 full garansi di Indonesia. Bebas watermark, support import/export XML preset & keyframe mulus. Order di amc.web.id/order.',
+      'Beli Alight Motion Pro 1 Tahun cuma Rp10.000 full garansi di Indonesia. Bebas watermark, dukung XML preset, dan keyframe mulus di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Alight Motion Pro 1 tahun murah',
@@ -685,9 +685,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-wink-vip-meitu-vip-picsart-gold-murah',
     title: 'Cara Beli Wink VIP, Meitu VIP & Picsart Gold Murah untuk Edit Foto & HD Video AI',
-    metaTitle: 'Cara Beli Wink VIP, Meitu VIP & Picsart Gold Murah (Mulai Rp7rb) | AMC',
+    metaTitle: 'Beli Wink VIP, Meitu VIP & Picsart Gold Rp7rb | AMC',
     metaDescription:
-      'Ingin jernihkan video buram jadi 4K atau retouch foto AI? Beli Wink VIP (Rp7rb), Picsart Gold (Rp7rb) & Meitu VIP (Rp25rb) resmi bergaransi di amc.web.id/order.',
+      'Ingin jernihkan video buram jadi 4K atau retouch foto AI? Beli Wink VIP (Rp7rb), Picsart Gold (Rp7rb), dan Meitu VIP (Rp25rb) di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Wink VIP Meitu VIP Picsart Gold murah',
@@ -778,9 +778,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'paket-aplikasi-wajib-content-creator-tiktok-reels-hemat',
     title: 'Paket Aplikasi Wajib Content Creator TikTok, Reels & YouTube 2026 (Budget di Bawah Rp100 Ribu)',
-    metaTitle: 'Paket Aplikasi Wajib Content Creator 2026 di Bawah Rp100 Ribu | AMC',
+    metaTitle: 'Paket Aplikasi Content Creator di Bawah Rp100rb | AMC',
     metaDescription:
-      'Rekomendasi stack aplikasi wajib content creator TikTok, Reels & YouTube 2026: CapCut Pro, Canva Pro, Wink VIP & Gemini AI Pro total di bawah Rp100rb di amc.web.id/order.',
+      'Rekomendasi stack wajib content creator TikTok, Reels, dan YouTube 2026: CapCut Pro, Canva Pro, Wink VIP, dan Gemini AI Pro di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'paket aplikasi wajib content creator 2026',
@@ -872,9 +872,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-gmail-fresh-siap-pakai-aman-terpercaya',
     title: 'Cara Beli Akun Gmail Fresh Siap Pakai Satuan & Borongan yang Aman dan Bersih',
-    metaTitle: 'Cara Beli Gmail Fresh Siap Pakai Satuan & Borongan Aman | AMC',
+    metaTitle: 'Cara Beli Gmail Fresh Siap Pakai Satuan & Grosir | AMC',
     metaDescription:
-      'Butuh akun Gmail Fresh bersih siap pakai untuk bisnis, testing aplikasi, atau pendaftaran layanan? Beli satuan & borongan bergaransi via QRIS di amc.web.id/order.',
+      'Butuh akun Gmail Fresh bersih siap pakai untuk bisnis, testing aplikasi, atau pendaftaran layanan? Beli satuan atau borongan QRIS di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli akun Gmail Fresh siap pakai aman',

@@ -6,6 +6,7 @@ import Preloader from '@/components/Preloader.astro';
 import PageTransition from '@/components/PageTransition.astro';
 import Header from '@/components/Header.astro';
 import MenuOverlay from '@/components/MenuOverlay.astro';
+import { getProductDetailBySlug } from '@/data/product-details';
 import { withBase } from '@/utils/url';
 
 interface ArticleMeta {
@@ -82,28 +83,72 @@ const jsonLd = {
       ? [...baseGraph, ...extraJsonLd]
       : [
           ...baseGraph,
-          ...topThreeProducts.map((item) => ({
-            '@type': 'Product',
-            name: `${item.name} (${item.duration})`,
-            description: item.description,
-            image: `https://amc.web.id${item.logo}`,
-            brand: {
-              '@type': 'Brand',
-              name: 'Al Muthi Creative',
-            },
-            aggregateRating: {
-              '@type': 'AggregateRating',
-              ratingValue: '4.8',
-              reviewCount: '1266',
-            },
-            offers: {
-              '@type': 'Offer',
-              url: `https://order.amc.web.id/#aplikasi/${item.slug}`,
-              priceCurrency: 'IDR',
-              price: String(item.price),
-              availability: 'https://schema.org/InStock',
-            },
-          })),
+          ...topThreeProducts.map((item) => {
+            const heroImg = getProductDetailBySlug(item.slug)?.heroImage ?? '/logo-amc.png';
+            return {
+              '@type': 'Product',
+              name: `${item.name} (${item.duration})`,
+              description: item.description,
+              sku: `amc-${item.slug}`,
+              image: `https://amc.web.id${heroImg}`,
+              brand: {
+                '@type': 'Brand',
+                name: 'Al Muthi Creative',
+              },
+              aggregateRating: {
+                '@type': 'AggregateRating',
+                ratingValue: '4.8',
+                reviewCount: '1266',
+              },
+              offers: {
+                '@type': 'Offer',
+                url: `https://amc.web.id/produk/${item.slug}/`,
+                priceCurrency: 'IDR',
+                price: String(item.price),
+                priceValidUntil: '2027-12-31',
+                itemCondition: 'https://schema.org/NewCondition',
+                availability: 'https://schema.org/InStock',
+                seller: {
+                  '@id': 'https://amc.web.id/#organization',
+                },
+                hasMerchantReturnPolicy: {
+                  '@type': 'MerchantReturnPolicy',
+                  applicableCountry: 'ID',
+                  returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+                  merchantReturnDays: 30,
+                  returnMethod: 'https://schema.org/ReturnByMail',
+                  returnFees: 'https://schema.org/FreeReturn',
+                },
+                shippingDetails: {
+                  '@type': 'OfferShippingDetails',
+                  shippingRate: {
+                    '@type': 'MonetaryAmount',
+                    value: '0',
+                    currency: 'IDR',
+                  },
+                  shippingDestination: {
+                    '@type': 'DefinedRegion',
+                    addressCountry: 'ID',
+                  },
+                  deliveryTime: {
+                    '@type': 'ShippingDeliveryTime',
+                    handlingTime: {
+                      '@type': 'QuantitativeValue',
+                      minValue: 0,
+                      maxValue: 0,
+                      unitCode: 'DAY',
+                    },
+                    transitTime: {
+                      '@type': 'QuantitativeValue',
+                      minValue: 0,
+                      maxValue: 0,
+                      unitCode: 'DAY',
+                    },
+                  },
+                },
+              },
+            };
+          }),
         ],
 };
 ---

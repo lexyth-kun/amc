@@ -4,9 +4,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-netflix-premium-4k-murah-anti-on-hold',
     title: 'Cara Beli Netflix Premium 4K UHD Murah di Indonesia: Anti On-Hold, Profil Sendiri & Garansi',
-    metaTitle: 'Cara Beli Netflix Premium 4K Murah Anti On-Hold 2026 (QRIS) | AMC',
+    metaTitle: 'Cara Beli Netflix Premium 4K Anti On-Hold 2026 | AMC',
     metaDescription:
-      'Cara beli Netflix Premium 4K UHD + Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp35rb Sharing sampai Private HP & TV anti on-hold di amc.web.id/order.',
+      'Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp35rb Sharing hingga Private di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Netflix Premium 4K murah anti on-hold',
@@ -104,9 +104,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'perbedaan-netflix-sharing-vs-private-hp-tv',
     title: 'Perbedaan Netflix Sharing vs Private (HP & Smart TV): Aturan Household, Harga & Tips Aman',
-    metaTitle: 'Netflix Sharing vs Private (HP & TV): Beda Household & Harga 2026 | AMC',
+    metaTitle: 'Netflix Sharing vs Private (HP & TV) 2026 | AMC',
     metaDescription:
-      'Pahami perbedaan Netflix Sharing vs Private untuk HP dan Smart TV, cara kerja aturan Household 2026, serta tips pilih paket paling awet di amc.web.id/order.',
+      'Pahami perbedaan Netflix Sharing vs Private untuk HP dan Smart TV, aturan Household 2026, serta tips pilih paket paling awet di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'perbedaan Netflix Sharing vs Private HP TV',
@@ -205,9 +205,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-youtube-premium-murah-15-ribu-per-bulan',
     title: 'Cara Beli YouTube Premium Murah Rp15.000/Bulan: Bebas Iklan, Background Play & YT Music',
-    metaTitle: 'Cara Beli YouTube Premium Murah Rp15.000/Bulan + YT Music | AMC',
+    metaTitle: 'Cara Beli YouTube Premium Rp15rb + YT Music | AMC',
     metaDescription:
-      'Nonton YouTube tanpa iklan, putar layar mati (background play), 1080p Enhanced Bitrate & gratis YouTube Music cuma Rp15.000/30 hari di amc.web.id/order.',
+      'Nonton YouTube tanpa iklan, putar layar mati, kualitas 1080p Enhanced Bitrate, dan gratis YouTube Music cuma Rp15.000/30 hari di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli YouTube Premium murah 15 ribu',
@@ -296,9 +296,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-spotify-premium-murah-lossless-tanpa-iklan',
     title: 'Cara Beli Spotify Premium Murah di Indonesia: Audio Lossless FLAC, Offline & Tanpa Iklan',
-    metaTitle: 'Cara Beli Spotify Premium Murah 2026 (Rp15rb Lossless FLAC) | AMC',
+    metaTitle: 'Cara Beli Spotify Premium Rp15rb Lossless | AMC',
     metaDescription:
-      'Beli Spotify Premium resmi murah mulai Rp15.000 (promo) / Rp25.000 per bulan via QRIS. Dukung Spotify Lossless FLAC 24-bit, download offline & bebas iklan di amc.web.id/order.',
+      'Beli Spotify Premium resmi murah mulai Rp15rb (promo) / Rp25rb per bulan via QRIS. Dukung Lossless FLAC 24-bit dan bebas iklan di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Spotify Premium murah Indonesia',
@@ -386,9 +386,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'spotify-premium-vs-apple-music-vs-youtube-music-2026',
     title: 'Spotify Premium vs Apple Music vs YouTube Music 2026: Perbandingan Audio & Harga di Indonesia',
-    metaTitle: 'Spotify vs Apple Music vs YouTube Music 2026: Mana Terbaik? | AMC',
+    metaTitle: 'Spotify vs Apple Music vs YouTube Music 2026 | AMC',
     metaDescription:
-      'Bandingkan Spotify Premium Lossless, Apple Music Dolby Atmos & YouTube Music (plus YouTube tanpa iklan) dari kualitas suara, algoritma & harga hemat di amc.web.id/order.',
+      'Bandingkan Spotify Lossless, Apple Music Dolby Atmos, dan YouTube Music dari kualitas suara, algoritma, serta harga hemat QRIS di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'Spotify Premium vs Apple Music vs YouTube Music 2026',
@@ -480,9 +480,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-apple-music-murah-dolby-atmos-lossless',
     title: 'Cara Beli Apple Music Murah di Indonesia: Lossless Audio & Spatial Audio Dolby Atmos',
-    metaTitle: 'Cara Beli Apple Music Murah Indonesia (Rp25rb Dolby Atmos) | AMC',
+    metaTitle: 'Cara Beli Apple Music Rp25rb Dolby Atmos 2026 | AMC',
     metaDescription:
-      'Nikmati 100 juta lagu bebas iklan, Hi-Res Lossless Audio & Spatial Audio Dolby Atmos di Apple Music cuma Rp25.000 bayar QRIS. Order resmi di amc.web.id/order.',
+      'Nikmati 100 juta lagu bebas iklan, Hi-Res Lossless, dan Spatial Audio Dolby Atmos di Apple Music cuma Rp25.000 bayar QRIS di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Apple Music murah Indonesia',
@@ -563,9 +563,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-viu-premium-dan-wetv-vip-murah-drakor',
     title: 'Cara Beli Viu Premium & WeTV VIP Murah untuk Nonton Drakor, Drama China & Fast Track Sub Indo',
-    metaTitle: 'Cara Beli Viu Premium & WeTV VIP Murah 2026 (Drakor & Dracin) | AMC',
+    metaTitle: 'Cara Beli Viu Premium & WeTV VIP Murah 2026 | AMC',
     metaDescription:
-      'Nonton drama Korea, drama China, anime & serial lokal tanpa iklan + akses Fast Track! Beli Viu Premium (12 bln Rp40rb) & WeTV VIP (Rp30rb) di amc.web.id/order.',
+      'Nonton drakor, drama China, anime, dan serial lokal bebas iklan plus Fast Track! Beli Viu Premium (12 bln Rp40rb) dan WeTV VIP di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Viu Premium dan WeTV VIP murah',
@@ -655,9 +655,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-vidio-platinum-murah-nonton-bola-live',
     title: 'Cara Beli Vidio Platinum Murah (HP & TV): Nonton Bola Live, Olahraga & Original Series',
-    metaTitle: 'Cara Beli Vidio Platinum Murah HP & TV 2026 (Bola Live) | AMC',
+    metaTitle: 'Cara Beli Vidio Platinum Murah Bola Live 2026 | AMC',
     metaDescription:
-      'Nonton siaran langsung sepak bola, Liga, UCL, bulu tangkis & Vidio Original Series tanpa iklan! Beli Vidio Platinum Private HP & TV mulai Rp23rb di amc.web.id/order.',
+      'Nonton siaran langsung sepak bola, UCL, bulu tangkis, dan Vidio Original tanpa iklan! Beli Vidio Platinum Private mulai Rp23rb di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Vidio Platinum murah nonton bola',
@@ -745,9 +745,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-hbo-max-dan-prime-video-murah-4k',
     title: 'Cara Beli HBO Max & Amazon Prime Video Murah di Indonesia: Film Box Office & Serial 4K',
-    metaTitle: 'Cara Beli HBO Max & Prime Video Murah 4K Indonesia (Mulai Rp18rb) | AMC',
+    metaTitle: 'Cara Beli HBO Max & Prime Video 4K Mulai Rp18rb | AMC',
     metaDescription:
-      'Nonton serial HBO Originals, DC, Warner Bros & Prime Video 4K murah di Indonesia tanpa kartu kredit. HBO Max mulai Rp18rb/30 hari bergaransi di amc.web.id/order.',
+      'Nonton serial HBO Originals, DC, Warner Bros, dan Prime Video 4K murah di Indonesia tanpa kartu kredit. Mulai Rp18rb bergaransi di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli HBO Max dan Prime Video murah Indonesia',
@@ -827,9 +827,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'rekomendasi-aplikasi-streaming-film-murah-indonesia-2026',
     title: 'Rekomendasi 7 Aplikasi Streaming Film, Drakor & Bola Terbaik dan Termurah di Indonesia 2026',
-    metaTitle: '7 Aplikasi Streaming Film, Drakor & Bola Termurah Indonesia 2026 | AMC',
+    metaTitle: '7 Aplikasi Streaming Film & Drakor Termurah | AMC',
     metaDescription:
-      'Panduan memilih aplikasi streaming terbaik 2026: Netflix 4K, HBO Max, Prime Video, Viu, WeTV, Vidio Platinum & YouTube Premium. Bandingkan harga hemat di amc.web.id/order.',
+      'Panduan pilih aplikasi streaming terbaik 2026: Netflix 4K, HBO Max, Prime Video, Viu, WeTV, Vidio Platinum, dan YouTube Premium di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'rekomendasi aplikasi streaming film murah Indonesia 2026',

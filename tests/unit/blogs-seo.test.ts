@@ -141,6 +141,38 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
     }
   });
 
+  it('enforces Bing & Google SEO length limits on metaTitle (30-60 chars) and metaDescription (115-155 chars) for every blog article', () => {
+    const titleSet = new Set<string>();
+    const descSet = new Set<string>();
+
+    for (const post of ALL_BLOG_POSTS) {
+      const rawTitleLen = post.metaTitle.replace(/&/g, '&amp;').length;
+      const rawDescLen = post.metaDescription.replace(/&/g, '&amp;').length;
+
+      expect(
+        post.metaTitle.length,
+        `metaTitle too short in ${post.slug}: "${post.metaTitle}"`
+      ).toBeGreaterThanOrEqual(30);
+      expect(
+        rawTitleLen,
+        `metaTitle too long (> 60 raw chars) in ${post.slug}: "${post.metaTitle}"`
+      ).toBeLessThanOrEqual(60);
+      expect(titleSet.has(post.metaTitle), `Duplicate metaTitle in ${post.slug}`).toBe(false);
+      titleSet.add(post.metaTitle);
+
+      expect(
+        post.metaDescription.length,
+        `metaDescription too short (< 115 chars) in ${post.slug}`
+      ).toBeGreaterThanOrEqual(115);
+      expect(
+        rawDescLen,
+        `metaDescription too long (> 155 raw chars) in ${post.slug}`
+      ).toBeLessThanOrEqual(155);
+      expect(descSet.has(post.metaDescription), `Duplicate metaDescription in ${post.slug}`).toBe(false);
+      descSet.add(post.metaDescription);
+    }
+  });
+
   it('generates valid structured JSON-LD for /blogs/ index and /blogs/[slug]/ articles and routes blog footer gate to amc.web.id/order', () => {
     const indexLd = buildBlogIndexJsonLd(ALL_BLOG_POSTS);
     expect(indexLd.map((n) => n['@type'])).toEqual([
