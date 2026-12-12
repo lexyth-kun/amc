@@ -34,11 +34,15 @@ describe('Single Source of Truth, Official White-Bg Logos, Multi-Page Nav & Anti
     }
   });
 
-  it('contains all 6 verified Flash Sale 11.11 items and WIB deadline', () => {
-    expect(products.flashSale.endsAt).toBe('2026-11-30T23:59:00+07:00');
+  it('contains all 6 verified Flash Sale 12.12 items and WIB deadline', () => {
+    expect(products.flashSale.title).toContain('12.12');
+    expect(products.flashSale.endsAt).toBe('2026-12-12T23:59:59+07:00');
     expect(products.flashSale.items).toHaveLength(6);
+    expect(products.flashSale.items.map((i) => i.slug)).toEqual([
+      'capcut', 'canva', 'youtube', 'spotify', 'netflix', 'adobe',
+    ]);
     expect(products.flashSale.items.map((i) => i.promoPrice)).toEqual([
-      100000, 30000, 15000, 15000, 50000, 15000,
+      30000, 15000, 15000, 15000, 15000, 100000,
     ]);
   });
 

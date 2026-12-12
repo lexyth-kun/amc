@@ -72,7 +72,7 @@ describe('About Page (Hologram Solo Creator, 3D Flip Reviews, Movable Spheres & 
     const joined = allStrings.join(' ');
     expect(joined).toContain('1.266');
     expect(joined).toContain('4.8');
-    expect(joined).toContain('1.300+');
+    expect(joined).toContain('500.000++');
   });
 
   it('computes pure-white droplet body with light-blue oil-on-water outline and shadow stops, pruning faded drops cleanly', () => {

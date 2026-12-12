@@ -102,7 +102,8 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
       '/logos/chatgpt.svg'
     );
 
-    // Flash Sale live countdown & 6 cards pointing to dedicated detail pages
+    // Flash Sale 12.12 live countdown & 6 cards pointing to dedicated detail pages
+    await expect(page.locator('#flash-sale-heading')).toContainText('FLASH SALE 12.12');
     const secText = await page.locator('#cd-seconds').textContent();
     expect(secText?.trim()).toMatch(/^\d{2}$/);
     await expect(page.locator('#flash-sale a[href^="/produk/"]')).toHaveCount(6);
@@ -466,9 +467,11 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
 
     // Keep scrolling down via real mouse wheel at bottom of footer -> automatically opens /about/
     await page.mouse.move(720, 450);
-    for (let i = 0; i < 6; i++) {
+    for (let i = 0; i < 4; i++) {
       await page.mouse.wheel(0, 180);
       await page.waitForTimeout(45);
+      const pct = await page.locator('#next-page-charge-pct').textContent().catch(() => '100%');
+      if (pct?.trim() === '100%') break;
     }
 
     await expect(page).toHaveURL(/\/about\/?$/, { timeout: 6000 });
@@ -479,7 +482,7 @@ test.describe('AMC × Lusion Multi-Page & Spatial Scroll E2E Verification', () =
     expect(aboutText).toContain('Adrian Ali Muthi');
     expect(aboutText).toContain('PEMBUAT TUNGGAL');
     expect(aboutText).toContain('1.266');
-    expect(aboutText).toContain('1.300+');
+    expect(aboutText).toContain('500.000++');
     expect(aboutText).not.toContain('—');
     expect(aboutText.toLowerCase()).not.toContain('gerakkan bola-bola 3d');
     expect(aboutText.toLowerCase()).not.toContain('geser & lempar bola 3d');

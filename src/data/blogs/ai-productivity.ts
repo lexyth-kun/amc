@@ -92,7 +92,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'keamanan-dan-garansi',
         heading: 'Jaminan Garansi dan Dukungan CS 24 Jam',
         paragraphs: [
-          'Salah satu risiko membeli akun murah di tempat tidak jelas adalah penjual menghilang saat akun terkendala login atau sesi terputus. Di Al Muthi Creative, rekam jejak toko terbuka melalui 1.266 ulasan terverifikasi dengan rating 4.8/5 dan lebih dari 1.300 transaksi sukses.',
+          'Salah satu risiko membeli akun murah di tempat tidak jelas adalah penjual menghilang saat akun terkendala login atau sesi terputus. Di Al Muthi Creative, rekam jejak toko terbuka melalui 1.266 ulasan terverifikasi dengan rating 4.8/5 dan lebih dari 500.000++ transaksi sukses.',
           'Jika terjadi kendala teknis selama masa aktif, kamu cukup menghubungi Admin CS resmi (+62 851-1712-0101) dengan melampirkan nomor invoice agar tim segera memperbaiki atau mengganti akses sesuai ketentuan garansi.',
         ],
       },

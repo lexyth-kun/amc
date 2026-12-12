@@ -143,6 +143,9 @@ export function initMotionCore(): void {
       ScrollTrigger.update();
       window.dispatchEvent(new Event('amc:scroll-sync'));
     });
+    ScrollTrigger.addEventListener('refresh', () => {
+      lenisInstance?.resize();
+    });
     gsap.ticker.add((time) => {
       lenisInstance?.raf(time * 1000);
     });
@@ -151,6 +154,7 @@ export function initMotionCore(): void {
 
   (window as Window & { __amcScrollTo?: (y: number) => void }).__amcScrollTo = (y: number) => {
     if (lenisInstance) {
+      lenisInstance.resize();
       lenisInstance.scrollTo(y, { immediate: true });
     } else {
       window.scrollTo(0, y);

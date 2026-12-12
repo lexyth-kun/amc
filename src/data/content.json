@@ -46,7 +46,7 @@
       "href": "#cara-order"
     },
     "ratingSummary": "4.8 (1.266 ulasan)",
-    "ordersSummary": "1.300+ order selesai",
+    "ordersSummary": "500.000++ order selesai",
     "scrollHint": "Scroll"
   },
   "intro": {
@@ -154,7 +154,7 @@
     "eyebrow": "STANDAR LAYANAN AMC",
     "headline": "Kenapa ribuan pembeli langganan di AMC.",
     "counters": [
-      { "target": 1300, "suffix": "+", "decimals": 0, "label": "Order selesai" },
+      { "target": 500000, "suffix": "++", "decimals": 0, "label": "Order selesai" },
       { "target": 4.8, "suffix": "/5", "decimals": 1, "label": "Rating toko (1.266 ulasan)" },
       { "target": 41, "suffix": "+", "decimals": 0, "label": "Layanan & produk aktif" },
       { "target": 24, "suffix": " Jam", "decimals": 0, "label": "Admin & CS siaga" }
@@ -184,7 +184,7 @@
     "subnote": "Seluruh ulasan pelanggan ditulis langsung oleh pembeli aktif di halaman ulasan resmi Web Shop Al Muthi Creative tanpa rekayasa.",
     "ratingValue": "4.8/5",
     "reviewCountLabel": "1.266 ulasan terverifikasi",
-    "ordersCountLabel": "1.300+ order selesai",
+    "ordersCountLabel": "500.000++ order selesai",
     "reviewsUrl": "https://order.amc.web.id/#ulasan",
     "reviewsCtaLabel": "Lihat Semua Ulasan Pembeli →",
     "secondaryCtaLabel": "Buka Web Shop AMC",

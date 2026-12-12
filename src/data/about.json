@@ -42,7 +42,7 @@
         "title": "Kepercayaan Pembeli",
         "rows": [
           { "code": "1.266", "label": "Ulasan Terverifikasi", "note": "Live di order.amc.web.id/#ulasan" },
-          { "code": "1.300+", "label": "Order Selesai", "note": "Transaksi QRIS & Saldo AMC" },
+          { "code": "500.000++", "label": "Order Selesai", "note": "Transaksi QRIS & Saldo AMC" },
           { "code": "4.8/5", "label": "Rata-rata Rating", "note": "Ditulis langsung oleh pembeli aktif" },
           { "code": "100%", "label": "Perlindungan Garansi", "note": "Sesuai masa aktif paket pilihan" }
         ]

@@ -84,60 +84,40 @@
     }
   ],
   "flashSale": {
-    "title": "⚡ FLASH SALE 11.11",
-    "subtitle": "Stok makin menipis, yang kehabisan jangan nyesel.",
-    "endsAt": "2026-11-30T23:59:00+07:00",
+    "title": "⚡ FLASH SALE 12.12",
+    "subtitle": "Promo spesial 12 Desember 2026. Khusus member dengan pembayaran Saldo AMC.",
+    "endsAt": "2026-12-12T23:59:59+07:00",
     "lowStockLabel": "SISA SEDIKIT",
     "items": [
       {
-        "slug": "adobe",
-        "name": "Adobe CC",
-        "duration": "1 Bulan",
-        "originalPrice": 125000,
-        "promoPrice": 100000,
-        "stockLeft": 4,
-        "stockTotal": 20,
-        "logo": "/logos/adobe.svg"
-      },
-      {
         "slug": "capcut",
-        "name": "CapCut Pro Team",
-        "duration": "30 Hari",
+        "name": "CapCut Pro",
+        "duration": "Team · 30 Hari",
         "originalPrice": 40000,
         "promoPrice": 30000,
         "stockLeft": 6,
-        "stockTotal": 20,
+        "stockTotal": 30,
         "logo": "/logos/capcut.svg"
       },
       {
         "slug": "canva",
-        "name": "Canva Pro",
-        "duration": "1 Bulan",
+        "name": "Canva Pro / Edu",
+        "duration": "Pro Head",
         "originalPrice": 20000,
         "promoPrice": 15000,
         "stockLeft": 5,
-        "stockTotal": 20,
+        "stockTotal": 40,
         "logo": "/logos/canva.svg"
       },
       {
         "slug": "youtube",
         "name": "YouTube Premium",
-        "duration": "30 Hari",
+        "duration": "30 Hari · Garansi Full",
         "originalPrice": 25000,
         "promoPrice": 15000,
         "stockLeft": 3,
-        "stockTotal": 15,
+        "stockTotal": 20,
         "logo": "/logos/youtube.svg"
-      },
-      {
-        "slug": "gemini",
-        "name": "Gemini AI Pro",
-        "duration": "1 Tahun",
-        "originalPrice": 75000,
-        "promoPrice": 50000,
-        "stockLeft": 3,
-        "stockTotal": 15,
-        "logo": "/logos/gemini.svg"
       },
       {
         "slug": "spotify",
@@ -146,8 +126,28 @@
         "originalPrice": 25000,
         "promoPrice": 15000,
         "stockLeft": 6,
-        "stockTotal": 20,
+        "stockTotal": 35,
         "logo": "/logos/spotify.svg"
+      },
+      {
+        "slug": "netflix",
+        "name": "Netflix",
+        "duration": "Premium Sharing · 1 Bulan",
+        "originalPrice": 35000,
+        "promoPrice": 15000,
+        "stockLeft": 6,
+        "stockTotal": 100,
+        "logo": "/logos/netflix.svg"
+      },
+      {
+        "slug": "adobe",
+        "name": "Adobe Creative Cloud",
+        "duration": "1 Bulan",
+        "originalPrice": 125000,
+        "promoPrice": 100000,
+        "stockLeft": 7,
+        "stockTotal": 100,
+        "logo": "/logos/adobe.svg"
       }
     ]
   },

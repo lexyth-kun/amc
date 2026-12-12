@@ -347,7 +347,7 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
     specs: [
       { label: 'Rilis Platform', value: 'Adobe MAX Nov 2026' },
       { label: 'Aplikasi Inti', value: 'Ps, Ai, Pr, Ae, Lr, Firefly' },
-      { label: 'Promo Aktif', value: 'Tersedia di Flash Sale 11.11' },
+      { label: 'Promo Aktif', value: 'Tersedia di Flash Sale 12.12' },
       { label: 'Garansi', value: 'Penuh Selama Masa Aktif' },
     ],
     useCases: [
@@ -449,7 +449,7 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
     specs: [
       { label: 'Ekosistem 2026', value: 'Canva AI + Affinity Studio' },
       { label: 'Tipe Layanan', value: 'Pro / Edu Resmi' },
-      { label: 'Promo Aktif', value: 'Tersedia di Flash Sale 11.11' },
+      { label: 'Promo Aktif', value: 'Tersedia di Flash Sale 12.12' },
       { label: 'Garansi', value: 'Full Garansi AMC' },
     ],
     useCases: [
@@ -492,9 +492,9 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
         detail: 'Mendukung LUT, kurva warna, pelacakan kamera, serta ekspor tajam hingga 4K 60fps tanpa tanda air.',
       },
       {
-        name: 'Ruang Kerja Team & Promo 11.11',
+        name: 'Ruang Kerja Team & Promo 12.12',
         tier: 'Hemat di AMC',
-        detail: 'Tersedia harga reguler maupun harga spesial Flash Sale 11.11 selama kuota stok masih tersedia.',
+        detail: 'Tersedia harga reguler maupun harga spesial Flash Sale 12.12 selama kuota stok masih tersedia.',
       },
     ],
     specs: [
@@ -551,7 +551,7 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
     specs: [
       { label: 'Resolusi Video', value: '4K Ultra HD + HDR' },
       { label: 'Audio', value: 'Dolby Atmos & Spatial Audio' },
-      { label: 'Tipe Akses', value: 'Profil Pribadi 1 Bulan' },
+      { label: 'Promo Aktif', value: 'Flash Sale 12.12 Rp15.000 (Sharing)' },
       { label: 'Garansi', value: 'Penuh Selama Masa Aktif' },
     ],
     useCases: [
@@ -624,14 +624,14 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
     tagline: 'Audio Lossless 24-bit/44.1kHz FLAC resmi di paket Premium, bebas iklan, dan download offline.',
     overview: [
       'Pembaruan besar Spotify yang kini aktif penuh sepanjang 2026 menghadirkan streaming audio Lossless FLAC hingga 24-bit/44.1kHz langsung di paket Premium standar tanpa biaya tier tambahan, lengkap dengan dukungan Exclusive Mode di desktop untuk pengguna DAC kabel.',
-      'Melalui Flash Sale 11.11 dan katalog resmi AMC, kamu bisa menikmati jutaan lagu, podcast, dan playlist bebas iklan dengan kualitas suara jernih mulai Rp15.000 per bulan.',
+      'Melalui Flash Sale 12.12 dan katalog resmi AMC, kamu bisa menikmati jutaan lagu, podcast, dan playlist bebas iklan dengan kualitas suara jernih mulai Rp15.000 per bulan.',
     ],
     metadataServices: [
       'Spotify Lossless FLAC 24-bit/44.1kHz',
       'Exclusive Output Mode (Desktop)',
       'Bebas Iklan & Skip Tanpa Batas',
       'Download Playlist Offline',
-      'Tersedia di Flash Sale 11.11',
+      'Tersedia di Flash Sale 12.12',
     ],
     highlights2026: [
       {
@@ -645,7 +645,7 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
         detail: 'Mendukung perangkat Spotify Connect serta output DAC langsung di Windows untuk detail instrumen lebih jernih.',
       },
       {
-        name: 'Promo Spesial 11.11 di AMC',
+        name: 'Promo Spesial 12.12 di AMC',
         tier: 'Rp15.000 / Bulan',
         detail: 'Dapatkan paket Spotify Premium bergaransi penuh dengan proses aktivasi cepat lewat QRIS.',
       },
@@ -1827,7 +1827,7 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
     updateTag: 'TOP UP INSTAN 2026 • DIAMOND & WEEKLY DIAMOND PASS',
     tagline: 'Top up Diamond MLBB dan Weekly Diamond Pass masuk 1 sampai 3 menit cukup pakai User ID & Zone ID.',
     overview: [
-      'Top up Mobile Legends di Al Muthi Creative mendukung nominal Diamond harian, event promo 11.11, hingga Weekly Diamond Pass dan Starlight dengan pengiriman otomatis super cepat dalam 1 sampai 3 menit.',
+      'Top up Mobile Legends di Al Muthi Creative mendukung nominal Diamond harian, event promo 12.12, hingga Weekly Diamond Pass dan Starlight dengan pengiriman otomatis super cepat dalam 1 sampai 3 menit.',
       'Cukup masukkan User ID beserta Zone ID, bayar via QRIS, dan Diamond langsung masuk ke akun game tanpa perlu login.',
     ],
     metadataServices: [
@@ -1845,7 +1845,7 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
       {
         name: 'Nominal Lengkap & Weekly Pass',
         tier: 'Event & Harian',
-        detail: 'Tersedia paket hemat dari nominal kecil sampai kebutuhan gacha skin kolektor dan promo 11.11.',
+        detail: 'Tersedia paket hemat dari nominal kecil sampai kebutuhan gacha skin kolektor dan promo 12.12.',
       },
       {
         name: '100% Tanpa Login Akun',
@@ -2125,7 +2125,7 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
     heroImageAlt: 'Visual 3D kristal prisma arena MOBA untuk Top Up Token Honor of Kings',
     galleryImageAlt: 'Galeri 4 pilar layanan aplikasi premium Al Muthi Creative',
     updateTag: 'TOP UP INSTAN 2026 • HOK TOKENS & HONOR PASS',
-    tagline: 'Isi Token Honor of Kings dan Weekly Card instan cukup dengan Player ID untuk skin & event 11.11.',
+    tagline: 'Isi Token Honor of Kings dan Weekly Card instan cukup dengan Player ID untuk skin & event 12.12.',
     overview: [
       'Top up Token Honor of Kings di Al Muthi Creative siap melayani kebutuhan Honor Pass, Weekly Card, dan diskon skin event November 2026 dengan pengiriman kilat 1 sampai 3 menit.',
       'Cukup masukkan Player ID yang tertera pada profil game dan selesaikan pembayaran QRIS tanpa login akun.',
@@ -2138,7 +2138,7 @@ const DETAIL_OVERRIDES: Record<string, RawDetailOverride> = {
     ],
     highlights2026: [
       {
-        name: 'Siap Event Skin & Promo 11.11',
+        name: 'Siap Event Skin & Promo 12.12',
         tier: 'Update Nov 2026',
         detail: 'Isi token cepat untuk mengamankan skin terbatas dan pembaruan Honor Pass terbaru.',
       },

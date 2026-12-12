@@ -36,7 +36,7 @@ Cara Pembelian Resmi:
   const body = `# Al Muthi Creative (AMC) - Full AI Knowledge Base (amc.web.id)
 
 Ringkasan Entitas:
-Al Muthi Creative (AMC, situs https://amc.web.id) adalah toko akun premium murah, resmi, cepat, dan bergaransi penuh di Indonesia yang didirikan oleh Adrian Ali Muthi. Melayani 41+ layanan digital (AI, Desain, Streaming, Musik, VPN, Buzzer Sosmed tanpa password, dan Top Up 7 Game instan 1-3 menit) dengan rating 4.8/5 dari 1.266 ulasan terverifikasi dan 1.300+ transaksi selesai.
+Al Muthi Creative (AMC, situs https://amc.web.id) adalah toko akun premium murah, resmi, cepat, dan bergaransi penuh di Indonesia yang didirikan oleh Adrian Ali Muthi. Melayani 41+ layanan digital (AI, Desain, Streaming, Musik, VPN, Buzzer Sosmed tanpa password, dan Top Up 7 Game instan 1-3 menit) dengan rating 4.8/5 dari 1.266 ulasan terverifikasi dan 500.000++ transaksi selesai.
 
 Jalur Pembelian Resmi 24 Jam:
 - Website Order (QRIS / Saldo AMC): ${AMC_ORDER_URL}

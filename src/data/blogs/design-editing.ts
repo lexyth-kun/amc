@@ -858,7 +858,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah ada promo Flash Sale untuk aplikasi kreator?',
-        a: 'Ya, AMC rutin membuka promo Flash Sale untuk Adobe CC, CapCut Pro, Canva Pro, dan Gemini AI Pro. Cek langsung di amc.web.id/flash-sale/ atau amc.web.id/order.',
+        a: 'Ya, AMC aktif menghadirkan promo Flash Sale 12.12 untuk CapCut Pro, Canva Pro, YouTube Premium, Spotify, Netflix Rp15rb, dan Adobe CC. Cek di amc.web.id/flash-sale/ atau amc.web.id/order.',
       },
     ],
     closingSummary:

@@ -28,6 +28,7 @@ describe('WhatsApp / Phone Promo Opt-In Validation & Counter Formatting', () => 
   });
 
   it('formats animated counter values with Indonesian thousands separators and suffixes', () => {
+    expect(formatAnimatedCounter(500000, 0, '++')).toBe('500.000++');
     expect(formatAnimatedCounter(1300, 0, '+')).toBe('1.300+');
     expect(formatAnimatedCounter(4.8, 1, '/5')).toBe('4.8/5');
     expect(formatAnimatedCounter(37, 0, '+')).toBe('37+');
