@@ -1,84 +1,34 @@
-# Al Muthi Creative (`amc.web.id`) — AMC × Lusion Spatial Scroll Landing Page
+# Al Muthi Creative
 
-Rebuild halaman depan `amc.web.id` dengan koreografi *spatial storytelling* satu halaman panjang ala `lusion.co`, diadaptasi penuh ke identitas terang **Putih & Sky Blue Al Muthi Creative (AMC)** dan katalog produk digital resmi `https://order.amc.web.id`.
+Situs statis di [amc.web.id](https://amc.web.id) menggunakan Astro 5, Plus Jakarta Sans lokal, dan JavaScript tanpa framework antarmuka. Tema terang menjadi pilihan awal. Preferensi tema tersimpan di browser.
 
-## Model & Disiplin Kerja (Bagian 0.A & 0.B)
+## Katalog dan kanal resmi
 
-- **Lingkungan & Model Agent:** Dikerjakan di **Google Antigravity** dengan mode penalaran penuh (*high thinking effort*). Seluruh kode lama telah dibaca penuh sebelum penulisan kode baru.
-- **Framework Skill:** Mengikuti alur `obra/superpowers` (`brainstorming` → isolasi Git & tag backup `landing-lama-v1` → `writing-plans` → `test-driven-development` → `verification-before-completion`) dan `antislop` mode `during`.
+- `npm run build` menjalankan `scripts/catalog.mjs` sebelum Astro. Generator membaca `../payment gateway amcpay/AMC-Master-Database.csv` atau path dari `AMC_CSV`, memfilter `ACTIVE` dan `show_web=TRUE`, lalu menyimpan hanya data produk publik di `src/data/products.json`. Cloudflare tanpa CSV memakai snapshot Git. Jangan tambahkan CSV atau data inventori ke repo.
+- `src/data/services.json` memetakan layanan ke logo, grup, dan slug. Pertahankan slug lama untuk produk habis. Entri `inline` membuka detail di halaman katalog. Jika ada layanan baru yang belum dipetakan, generator berhenti agar tidak salah kategori.
+- Harga reguler mengikuti CSV. Delapan potongan NET per SKU berada di `src/data/offers.json`. Perubahan harga dasar memerlukan peninjauan promo. Koreksi web di generator mengatur AMC-0018 menjadi 3 Bulan Invite dan memperjelas durasi 1 bulan pada AMC-0011. Hapus koreksi saat CSV memuat label final.
+- Stok dan tagihan akhir diperiksa di Web Shop. Pembaruan katalog memerlukan build dan rilis ulang. Lihat juga rujukan harga di artikel saat mengubah promo.
+- `src/data/site.ts` berisi kanal resmi, tautan grup WhatsApp publik, panduan order, dan FAQ. Pisahkan Bot WA untuk order dari CS WhatsApp untuk bantuan.
+- `src/layouts/BaseLayout.astro` mengatur navigasi, pencarian, modal, dan metadata. Kebijakan keamanan dan cache berada di `public/_headers`. Kedua logo AMC asli dipakai langsung dari root.
 
-## Hasil Verifikasi Terukur (Milestone F)
+## Build dan verifikasi
 
-- **Lighthouse Mobile CLI (`scripts/run-lighthouse.mjs`, standard headless Chrome, Slow 4G + 4x CPU slowdown):**
-  - **Performance:** `93 / 100` (target `≥ 85`)
-  - **Accessibility:** `100 / 100`
-  - **Best Practices:** `100 / 100`
-  - **SEO:** `100 / 100`
-  - **LCP:** `1.80s` (target `< 2.5s`)
-  - **CLS:** `0.0004` (target `< 0.1`)
-  - **TBT:** `305ms`
-  - *Catatan metodologi:* Pengukuran dilakukan di VM Linux tanpa GPU menggunakan flag headless Chrome standar (`--headless=new --no-sandbox --disable-setuid-sandbox --disable-dev-shm-usage`).
-- **Ukuran Bundel JS (Gzip):**
-  - **Bundel Interaksi Awal (`gsap` + `ScrollTrigger` + `Lenis` + UI):** `58.49 KB gzip`
-  - **Bundel Three.js (Lazy-Loaded asinkron):** `129.46 KB gzip`
-  - **Total Seluruh JS Situs:** `195.60 KB gzip` (jauh di bawah batas `< 300 KB gzip`)
-- **Otomasi Pengujian:** `tsc --noEmit` (0 error), `7/7` halaman Astro statis (`/`, `/produk/`, `/kategori/`, `/flash-sale/`, `/cara-order/`, `/faq/`, `/kontak/`), `7/7` file Vitest (`26/26` unit & anti-slop tests), dan `4/4` skenario penuh Playwright E2E lulus tanpa error console.
+Gunakan Node.js 22.12+ dan npm. Playwright menggunakan Chrome pada macOS atau Chromium Playwright di lingkungan lain.
 
-## Stack Teknis
-
-- **Astro 5 (Static Output)** — HTML statis murni tanpa runtime framework UI di browser (`dist/`), dengan CSS utama ter-inline otomatis untuk memangkas *round-trip* di jaringan seluler.
-- **Tailwind CSS v3** + CSS Variables resmi AMC (`src/styles/global.css`).
-- **GSAP 3 + ScrollTrigger** — Pinning `300vh`, garis motif biru `scrub: 1`, split-text per kata, dan pergantian latar tajam antar-dunia.
-- **Lenis (`lerp: 0.09`)** — Smooth scroll berbobot sinematik di desktop yang tersinkron langsung ke `gsap.ticker`.
-- **Three.js (Lazy-Loaded)** + **Canvas 2D Fallback** — Hero 3D glossy crosses/orbs interaktif dan sekuens terowongan cahaya `300vh` yang *reversible* saat di-scroll maju maupun mundur.
-- **Vitest + Playwright + Lighthouse CLI** — Pengujian unit TDD, uji klik penuh E2E (`R-35`), regresi visual Desktop/Mobile, dan audit performa mobile.
-
-## Cara Menjalankan & Build Lokal
-
-```bash
-npm install
-npm run dev                        # Server pengembangan lokal
-npm test                           # Jalankan 23 unit test Vitest (data, kontras WCAG AA, countdown, fase 3D)
-npm run build                      # Build produksi statis ke folder dist/
-npm run test:e2e                   # Jalankan verifikasi penuh Playwright E2E
-node scripts/run-lighthouse.mjs    # Audit Lighthouse Mobile otomatis
+```sh
+npm ci
+npm run build
+npm run check
+npm test
+npm run verify
+npm run test:e2e
+npm run sync:root
 ```
 
-## Konfigurasi Deploy Cloudflare Pages (`lexyth-kun/amc`)
+`npm run verify` memeriksa halaman sitemap, skema, tautan internal, aset, dan RSS. Playwright menjalankan empat ukuran layar dalam dua tema dengan axe-core, memakai `tests/preview.mjs` di 127.0.0.1 port 4321 dengan CSP dari build. Untuk uji produksi gunakan `AMC_LIVE=1 npm run test:e2e`.
 
-Repo ini sudah mendukung **dua mode deploy Cloudflare Pages** sekaligus:
+## Cloudflare Pages
 
-1. **Mode Langsung Tanpa Ubah Pengaturan (Static Root `/`):** Hasil build statis (`index.html`, `_astro/`, `_redirects`, `order/index.html`, dan seluruh aset logo) telah disalin langsung ke root repo, sehingga deploy Cloudflare Pages lama tanpa build command tetap langsung menampilkan landing page baru.
-2. **Mode Rekomendasi untuk Edit Berikutnya (Astro Auto-Build):** Agar perubahan pada `src/data/products.json` atau `src/data/content.json` otomatis ter-build oleh Cloudflare Pages tanpa perlu menyalin ulang ke root, set konfigurasi proyek menjadi:
-   - **Framework preset:** `Astro`
-   - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-   - **Node.js version:** `22` (atau `>= 20`)
+Project `amc` menerbitkan branch `main`. Mode static root memakai hasil `npm run sync:root` yang ikut di-commit. Mode build Astro memakai `npm run build` dengan output `dist`. Sinkronisasi memeriksa sitemap sebelumnya dan logo, menyalin berkas build, lalu membersihkan bundle lama di `_astro`. Periksa `git diff` sebelum push. Redirect HTTP untuk `/order` dan `/blog` berada di `public/_redirects`.
 
-Seluruh aturan redirect `/order` dan `/order/*` menuju `https://order.amc.web.id` tetap aktif di root (`_redirects`, `order/index.html`) maupun di dalam `dist/` serta diperkuat skrip instan di `<head>`.
-
-## Cara Mengubah Harga, Stok & Teks (Single Source of Truth)
-
-- **Harga, Featured Products, Flash Sale & Kategori:** edit `src/data/products.json`.
-- **Headline, Cara Order, FAQ, S&K Garansi, Testimoni & Kontak:** edit `src/data/content.json`.
-  - *Catatan Testimoni:* Saat ini 3 kartu ulasan memakai label jujur `[MENUNGGU ULASAN ASLI PELANGGAN #1..#3]` agar bebas dari ulasan karangan (`antislop` R-18). Ganti field `author`, `product`, `quote`, dan ubah `"isPlaceholder": false` setelah memilih 3 ulasan asli dari `order.amc.web.id`.
-
-## Prosedur Rollback Cepat (< 5 Menit)
-
-Kondisi landing page lama sebelum redesign telah diamankan pada Git tag `landing-lama-v1`:
-
-```bash
-# Opsi 1: Revert merge commit di main
-git revert -m 1 <sha-merge-commit>
-git push origin main
-
-# Opsi 2: Kembalikan ke tag landing-lama-v1
-git checkout landing-lama-v1
-```
-
-## Catatan Transparansi Adaptasi dari Referensi `lusion.co`
-
-1. **Palet & Pencahayaan Panggung:** Mengganti atmosfer gelap Lusion menjadi 90% Putih & Sky Blue (`#FFFFFF`, `#F4F8FF`, `#EAF3FF`), dengan satu momen gelap sengaja (`#061A3A`) pada sekuens terowongan `300vh` agar ledakan keluar ke layar putih terasa kontras seperti berpindah dunia.
-2. **Tipografi Legal & Gratis:** Mengganti font berbayar `Aeonik` milik Lusion dengan pasangan Google Fonts `Plus Jakarta Sans` ExtraBold + `Inter` (`font-display: swap`).
-3. **Geometri Sekuens 300vh:** Mengganti model karakter astronot kompleks milik Lusion dengan **Inti Cahaya Orb AMC + Terowongan Cincin Perspektif Sky Blue + Sprite Squircle Logo Produk AMC** yang ringan di perangkat mobile (partikel dipangkas 50% pada layar kecil/memori rendah) dan dilengkapi fallback Canvas 2D penuh.
-4. **Form Newsletter v1:** Sesuai spesifikasi v1 tanpa backend, form memvalidasi input kosong/format email, menyimpan minat secara lokal di browser, serta menampilkan konfirmasi jujur bahwa buletin email segera aktif disertai pintasan ke `@almuthi_creative` & WhatsApp Admin.
+Dokumen perencanaan lama dan tangkapan layar historis di repo menggambarkan desain sebelum pembaruan ini.

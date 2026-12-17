@@ -1,32 +1,52 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import HeroSection from '@/components/HeroSection.astro';
-import IntroSection from '@/components/IntroSection.astro';
-import ShowreelSection from '@/components/ShowreelSection.astro';
-import FeaturedProductsSection from '@/components/FeaturedProductsSection.astro';
-import CategoriesSection from '@/components/CategoriesSection.astro';
-import FlashSaleSection from '@/components/FlashSaleSection.astro';
-import CinematicSequenceSection from '@/components/CinematicSequenceSection.astro';
-import HowToOrderSection from '@/components/HowToOrderSection.astro';
-import BenefitsSection from '@/components/BenefitsSection.astro';
-import TestimonialsSection from '@/components/TestimonialsSection.astro';
-import FaqSection from '@/components/FaqSection.astro';
-import FinalCtaSection from '@/components/FinalCtaSection.astro';
-import FooterSection from '@/components/FooterSection.astro';
+import Base from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+import Highlights from '@/components/Highlights.astro';
+import Catalog from '@/components/Catalog.astro';
+import Posts from '@/components/Posts.astro';
+import Blocks from '@/components/Blocks.astro';
+import {active} from '@/data/catalog';
+import {getAllBlogPosts} from '@/data/blogs';
+import {faq,faqSchema,shop,terms,bot} from '@/data/site';
+const pick=(slugs:string[])=>slugs.flatMap(slug=>active.filter(p=>p.slug===slug));
+const floats=pick(['chatgpt','game-mlbb','canva','netflix','buzzer-instagram','spotify']);
+const rows=[pick(['chatgpt','gemini','adobe','spotify','capcut','youtube','netflix','canva','claude','zoom','vidio','applemusic','discord','gdrive']),
+  pick(['game-mlbb','buzzer-tiktok','game-roblox','game-freefire','buzzer-instagram','game-pubg','buzzer-telegram','game-valorant','game-genshin','buzzer-facebook','game-hok','buzzer-shopee'])];
 ---
-
-<BaseLayout currentPath="/" showPreloader={true}>
-  <HeroSection />
-  <IntroSection />
-  <ShowreelSection />
-  <FeaturedProductsSection />
-  <CategoriesSection />
-  <FlashSaleSection />
-  <CinematicSequenceSection />
-  <HowToOrderSection />
-  <BenefitsSection />
-  <TestimonialsSection />
-  <FaqSection />
-  <FinalCtaSection />
-  <FooterSection />
-</BaseLayout>
+<Base title="Al Muthi Creative | Aplikasi Premium, AI & Top Up Game" description="Bandingkan paket ChatGPT, Gemini, Canva, Netflix, top up game, dan layanan sosmed di Al Muthi Creative. Bayar via QRIS 24 jam dan cek garansi per paket." graph={[faqSchema(faq.slice(0,4))]}>
+  <header class="hero">
+    <div class="sky" aria-hidden="true">
+      <i></i><i></i>
+      <div class="orbits"><div></div><div></div><div></div></div>
+      <div class="stars"><b/><b/><b/><b/></div>
+    </div>
+    <div class="floats">
+      {floats.map(p=><button class="tile" data-product={p.slug} aria-label={'Lihat paket '+p.name}>
+        <i><img src={p.slug==='game-mlbb'?'/sky/mlbb.webp':p.logo} alt="" width="112" height="112"/></i><span>{p.name}</span>
+      </button>)}
+    </div>
+    <div class="hero-copy">
+      <div class="pill"><span class="online"></span> QRIS otomatis 24 jam</div>
+      <h1>Langganan premium,<br/><span>harga bersahabat.</span></h1>
+      <p>Pilih aplikasi AI, hiburan, top up game, dan layanan sosmed favoritmu di Al Muthi Creative.</p>
+      <div class="actions">
+        <a href={shop} class="btn">Mulai Order <Icon name="ArrowUpRight"/></a>
+        <a class="btn telegram" href={bot}>Bot Telegram</a>
+        <a href={terms} class="guarantee">Cek S&K & Garansi</a>
+      </div>
+      <button data-search class="searchbar"><Icon name="Search"/>Cari produk atau artikel… <kbd aria-hidden="true">⌘ K</kbd><Icon name="ArrowRight"/></button>
+    </div>
+  </header>
+  <section class="rails" aria-label="Pilihan aplikasi, game, dan sosmed">
+    <div class="caption">Pilih logo untuk lihat paket<button id="pause" aria-label="Jeda animasi" aria-pressed="false"><Icon name="Pause"/></button></div>
+    {rows.map(row=><div class="rail"><div class="track">
+      {[...row,...row].map((p,i)=><button data-product={p.slug} tabindex={i>=row.length?-1:0} aria-hidden={i>=row.length?'true':undefined}>
+        <img width="40" height="40" alt="" src={p.logo}/>{p.name}
+      </button>)}
+    </div></div>)}
+  </section>
+  <Highlights/>
+  <Catalog/>
+  <Blocks blocks={['trust','routes','community','steps','reseller','faq']}/>
+  <Posts posts={getAllBlogPosts().slice(0,3)} title="Artikel terbaru"/>
+</Base>

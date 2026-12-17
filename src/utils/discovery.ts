@@ -1,0 +1,23 @@
+import { active, coverage, detail, label } from '@/data/catalog';
+import { getAllBlogPosts } from '@/data/blogs';
+import { site, shop, contacts, bot, botWA, terms, refund, faq } from '@/data/site';
+import { formatRupiah as rp } from './format';
+
+export function discovery(full:boolean) {
+  const products = active.map(p=>[
+    '- ['+p.name+']('+site+detail(p)+') mulai '+rp(p.plans[0].price),
+    ...(full?p.plans.map(v=>'  - '+label(p,v)+' · '+rp(v.price)+' · '+coverage(p,v)):[])
+  ].join('\n'));
+  const posts = getAllBlogPosts().map(p=>[
+    '- ['+p.title+']('+site+'/blogs/'+p.slug+'/) '+p.metaDescription,
+    ...(full?[p.quickAnswer,...p.faqs.map(f=>f.q+' '+f.a)]:[])
+  ].join('\n'));
+  return new Response([
+    '# Al Muthi Creative (AMC)',
+    'Aplikasi premium dan AI, top up game, dan layanan sosmed. Bayar dengan QRIS 24 jam. Garansi mengikuti varian. Harga coret NET tidak dapat digabung dengan diskon reseller.',
+    '## Kanal resmi',site+'/',shop,terms,refund,bot,'Bot WhatsApp '+botWA,
+    ...contacts.map(([name,tag,url])=>name+' '+tag+' '+url),
+    ...['produk/','kategori/','flash-sale/','cara-order/','faq/','about/','kontak/','blogs/','blogs/rss.xml','llms-full.txt'].map(path=>site+'/'+path),
+    '## Produk aktif',...products,'## FAQ',...faq.map(pair=>pair.join(' ')),'## Artikel',...posts
+  ].join('\n\n')+'\n',{headers:{'Content-Type':'text/plain; charset=utf-8'}});
+}

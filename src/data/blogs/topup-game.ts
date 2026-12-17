@@ -599,12 +599,12 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     excerpt:
       'Akun game yang sudah dirawat bertahun-tahun bisa lenyap seketika hanya karena salah pilih tempat top up. Kenali 6 ciri toko top up 100% legal dan aman.',
     quickAnswer:
-      'Enam ciri tempat top up game legal dan anti banned adalah: (1) hanya meminta User ID/UID tanpa pernah meminta password akun, (2) harga wajar kompetitif bukan diskon tidak masuk akal hasil carding, (3) proses otomatis cepat 1-3 menit, (4) invoice pembayaran jelas via QRIS resmi, (5) memiliki ulasan pembeli nyata yang dapat diverifikasi, dan (6) ada CS aktif 24 jam seperti Al Muthi Creative (amc.web.id/order & Bot WhatsApp AMC) dengan rating 4.8/5 dari 2.000+ ulasan.',
+      'Sebelum top up, cek identitas toko, data tujuan yang diperlukan, metode pembayaran, bukti transaksi, cara menghubungi CS, dan ketentuan pengiriman item.',
     quickFacts: [
       { label: 'Ciri Mutlak', value: 'Tanpa Login Akun (Hanya ID / UID / Riot ID)' },
       { label: 'Standar Proses', value: 'Otomatis 1 sampai 3 Menit 24 Jam' },
       { label: '7 Game Aktif AMC', value: 'MLBB, Roblox, Valorant, FF, PUBG, Genshin, HOK' },
-      { label: 'Reputasi Terverifikasi', value: 'Rating 4.8/5 dari 2.000+ Ulasan Pembeli' },
+      { label: 'Bukti pembelian', value: 'Simpan invoice dan riwayat game' },
     ],
     publishedAt: '2026-12-05T14:00:00+07:00',
     updatedAt: '2026-12-05T14:00:00+07:00',
@@ -627,7 +627,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
           '2. Harga Masuk Akal & Transparan: Lebih hemat dari beli in-app berbiaya pajak tinggi, tetapi tetap rasional sesuai jalur distribusi legal.',
           '3. Pengiriman Cepat & Otomatis (1-3 Menit): Sistem terintegrasi langsung tanpa menunggu admin online manual berjam-jam.',
           '4. Pembayaran QRIS Resmi + Bukti Invoice: Setiap transaksi tercatat rapi sehingga mudah dilacak.',
-          '5. Reputasi Terbuka & Ulasan Asli: Seperti Al Muthi Creative yang menampilkan 2.000+ ulasan pembeli nyata di order.amc.web.id/#ulasan.',
+          '5. Riwayat transaksi. Pastikan status pembayaran dapat diperiksa kembali setelah pembelian.',
           '6. Layanan CS 24 Jam Jelas: Jika terjadi gangguan server game, ada kanal bantuan nyata yang siap menangani.',
         ],
       },

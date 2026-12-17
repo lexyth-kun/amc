@@ -92,7 +92,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'keamanan-dan-garansi',
         heading: 'Jaminan Garansi dan Dukungan CS 24 Jam',
         paragraphs: [
-          'Salah satu risiko membeli akun murah di tempat tidak jelas adalah penjual menghilang saat akun terkendala login atau sesi terputus. Di Al Muthi Creative, rekam jejak toko terbuka melalui 2.000+ ulasan terverifikasi dengan rating 4.8/5 dan lebih dari 500.000++ transaksi sukses.',
+          'Cek terlebih dahulu jenis akun dan batas perangkat. Simpan invoice untuk mengajukan kendala melalui CS resmi.',
           'Jika terjadi kendala teknis selama masa aktif, kamu cukup menghubungi Admin CS resmi (+62 851-1712-0101) dengan melampirkan nomor invoice agar tim segera memperbaiki atau mengganti akses sesuai ketentuan garansi.',
         ],
       },
@@ -174,7 +174,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
             ['Privasi Riwayat & File', 'Sepenuhnya privat', 'Terlihat di histori bersama jika tidak dihapus'],
             ['Batas Kuota Pesan', 'Limit penuh untuk sendiri', 'Kuota dipakai bersama'],
             ['Custom Instructions & Memory', 'Bisa diatur bebas sesuai gaya kerja', 'Tidak disarankan diubah'],
-            ['Kisaran Harga di AMC', 'Rp190.000 / bulan', 'Mulai Rp25.000 - Rp60.000 / bulan'],
+            ['Kisaran Harga di AMC', 'Rp190.000 / bulan', 'Mulai Rp25.000 - Rp49.000 / bulan'],
           ],
         },
       },
@@ -252,11 +252,11 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Claude Pro adalah produk AI paling laris bagi programmer dan penulis panjang berkat konteks 1 juta token. Pelajari cara langganan hemat lewat QRIS di Indonesia.',
     quickAnswer:
-      'Kamu bisa berlangganan Claude Pro di Indonesia tanpa kartu kredit melalui Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp AMC mulai Rp120.000/bulan. Paket ini membuka akses ke Claude Opus 5.5, Sonnet 5.5 dengan konteks 1 juta token, Fable 5.2, serta Haiku 5.5 dengan pembayaran QRIS dan garansi penuh.',
+      'Kamu bisa berlangganan Claude Pro di Indonesia tanpa kartu kredit melalui Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp AMC mulai Rp109.000/bulan. Paket ini membuka akses ke Claude Opus 5.5, Sonnet 5.5 dengan konteks 1 juta token, Fable 5.2, serta Haiku 5.5 dengan pembayaran QRIS dan garansi penuh.',
     quickFacts: [
       { label: 'Lini Model 2026', value: 'Opus 5.5, Sonnet 5.5, Fable 5.2, Haiku 5.5' },
       { label: 'Kapasitas Konteks', value: 'Hingga 1 Juta Token & Output 128K' },
-      { label: 'Harga di AMC', value: 'Rp120.000 / 1 Bulan (Paling Laris)' },
+      { label: 'Harga di AMC', value: 'Rp109.000 / 1 Bulan (Paling Laris)' },
       { label: 'Pembayaran', value: 'QRIS Otomatis & Saldo AMC 24 Jam' },
     ],
     publishedAt: '2026-12-10T07:00:00+07:00',
@@ -289,13 +289,13 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         heading: 'Hemat Biaya Langganan Claude Pro di Indonesia',
         paragraphs: [
           'Langganan resmi Claude Pro secara mandiri membutuhkan kartu kredit internasional dan biaya bulanan sekitar USD 20 (lebih dari Rp320.000 per bulan tergantung kurs dan pajak). Selain mahal, banyak pengguna Indonesia mengalami verifikasi nomor atau kartu ditolak.',
-          'Di Al Muthi Creative, paket Claude Pro Sharing tersedia dengan harga Rp120.000 per bulan, lengkap dengan panduan akses yang rapi dan jaminan garansi penuh selama masa langganan.',
+          'Di Al Muthi Creative, paket Claude Pro Sharing tersedia dengan harga Rp109.000 per bulan, lengkap dengan panduan akses yang rapi dan jaminan garansi penuh selama masa langganan.',
         ],
         table: {
           caption: 'Perbandingan jalur langganan Claude Pro',
           headers: ['Kriteria', 'Langganan Langsung USD', 'Al Muthi Creative (AMC)'],
           rows: [
-            ['Perkiraan Biaya/Bulan', '±Rp320.000+ (tergantung kurs)', 'Rp120.000 (harga tetap Rupiah)'],
+            ['Perkiraan Biaya/Bulan', '±Rp320.000+ (tergantung kurs)', 'Rp109.000 (harga tetap Rupiah)'],
             ['Metode Bayar', 'Kartu Kredit / Debit Internasional', 'QRIS Bank & E-Wallet Lokal'],
             ['Bantuan Kendala', 'Tiket email bahasa Inggris', 'CS WhatsApp Indonesia 24 Jam'],
             ['Garansi Akses', 'Kebijakan kartu pribadi', 'Full Garansi AMC selama masa aktif'],
@@ -368,7 +368,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Bingung memilih antara GPT-6.2 Astra, Claude Opus 5.5, atau Gemini 4 Carbon plus Google Drive 2TB? Ini panduan perbandingan objektif berdasarkan kebutuhan dan budget.',
     quickAnswer:
-      'Di tahun 2026, pilih ChatGPT Plus Private (Rp190.000/bulan di AMC) untuk asisten serba bisa dengan privasi total (GPT-6.2 Astra & Sol), pilih Claude Pro (Rp120.000/bulan) untuk kualitas coding dan penulisan panjang paling rapi (Opus 5.5 & Sonnet 5.5), atau pilih Gemini AI Pro (mulai Rp25.000/3 bulan) jika butuh ekosistem Google Docs/Gmail, video AI Veo 3, dan bonus penyimpanan Google Drive 2TB. Ketiganya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Di tahun 2026, pilih ChatGPT Plus Private (Rp190.000/bulan di AMC) untuk asisten serba bisa dengan privasi total (GPT-6.2 Astra & Sol), pilih Claude Pro (Rp109.000/bulan) untuk kualitas coding dan penulisan panjang paling rapi (Opus 5.5 & Sonnet 5.5), atau pilih Gemini AI Pro (mulai Rp23.000/3 bulan) jika butuh ekosistem Google Docs/Gmail, video AI Veo 3, dan bonus penyimpanan Google Drive 2TB. Ketiganya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Terbaik Serba Bisa & Privat', value: 'ChatGPT Plus Private (GPT-6.2 Astra & Sol)' },
       { label: 'Terbaik Coding & Menulis', value: 'Claude Pro (Opus 5.5, Sonnet 5.5, Fable 5.2)' },
@@ -399,7 +399,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
             ['Mesin 2026', 'GPT-6.2 Astra, Sol, 6.1 Terra', 'Opus 5.5, Sonnet 5.5, Fable 5.2', 'Gemini 4 Carbon, Neon, Hydrogen'],
             ['Kelebihan Utama', 'Multifungsi, Voice, Analisis Data, Privasi Private', 'Coding presisi, tulisan natural, 1M konteks', 'Invite email pribadi, Docs/Gmail, Veo 3, Drive 2TB'],
             ['Cocok Untuk', 'Pebisnis, riset rahasia, penggunaan harian penuh', 'Developer, copywriter, peneliti dokumen tebal', 'Mahasiswa, pengguna Google Workspace, kreator video'],
-            ['Harga di AMC', 'Rp190.000 / 1 Bulan', 'Rp120.000 / 1 Bulan', 'Mulai Rp25.000 / 3 Bulan (Promo 1 Thn Rp50rb-75rb)'],
+            ['Harga di AMC', 'Rp190.000 / 1 Bulan', 'Rp109.000 / 1 Bulan', 'Mulai Rp23.000 / 3 Bulan (Promo 1 Thn Rp50rb-75rb)'],
           ],
         },
       },
@@ -418,8 +418,8 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
           'Banyak pelanggan Al Muthi Creative menggabungkan dua layanan sekaligus karena biayanya tetap jauh di bawah satu langganan resmi luar negeri. Misalnya: Gemini AI Pro untuk penyimpanan 2TB + riset Google Workspace, dipadukan dengan Claude Pro atau ChatGPT Plus untuk coding dan penulisan mendalam.',
         ],
         bullets: [
-          'Kombinasi Mahasiswa Hemat: Gemini AI Pro (mulai Rp25.000) + Canva Pro (mulai Rp15.000 - Rp30.000).',
-          'Kombinasi Developer Pro: Claude Pro (Rp120.000) + Gemini AI Pro untuk riset cepat dan penyimpanan cloud.',
+          'Kombinasi Mahasiswa Hemat: Gemini AI Pro (mulai Rp23.000) + Canva Pro (mulai Rp13.000).',
+          'Kombinasi Developer Pro: Claude Pro (Rp109.000) + Gemini AI Pro untuk riset cepat dan penyimpanan cloud.',
           'Kombinasi Bisnis & Privasi Penuh: ChatGPT Plus Private (Rp190.000) + Zoom Pro / Adobe CC.',
         ],
       },
@@ -438,7 +438,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah saya bisa beli ChatGPT, Claude, dan Gemini sekaligus di satu tempat?',
-        a: 'Ya, seluruh layanan AI populer (ChatGPT, Claude, Gemini, hingga Grok AI) tersedia dalam satu katalog resmi di amc.web.id/order dan Bot WA AMC.',
+        a: 'ChatGPT, Claude, dan Gemini tersedia di amc.web.id/order dan Bot WA AMC. Stok mengikuti varian yang aktif.',
       },
       {
         q: 'Apakah semua paket AI di AMC bergaransi?',
@@ -459,7 +459,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     title: 'Cara Beli Gemini AI Pro Murah dengan Bonus Google Drive 2TB & Veo 3 (Invite Email Pribadi)',
     metaTitle: 'Cara Beli Gemini AI Pro + Google Drive 2TB | AMC',
     metaDescription:
-      'Beli Gemini AI Pro (Gemini 4) invite resmi ke email pribadi plus Google Drive 2TB dan Veo 3 mulai Rp25.000 bayar QRIS di amc.web.id/order.',
+      'Beli Gemini AI Pro (Gemini 4) invite resmi ke email pribadi plus Google Drive 2TB dan Veo 3 mulai Rp23.000 bayar QRIS di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Gemini AI Pro murah Google Drive 2TB',
@@ -477,12 +477,12 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Aktifkan Gemini 4 Carbon, Neon, Hydrogen, pembuatan video Veo 3, serta ruang penyimpanan Google Drive 2TB langsung ke email pribadimu tanpa berbagi akun.',
     quickAnswer:
-      'Gemini AI Pro dapat dibeli di Al Muthi Creative mulai Rp25.000 untuk durasi 3 sampai 4 bulan hingga paket 1 tahun (Rp50.000 promo Flash Sale / Rp75.000 reguler). Aktivasi dilakukan melalui invite resmi ke alamat Gmail pribadimu sehingga langsung membuka Gemini 4 (Hydrogen, Neon, Carbon), Veo 3, integrasi Google Workspace, dan Google Drive 2TB. Pesan via amc.web.id/order atau Bot WA AMC.',
+      'Gemini AI Pro tersedia melalui undangan ke email Google kamu. Paket 3 bulan berharga Rp23.000 setelah promo NET, sementara paket 1 tahun Rp75.000. Gemini AI Ultra 1 bulan adalah paket terpisah dengan harga Rp60.000 dan status No Garansi.',
     quickFacts: [
       { label: 'Aktivasi Akun', value: 'Invite resmi langsung ke Gmail pribadimu' },
       { label: 'Model AI 2026', value: 'Gemini 4 Carbon, Neon, Hydrogen & Veo 3' },
       { label: 'Bonus Cloud', value: 'Integrasi Google One / Drive 2TB + Docs & Gmail' },
-      { label: 'Harga Mulai', value: 'Rp25.000 (3-4 Bulan) / Promo 1 Tahun Rp50.000' },
+      { label: 'Gemini AI Pro', value: 'Rp23.000 (3 bulan NET) / Rp75.000 (1 tahun)' },
     ],
     publishedAt: '2026-12-09T14:00:00+07:00',
     updatedAt: '2026-12-09T14:00:00+07:00',
@@ -523,7 +523,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'cara-order-gemini-amc',
         heading: 'Panduan Order Gemini AI Pro via Bot WA atau Web Shop',
         paragraphs: [
-          'Tersedia pilihan durasi mulai dari 3 bulan, 4 bulan Full Garansi, hingga 1 tahun penuh. Pembayaran diproses otomatis memakai QRIS dengan kode unik 3 digit sehingga kamu tidak perlu mengantre konfirmasi manual.',
+          'Pilih 3 Bulan Invite dengan Full Garansi atau 1 Tahun Invite. Pastikan email tujuan benar dan memenuhi syarat sebelum bayar.',
         ],
         bullets: [
           'Buka amc.web.id/order lalu cari Gemini AI Pro, atau ketik "gemini" di Bot WA AMC.',
@@ -564,10 +564,10 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
   },
   {
     slug: 'cara-langganan-grok-ai-supergrok-murah-indonesia',
-    title: 'Cara Langganan Grok AI (SuperGrok 4.7) Murah di Indonesia Tanpa Kartu Kredit',
-    metaTitle: 'Cara Langganan Grok AI (SuperGrok 4.7) QRIS | AMC',
+    title: 'Grok AI di Indonesia, Cara Cek Ketersediaan dan Alternatifnya',
+    metaTitle: 'Status Grok AI dan Alternatif Aplikasi AI | AMC',
     metaDescription:
-      'Panduan cara beli dan langganan Grok AI (SuperGrok 4.7 & Imagine Video 1.5) murah di Indonesia via QRIS tanpa kartu kredit di amc.web.id/order.',
+      'Cek ketersediaan paket Grok AI di Al Muthi Creative dan pelajari cara memilih alternatif untuk riset tren, menulis, atau membuat konten.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara langganan Grok AI SuperGrok murah Indonesia',
@@ -583,14 +583,14 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       'Di mana tempat beli akun Grok AI murah dan terpercaya?',
     ],
     excerpt:
-      'Grok 4.7 unggul dalam data real-time dari X dan generasi visual cepat Imagine Video 1.5. Pelajari cara berlangganan praktis dengan QRIS di Al Muthi Creative.',
+      'Cari tahu kegunaan Grok dan cara memeriksa ketersediaan paket sebelum memesan.',
     quickAnswer:
-      'Untuk berlangganan Grok AI (SuperGrok 4.7) di Indonesia tanpa kartu kredit, kamu dapat memesannya langsung melalui Al Muthi Creative di amc.web.id/order atau lewat Bot WhatsApp 24 jam AMC menggunakan QRIS. Kamu langsung mendapatkan akses Grok 4.7 Flagship, riset tren real-time, serta fitur Grok Imagine Video 1.5 dengan garansi penuh.',
+      'Paket Grok AI belum tersedia di AMC. Pantau pengumuman di @infoamc0 atau bandingkan paket AI lain di katalog untuk kebutuhan menulis, merangkum, dan menyusun kode.',
     quickFacts: [
       { label: 'Mesin Terbaru', value: 'Grok 4.7 Flagship & Imagine Video 1.5' },
       { label: 'Keunggulan Unik', value: 'Akses informasi tren real-time & gaya respons lugas' },
-      { label: 'Pembayaran', value: 'QRIS Semua Bank & E-Wallet Indonesia' },
-      { label: 'Jaminan Layanan', value: 'Garansi penuh selama masa aktif di AMC' },
+      { label: 'Status paket', value: 'Belum tersedia' },
+      { label: 'Info stok', value: 'Channel Telegram @infoamc0' },
     ],
     publishedAt: '2026-12-09T10:00:00+07:00',
     updatedAt: '2026-12-09T10:00:00+07:00',
@@ -624,14 +624,14 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         id: 'cara-beli-supergrok-qris',
-        heading: 'Cara Mudah Order SuperGrok via QRIS di AMC',
+        heading: 'Cara memeriksa ketersediaan Grok AI',
         paragraphs: [
-          'Tidak perlu menautkan kartu kredit ke X atau membayar biaya langganan mahal dalam USD. Cukup buka amc.web.id/order dan pilih Grok AI, atau hubungi Bot WA AMC lalu cek stok live secara instan.',
+          'Kunjungi halaman produk untuk melihat status terkini. Jangan melakukan pembayaran untuk paket yang belum tersedia.',
         ],
         bullets: [
-          'Pilih paket SuperGrok yang tersedia pada halaman katalog resmi AMC.',
-          'Bayar menggunakan QRIS dari e-wallet atau mobile banking lokal.',
-          'Terima detail akses lengkap dengan panduan pemakaian dan bukti garansi.',
+          'Ikuti pengumuman di Channel Telegram @infoamc0.',
+          'Bandingkan fungsi dengan alternatif di katalog.',
+          'Periksa harga dan garansi paket yang dipilih.',
         ],
       },
       {
@@ -645,11 +645,11 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     faqs: [
       {
         q: 'Apakah Grok AI di AMC bisa dipakai di HP dan laptop?',
-        a: 'Ya, akun Grok AI dapat diakses melalui browser desktop maupun aplikasi di perangkat mobile sesuai panduan login yang dikirimkan.',
+        a: 'Paket Grok AI belum tersedia. Cek kompatibilitas perangkat di halaman penyedia sebelum berlangganan.',
       },
       {
         q: 'Apakah pembelian SuperGrok di AMC mendapat garansi?',
-        a: 'Tentu. Semua layanan AI di Al Muthi Creative dilengkapi garansi sesuai durasi paket dan bantuan CS 24 Jam di +62 851-1712-0101.',
+        a: 'Saat ini tidak ada paket Grok AI aktif. Cek ketentuan paket yang tersedia di snk.amc.web.id.',
       },
       {
         q: 'Bisa bayar pakai Dana, GoPay, atau transfer BCA?',
@@ -657,7 +657,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Ingin mencoba kecanggihan Grok 4.7 dan Imagine Video 1.5 dengan pembayaran lokal yang praktis? Pesan paket Grok AI bergaransi penuh melalui amc.web.id/order atau Bot WhatsApp AMC.',
+      'Sambil menunggu kabar ketersediaan Grok AI, lihat pilihan lain di amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026',
       'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
@@ -714,11 +714,11 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
           caption: 'Daftar 7 aplikasi pendukung skripsi beserta fungsi utamanya',
           headers: ['Aplikasi', 'Fungsi Utama untuk Skripsi', 'Kisaran di AMC'],
           rows: [
-            ['Claude Pro', 'Bedah puluhan jurnal PDF, perbaiki struktur paragraf akademik', 'Rp120.000 / bulan'],
+            ['Claude Pro', 'Bedah puluhan jurnal PDF, perbaiki struktur paragraf akademik', 'Rp109.000 / bulan'],
             ['ChatGPT Plus Private', 'Bantu olah data statistik/Python, simulasi tanya-jawab dosen penguji', 'Rp190.000 / bulan'],
-            ['Gemini AI Pro', 'Asisten di Google Docs + penyimpanan backup Drive 2TB', 'Mulai Rp25.000 / 3 bln'],
+            ['Gemini AI Pro', 'Asisten di Google Docs + penyimpanan backup Drive 2TB', 'Mulai Rp23.000 / 3 bln'],
             ['Scribd Premium', 'Akses buku referensi, makalah, dan template dokumen akademik', 'Cek live di Web Shop'],
-            ['Canva Pro', 'Desain slide seminar proposal & sidang akhir yang bersih', 'Rp15.000 - Rp30.000 / bln'],
+            ['Canva Pro', 'Desain slide seminar proposal & sidang akhir yang bersih', 'Rp13.000 / bln'],
             ['Zoom Pro', 'Wawancara responden penelitian tanpa terputus 40 menit + rekaman', 'Cek live di Web Shop'],
             ['Google Drive / One', 'Cadangkan seluruh revisi skripsi agar aman dari laptop rusak', 'Tersedia di Web Shop'],
           ],
@@ -741,7 +741,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'simulasi-budget-mahasiswa',
         heading: 'Simulasi Budget Hemat: Semua Alat di Bawah Rp100 Ribu',
         paragraphs: [
-          'Dengan memilih paket hemat di Al Muthi Creative, mahasiswa tidak perlu mengeluarkan jutaan rupiah. Kombinasi Gemini AI Pro (mulai Rp25.000) + Canva Pro (mulai Rp15.000 promo) + Scribd Premium sudah cukup kuat untuk mempercepat riset hingga sidang akhir.',
+          'Dengan memilih paket hemat di Al Muthi Creative, mahasiswa tidak perlu mengeluarkan jutaan rupiah. Kombinasi Gemini AI Pro (mulai Rp23.000) + Canva Pro (mulai Rp13.000 promo) + Scribd Premium sudah cukup kuat untuk mempercepat riset hingga sidang akhir.',
         ],
       },
       {
@@ -855,18 +855,18 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'hemat-biaya-tools-dev',
         heading: 'Cara Hemat Berlangganan Tools Developer di Indonesia',
         paragraphs: [
-          'Di Al Muthi Creative, developer tidak perlu menanggung kurs kartu kredit yang mahal. Kamu bisa memesan Claude Pro (Rp120.000/bulan), ChatGPT Plus Private (Rp190.000/bulan), dan Gemini AI Pro (mulai Rp25.000) dengan proses cepat lewat QRIS dan garansi penuh.',
+          'Di Al Muthi Creative, developer tidak perlu menanggung kurs kartu kredit yang mahal. Kamu bisa memesan Claude Pro (Rp109.000/bulan), ChatGPT Plus Private (Rp190.000/bulan), dan Gemini AI Pro (mulai Rp23.000) dengan proses cepat lewat QRIS dan garansi penuh.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Jika hanya mampu langganan satu AI untuk coding, pilih Claude Pro atau ChatGPT Plus?',
-        a: 'Pilih Claude Pro jika fokus utamamu adalah menulis kode bersih lintas banyak berkas dengan biaya lebih hemat (Rp120.000/bulan). Pilih ChatGPT Plus Private (Rp190.000/bulan) jika kamu mengutamakan akun pribadi penuh dengan privasi kode mutlak.',
+        a: 'Pilih Claude Pro jika fokus utamamu adalah menulis kode bersih lintas banyak berkas dengan biaya lebih hemat (Rp109.000/bulan). Pilih ChatGPT Plus Private (Rp190.000/bulan) jika kamu mengutamakan akun pribadi penuh dengan privasi kode mutlak.',
       },
       {
         q: 'Apakah Gemini 4 juga bagus untuk programmer pemula?',
-        a: 'Sangat bagus. Gemini AI Pro mudah dijangkau mulai Rp25.000 dan mampu menjelaskan pesan error, tangkapan layar kode, serta logika algoritma langkah demi langkah.',
+        a: 'Sangat bagus. Gemini AI Pro mudah dijangkau mulai Rp23.000 dan mampu menjelaskan pesan error, tangkapan layar kode, serta logika algoritma langkah demi langkah.',
       },
       {
         q: 'Bagaimana cara order akun AI developer di AMC?',
@@ -1012,7 +1012,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Notifikasi penyimpanan Gmail dan Google Photos penuh mengganggu email masuk? Ini solusi upgrade Google One hingga 2TB secara privat dan hemat tanpa kartu kredit.',
     quickAnswer:
-      'Kamu dapat memperluas kapasitas Google Drive, Gmail, dan Google Photos hingga 2TB dengan biaya jauh lebih hemat melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC. Tersedia layanan Google Drive / Google One serta paket bundling Gemini AI Pro + Drive 2TB (mulai Rp25.000) yang diaktifkan via invite ke email pribadimu sehingga seluruh file tetap 100% rahasia.',
+      'Kamu dapat memperluas kapasitas Google Drive, Gmail, dan Google Photos hingga 2TB dengan biaya jauh lebih hemat melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC. Tersedia layanan Google Drive / Google One serta paket bundling Gemini AI Pro + Drive 2TB (mulai Rp23.000) yang diaktifkan via invite ke email pribadimu sehingga seluruh file tetap 100% rahasia.',
     quickFacts: [
       { label: 'Cakupan Kuota', value: 'Google Drive, Google Photos & Gmail terpadu' },
       { label: 'Privasi Berkas', value: '100% Privat milik akun Gmail sendiri' },
@@ -1146,7 +1146,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'hindari-nitro-ilegal',
         heading: 'Waspada Link Phishing "Free Nitro" dan Pilih Jalur Aman',
         paragraphs: [
-          'Salah satu penipuan paling marak di Discord adalah tautan "Free Discord Nitro" yang mencuri token akunmu. Jangan pernah memindai QR login Discord dari orang asing. Selalu lakukan pembelian melalui toko bereputasi jelas seperti Al Muthi Creative yang memiliki 2.000+ ulasan terverifikasi dan panduan aktivasi transparan.',
+          'Hindari tautan hadiah Nitro dari sumber tidak dikenal. Jangan pernah memasukkan token, sandi, atau kode OTP untuk mengklaim hadiah.',
         ],
       },
       {

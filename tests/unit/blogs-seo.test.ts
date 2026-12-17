@@ -9,15 +9,14 @@ import {
   getBlogsByCategory,
   getRelatedBlogs,
 } from '@/data/blogs';
-import { getProductDetailBySlug } from '@/data/product-details';
+import products from '@/data/products.json';
 import {
   AMC_ORDER_URL,
   AMC_WA_BOT_BASE,
   buildBlogIndexJsonLd,
   buildBlogPostJsonLd,
-  buildBlogWaBotUrl,
 } from '@/utils/blog-seo';
-import { resolveFooterNextPage } from '@/utils/next-page-scroll';
+
 
 function collectStrings(value: unknown): string[] {
   if (typeof value === 'string') return [value];
@@ -62,7 +61,7 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
   });
 
   it('directs every single blog article closing CTA to amc.web.id/order and Bot WhatsApp without exposing raw wa.me text', () => {
-    expect(AMC_ORDER_URL).toBe('https://amc.web.id/order');
+    expect(AMC_ORDER_URL).toBe('https://order.amc.web.id');
     expect(AMC_WA_BOT_BASE).toBe('https://wa.me/27748304118');
 
     for (const post of ALL_BLOG_POSTS) {
@@ -84,9 +83,7 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
       expect(post.faqs.length).toBeGreaterThanOrEqual(3);
       expect(post.sections.length).toBeGreaterThanOrEqual(2);
 
-      const botUrl = buildBlogWaBotUrl(post.botKeyword);
-      expect(botUrl.startsWith('https://wa.me/27748304118?text=')).toBe(true);
-      expect(botUrl).not.toContain('6285117120101');
+
     }
 
     const allStrings = collectStrings(ALL_BLOG_POSTS);
@@ -107,7 +104,7 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
 
       if (post.relatedProductSlug) {
         expect(
-          getProductDetailBySlug(post.relatedProductSlug),
+          products.find(p=>p.slug===post.relatedProductSlug),
           `Invalid relatedProductSlug "${post.relatedProductSlug}" in ${post.slug}`
         ).toBeDefined();
       }
@@ -173,7 +170,7 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
     }
   });
 
-  it('generates valid structured JSON-LD for /blogs/ index and /blogs/[slug]/ articles and routes blog footer gate to amc.web.id/order', () => {
+  it('generates valid structured JSON-LD for /blogs/ index and /blogs/[slug]/ articles with the CS contact', () => {
     const indexLd = buildBlogIndexJsonLd(ALL_BLOG_POSTS);
     expect(indexLd.map((n) => n['@type'])).toEqual([
       'CollectionPage',
@@ -186,12 +183,6 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
     const postLd = buildBlogPostJsonLd(samplePost);
     expect(postLd.map((n) => n['@type'])).toEqual(['BlogPosting', 'BreadcrumbList', 'FAQPage']);
 
-    const fromBlogIndex = resolveFooterNextPage('/blogs/', '/');
-    expect(fromBlogIndex.href).toBe('https://amc.web.id/order');
-    expect(fromBlogIndex.external).toBe(true);
-
-    const fromBlogPost = resolveFooterNextPage(`/blogs/${samplePost.slug}/`, '/');
-    expect(fromBlogPost.href).toBe('https://amc.web.id/order');
-    expect(fromBlogPost.external).toBe(true);
+    expect(JSON.stringify(postLd)).toContain('https://wa.me/6285117120101');
   });
 });

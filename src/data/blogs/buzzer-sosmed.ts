@@ -377,7 +377,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
       { label: 'Aturan #1', value: 'Nol Password, Nol OTP, Nol Akses Admin' },
       { label: 'Aturan #2', value: 'Rasio seimbang antara Followers, Likes & Views' },
       { label: 'Aturan #3', value: 'Tetap aktif posting konten organik berkualitas' },
-      { label: 'Penyedia Terpercaya', value: 'Al Muthi Creative (Rating 4.8/5, 2.000+ ulasan)' },
+      { label: 'Pusat bantuan', value: 'CS Al Muthi Creative' },
     ],
     publishedAt: '2026-12-05T16:00:00+07:00',
     updatedAt: '2026-12-05T16:00:00+07:00',

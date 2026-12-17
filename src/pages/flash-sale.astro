@@ -1,20 +1,12 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import FlashSaleSection from '@/components/FlashSaleSection.astro';
-import BenefitsSection from '@/components/BenefitsSection.astro';
-import FooterSection from '@/components/FooterSection.astro';
----
+import Highlights from '@/components/Highlights.astro';
+import Base from '@/layouts/BaseLayout.astro';
+import Intro from '@/components/Intro.astro';
+import Blocks from '@/components/Blocks.astro';
 
-<BaseLayout
-  title="Flash Sale 12.12 – Al Muthi Creative"
-  description="Promo spesial Flash Sale 12.12 Al Muthi Creative: CapCut Pro, Canva Pro, YouTube Premium, Spotify, Netflix Rp15rb, dan Adobe CC khusus Saldo AMC."
-  currentPath="/flash-sale/"
-  showPreloader={false}
->
-  <div class="bg-white pt-[72px] md:pt-[88px]">
-    <h1 class="sr-only">Promo Flash Sale 12.12 Al Muthi Creative</h1>
-    <FlashSaleSection />
-  </div>
-  <BenefitsSection />
-  <FooterSection />
-</BaseLayout>
+---
+<Base title="Promo Harga Coret NET AMC | Al Muthi Creative" description="Bandingkan harga reguler dan harga akhir di Web Shop. Ketersediaan promo mengikuti paket saat checkout. Lihat katalog dan kanal resmi Al Muthi Creative." >
+  <Intro kicker="Promo AMC" title="Promo Harga Coret NET AMC" lead="Bandingkan harga reguler dan harga akhir di Web Shop. Ketersediaan promo mengikuti paket saat checkout."/>
+  <Highlights sale/>
+  <Blocks full blocks={['community', 'trust', 'routes']}/>
+</Base>

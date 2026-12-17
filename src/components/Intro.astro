@@ -1,0 +1,14 @@
+---
+interface Props {kicker:string;title:string;lead?:string;logo?:string}
+const {kicker,title,lead,logo}=Astro.props;
+---
+<header class="intro">
+  <div class="sky" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap">
+    {logo && <img src={logo} class="intro-logo" alt="" width="88" height="88"/>}
+    <div class="eyebrow">{kicker}</div>
+    <h1>{title}</h1>
+    {lead && <p>{lead}</p>}
+    <slot/>
+  </div>
+</header>

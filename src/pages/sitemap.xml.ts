@@ -15,7 +15,7 @@ function escapeXml(str: string): string {
 }
 
 export const GET: APIRoute = () => {
-  const today = '2026-12-10';
+  const today = '2026-12-18';
   const blogPosts = getAllBlogPosts();
 
   const staticPages: { loc: string; priority: string; changefreq: string; lastmod: string }[] = [
@@ -30,7 +30,7 @@ export const GET: APIRoute = () => {
     { loc: `${AMC_SITE_URL}/kontak/`, priority: '0.75', changefreq: 'monthly', lastmod: today },
   ];
 
-  const productPages = products.allServices.map((svc) => ({
+  const productPages = products.filter(s => !s.inline).map((svc) => ({
     loc: `${AMC_SITE_URL}/produk/${svc.slug}/`,
     priority: '0.85',
     changefreq: 'weekly',

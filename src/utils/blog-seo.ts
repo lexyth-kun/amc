@@ -1,9 +1,11 @@
 import type { BlogCategoryMeta, BlogPost } from '@/types/blog';
 
-export const AMC_SITE_URL = 'https://amc.web.id';
-export const AMC_ORDER_URL = 'https://amc.web.id/order';
-export const AMC_WA_BOT_BASE = 'https://wa.me/27748304118';
-export const AMC_WA_CS_URL = 'https://wa.me/6285117120101';
+import {site,shop,wa,phone,botWA} from '@/data/site';
+
+export const AMC_SITE_URL = site;
+export const AMC_ORDER_URL = shop;
+export const AMC_WA_BOT_BASE = botWA;
+export const AMC_WA_CS_URL = wa;
 
 export const BLOG_CATEGORIES: BlogCategoryMeta[] = [
   {
@@ -17,7 +19,7 @@ export const BLOG_CATEGORIES: BlogCategoryMeta[] = [
     id: 'ai-produktivitas',
     label: 'AI & Produktivitas',
     shortLabel: 'AI & Produktivitas',
-    description: 'Panduan ChatGPT Plus, Claude Pro, Gemini AI Pro, Grok AI, Zoom Pro, Google Drive & tools produktivitas 2026.',
+    description: 'Panduan ChatGPT Plus, Claude Pro, Gemini AI Pro, Zoom Pro, Google Drive & tools produktivitas 2026.',
     icon: '/logos/chatgpt.svg',
   },
   {
@@ -59,15 +61,10 @@ export const BLOG_CATEGORIES: BlogCategoryMeta[] = [
     id: 'panduan-amc',
     label: 'Panduan & Promo AMC',
     shortLabel: 'Panduan AMC',
-    description: 'Cara order lewat Bot WA 24 jam, bayar QRIS tanpa kartu kredit, klaim garansi penuh, dan peluang reseller AMC.',
+    description: 'Cara order lewat Bot WA 24 jam, bayar QRIS tanpa kartu kredit, klaim garansi, dan peluang reseller AMC.',
     icon: '/logo-amc.webp',
   },
 ];
-
-export function buildBlogWaBotUrl(keyword = 'menu'): string {
-  const clean = keyword.trim() || 'menu';
-  return `${AMC_WA_BOT_BASE}?text=${encodeURIComponent(clean)}`;
-}
 
 export function formatIndonesianDate(isoDate: string): string {
   const date = new Date(isoDate);
@@ -194,9 +191,9 @@ export function buildBlogPostJsonLd(post: BlogPost): Record<string, unknown>[] {
         },
         {
           '@type': 'ContactPoint',
-          name: 'Bot WhatsApp Otomatis Al Muthi Creative',
-          url: AMC_WA_BOT_BASE,
-          telephone: '+27-74-830-4118',
+          name: 'CS WhatsApp Al Muthi Creative',
+          url: wa,
+          telephone: phone,
         },
       ],
     },

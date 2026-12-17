@@ -1,369 +1,236 @@
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { initMotionCore } from './motion-core';
-import { initHeaderAndMenu } from './header-menu';
-import { initPreloader } from './preloader';
-import { initMilestoneBInteractions } from './ui-interactions';
-import { finishProductPortalEntry } from './page-transition';
-import {
-  computeLogoWaveMotion,
-  computeTunnelPhaseState,
-  waveIndexToTunnelProgress,
-} from '@/utils/tunnel-phases';
-
-gsap.registerPlugin(ScrollTrigger);
-
-function scheduleIdle(cb: () => void): void {
-  const ric = (window as Window & { requestIdleCallback?: (fn: () => void, opts?: { timeout: number }) => number })
-    .requestIdleCallback;
-  if (ric) {
-    ric(cb, { timeout: 600 });
-  } else {
-    window.setTimeout(cb, 120);
-  }
+import {formatRupiah as rp} from '../utils/format';
+const el = <T extends HTMLElement=HTMLElement>(selector:string)=>document.querySelector<T>(selector)!;
+const all = (selector:string)=>Array.from(document.querySelectorAll<HTMLElement>(selector));
+const root = document.documentElement;
+const setIcon=(node:HTMLElement,name:string)=>node.querySelector('use')!.setAttribute('href','/sky/icons.svg#'+name);
+const theme = el('#theme');
+function paintTheme() {
+  const dark = root.dataset.theme === 'dark';
+  setIcon(theme,dark?'Sun':'Moon');
+  theme.setAttribute('aria-label',dark?'Aktifkan mode terang':'Aktifkan mode gelap');
+  el<HTMLMetaElement>('meta[name=theme-color]').content=dark?'#08182d':'#dff4ff';
 }
+paintTheme();
+theme.onclick=()=>{
+  root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
+  paintTheme();
+  try { localStorage.setItem('amc-theme',root.dataset.theme); } catch { /* Private browsing */ }
+};
 
-function setupDeferredCinematicTunnel(): void {
-  const section = document.getElementById('dunia-baru');
-  const pinStage = document.getElementById('cinematic-pin-stage');
-  const whiteoutEl = document.getElementById('cinematic-whiteout');
-  const phase4Copy = document.getElementById('cinematic-phase4-copy');
-  const phase1Wrap = document.getElementById('cinematic-phase1');
-  const phase2Wrap = document.getElementById('cinematic-phase2');
-  const orbitalStage = document.getElementById('cinematic-orbital-stage');
-  const worldWatermark = document.getElementById('cinematic-world-watermark');
-  const worldNav = document.getElementById('cinematic-world-nav');
-  const serviceGroups = Array.from(document.querySelectorAll<HTMLElement>('[data-tunnel-group]'));
-  const groupIcons = serviceGroups.map((group) =>
-    Array.from(group.querySelectorAll<HTMLElement>('[data-tunnel-icon]'))
-  );
-  const groupDots = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-tunnel-dot]'));
-  const groupLabel = document.getElementById('cinematic-active-category');
-  const groupSubtitle = document.getElementById('cinematic-active-subtitle');
-  const progressBar = document.getElementById('cinematic-showcase-bar');
-  if (!section || !pinStage || !whiteoutEl || !phase4Copy) return;
-
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduced) {
-    pinStage.style.height = 'auto';
-    pinStage.classList.add('py-20', 'flex-col', 'gap-10');
-    const canvas = document.getElementById('cinematic-canvas');
-    if (canvas) canvas.style.display = 'none';
-    if (worldWatermark) worldWatermark.style.display = 'none';
-    if (worldNav) worldNav.style.display = 'none';
-    if (phase2Wrap) {
-      phase2Wrap.style.position = 'relative';
-      phase2Wrap.style.opacity = '1';
-      phase2Wrap.style.pointerEvents = 'auto';
-      phase2Wrap.classList.add('gap-8', 'py-8');
-    }
-    serviceGroups.forEach((g, idx) => {
-      g.style.position = 'relative';
-      g.style.opacity = '1';
-      g.style.pointerEvents = 'auto';
-      g.setAttribute('aria-hidden', 'false');
-      g.classList.add('flex', 'flex-wrap', 'justify-center', 'gap-3', 'my-3');
-      (groupIcons[idx] ?? []).forEach((icon) => {
-        icon.style.position = 'static';
-        icon.style.margin = '0';
-        icon.style.opacity = '1';
-        icon.style.transform = 'none';
-        icon.style.pointerEvents = 'auto';
-      });
-    });
-    whiteoutEl.style.position = 'relative';
-    whiteoutEl.style.opacity = '1';
-    whiteoutEl.style.pointerEvents = 'auto';
-    whiteoutEl.classList.add('py-14', 'mt-6', 'px-4');
-    return;
+const menu=el<HTMLDetailsElement>('.menu');
+const drawer=el<HTMLDialogElement>('#drawer');
+const hamburger=el('#hamburger');
+hamburger.onclick=()=>{ drawer.showModal(); hamburger.setAttribute('aria-expanded','true'); };
+drawer.onclose=()=>hamburger.setAttribute('aria-expanded','false');
+document.addEventListener('click',event=>{
+  if (!(event.target instanceof Element)) return;
+  if (!menu.contains(event.target)) menu.open=false;
+  const dialog=event.target.closest('dialog');
+  if (dialog && event.target.closest('.close, a')) dialog.close();
+  if (event.target===dialog && dialog) {
+    const box=dialog.getBoundingClientRect();
+    if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom) dialog.close();
   }
+});
 
-  const p1Words = Array.from(section.querySelectorAll<HTMLElement>('.cinematic-p1-word'));
-  let renderVisual: ((progress: number, pointerX?: number, pointerY?: number) => void) | null = null;
-  let loadingVisual = false;
-  let currentProgress = 0;
-  let lastActiveWave = -1;
-
-  // Interactive damped pointer parallax for WebGL camera steering & editorial watermark drift
-  let targetPx = 0;
-  let targetPy = 0;
-  let smoothPx = 0;
-  let smoothPy = 0;
-  let parallaxRaf = 0;
-
-  const tickParallax = () => {
-    smoothPx += (targetPx - smoothPx) * 0.1;
-    smoothPy += (targetPy - smoothPy) * 0.1;
-
-    renderVisual?.(currentProgress, smoothPx, smoothPy);
-    if (worldWatermark) {
-      const scrollDriftX = (currentProgress - 0.45) * -90;
-      worldWatermark.style.transform = `translate3d(${(scrollDriftX - smoothPx * 28).toFixed(1)}px, ${(-smoothPy * 16).toFixed(1)}px, 0)`;
-    }
-
-    if (Math.abs(targetPx - smoothPx) > 0.002 || Math.abs(targetPy - smoothPy) > 0.002) {
-      parallaxRaf = window.requestAnimationFrame(tickParallax);
-    } else {
-      parallaxRaf = 0;
-    }
-  };
-
-  const kickParallax = () => {
-    if (!parallaxRaf) {
-      parallaxRaf = window.requestAnimationFrame(tickParallax);
-    }
-  };
-
-  pinStage.addEventListener(
-    'pointermove',
-    (ev) => {
-      if (ev.pointerType === 'touch') return;
-      const rect = pinStage.getBoundingClientRect();
-      if (rect.width <= 0 || rect.height <= 0) return;
-      targetPx = ((ev.clientX - rect.left) / rect.width) * 2 - 1;
-      targetPy = ((ev.clientY - rect.top) / rect.height) * 2 - 1;
-      kickParallax();
-    },
-    { passive: true }
-  );
-
-  pinStage.addEventListener(
-    'pointerleave',
-    () => {
-      targetPx = 0;
-      targetPy = 0;
-      kickParallax();
-    },
-    { passive: true }
-  );
-
-  const ensureVisualRenderer = () => {
-    if (loadingVisual || renderVisual) return;
-    loadingVisual = true;
-    void import('./cinematic-tunnel').then(({ mountCinematicVisualRenderer }) => {
-      renderVisual = mountCinematicVisualRenderer();
-      renderVisual(currentProgress, smoothPx, smoothPy);
+// Both search and preview use the same small public snapshot. No HTML is parsed from data.
+type Entry={name:string;href:string;logo:string;category:string};
+type Product=Entry & {slug:string;order:string;plans:[string,number,string,number][]};
+type Directory={products:Product[];posts:Entry[]};
+let pending:Promise<Directory>|undefined;
+function directory():Promise<Directory>{
+  return pending ??= fetch('/search.json').then(r=>{
+    if(!r.ok) throw new Error('Katalog tidak tersedia');
+    return r.json();
+  }).catch(error=>{ pending=undefined; throw error; });
+}
+const spot=el<HTMLDialogElement>('#spotlight');
+const input=el<HTMLInputElement>('#query');
+const results=el('#results');
+const count=el('#count');
+const preview=el<HTMLDialogElement>('#preview');
+const variant=el<HTMLSelectElement>('#variant');
+function showFailure(){
+  results.replaceChildren();
+  const link=document.createElement('a');
+  link.href='/produk/'; link.textContent='Buka katalog produk';
+  results.append(link);
+  count.textContent='Pencarian belum tersedia. Silakan coba lagi.';
+  if(!spot.open) spot.showModal();
+}
+function showProduct(p:Product,index:number) {
+  if(spot.open) spot.close();
+  el('#preview-title').textContent=p.name;
+  el('#preview small').textContent=p.category+' · Mulai '+rp(p.plans[0][1]);
+  el<HTMLImageElement>('#preview img').src=p.logo;
+  el<HTMLAnchorElement>('#detail').href=p.href;
+  el<HTMLAnchorElement>('#buy').href=p.order;
+  variant.replaceChildren(...p.plans.map(([name,price],i)=>new Option(name+' · '+rp(price),String(i))));
+  variant.selectedIndex=index;
+  function update(){
+    const [name,price,warranty,regular]=p.plans[variant.selectedIndex];
+    el('#package').textContent=name;
+    el('#amount').textContent=rp(price);
+    el('#saving').textContent=regular>price?'Promo NET · Harga reguler '+rp(regular):'';
+    el('#warranty').textContent=warranty;
+  }
+  variant.onchange=update;
+  update();
+  preview.showModal();
+  preview.scrollTop=0;
+}
+for (const trigger of all('[data-product]')) trigger.onclick=async()=>{
+  try {
+    const p=(await directory()).products.find(item=>item.slug===trigger.dataset.product);
+    if(p) showProduct(p,Number(trigger.dataset.index||0));
+    else showFailure();
+  } catch { showFailure(); }
+};
+const normalize=(s:string)=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+let selected=0;
+function select(index:number) {
+  const items=all('#results > *');
+  if(!items.length)return;
+  selected=(index+items.length)%items.length;
+  items.forEach((node,i)=>node.classList.toggle('current',i===selected));
+  items[selected].scrollIntoView({block:'nearest',behavior:'instant'});
+}
+async function search(){
+  try {
+    const data=await directory();
+    if(!spot.open)return;
+    const query=normalize(input.value);
+    const matches=(str:string)=>query.split(' ').every(word=>normalize(str).includes(word));
+    const found=data.products.flatMap(p=>{
+      const title=p.name+' '+p.slug+' '+(p.slug==='game-mlbb'?'mlbb':'');
+      const index=matches(title)?0:p.plans.findIndex(([name])=>matches(title+' '+name));
+      return index<0?[]:[{p,index}];
     });
-  };
-
-  // Mount WebGL/Canvas2D renderer lazily only when user scrolls within 900px of #dunia-baru
-  const io = new IntersectionObserver(
-    (entries) => {
-      if (entries[0]?.isIntersecting) {
-        ensureVisualRenderer();
-        io.disconnect();
-      }
-    },
-    { rootMargin: '900px 0px' }
-  );
-  io.observe(section);
-
-  const applyProgress = (progress: number) => {
-    currentProgress = progress;
-    if (progress > 0) ensureVisualRenderer();
-    const state = computeTunnelPhaseState(progress);
-
-    if (phase1Wrap) {
-      phase1Wrap.style.opacity = state.phase1Opacity.toFixed(3);
-      phase1Wrap.style.transform = `translate3d(0, ${((1 - state.phase1WordProgress) * 18).toFixed(1)}px, 0)`;
+    const posts=data.posts.filter(p=>matches(p.name+' '+p.category));
+    results.replaceChildren();
+    for(const {p,index} of query?found:found.slice(0,5)) {
+      const button=document.createElement('button');
+      button.onclick=()=>showProduct(p,index);
+      addResult(button,p,p.plans[index][0]+' · '+rp(p.plans[index][1]));
     }
-    p1Words.forEach((word, idx) => {
-      const localStart = idx * 0.1;
-      const localProgress = Math.max(0, Math.min(1, (state.phase1WordProgress - localStart) / 0.42));
-      word.style.transform = `translate3d(0, ${((1 - localProgress) * 110).toFixed(1)}%, 0)`;
-    });
-
-    const phase2Interactive = state.phase2Opacity > 0.55 && state.whiteoutOpacity < 0.25;
-    if (phase2Wrap) {
-      phase2Wrap.style.opacity = state.phase2Opacity.toFixed(3);
+    for(const post of query?posts:posts.slice(0,3)){
+      const a=document.createElement('a');
+      a.href=post.href;
+      addResult(a,post,'Artikel · '+post.category);
     }
-    if (worldNav) {
-      worldNav.style.pointerEvents = phase2Interactive ? 'auto' : 'none';
+    count.textContent=!query?'Pilihan produk dan artikel':results.children.length?results.children.length+' hasil':'Tidak ada hasil. Coba nama lain.';
+    results.scrollTop=0;
+    select(0);
+  } catch { showFailure(); }
+}
+function addResult(node:HTMLElement,p:Entry,info:string){
+  const img=new Image(40,40);
+  img.src=p.logo;img.alt='';
+  const text=document.createElement('span');
+  const meta=document.createElement('small');
+  meta.textContent=info;
+  text.append(p.name,meta);
+  node.append(img,text);
+  results.append(node);
+}
+function openSearch(){
+  drawer.close();preview.close();menu.open=false;
+  input.value='';results.replaceChildren();count.textContent='Mencari…';
+  if(!spot.open)spot.showModal();
+  input.focus(); void search();
+}
+all('[data-search]').forEach(button=>button.onclick=openSearch);
+input.oninput=search;
+input.onkeydown=e=>{
+  if(e.key==='Enter') { e.preventDefault(); all('#results > *')[selected]?.click(); }
+  if(['ArrowUp','ArrowDown'].includes(e.key)) { e.preventDefault(); select(selected+(e.key==='ArrowUp'?-1:1)); }
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&menu.open){menu.open=false; el('.menu summary').focus();}
+  if((e.key==='/' && !(e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement)) ||
+    ((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')){ e.preventDefault();openSearch(); }
+});
+
+const catalog=el('.catalog');
+if(catalog){
+  const full=catalog.dataset.full==='yes';
+  const buttons=all('[data-filter]');
+  function filter(id:string){
+    let shown=0;
+    for(const card of all('[data-pillar]')){
+      const match=id==='all'||card.dataset.pillar===id;
+      card.hidden=!match||(!full&&shown>=8);
+      if(!card.hidden)shown++;
     }
-
-    if (serviceGroups.length > 0) {
-      const stageW = orbitalStage?.clientWidth || window.innerWidth;
-      const stageH = orbitalStage?.clientHeight || window.innerHeight * 0.62;
-      const isCompact = stageW < 640;
-      const halfW = isCompact
-        ? Math.min(stageW * 0.42, 165)
-        : Math.min(stageW * 0.4, 495);
-      const halfH = isCompact
-        ? Math.min(stageH * 0.38, 195)
-        : Math.min(stageH * 0.42, 250);
-
-      const activeIdx = Math.min(
-        serviceGroups.length - 1,
-        Math.floor(state.showcaseProgress * serviceGroups.length)
-      );
-
-      serviceGroups.forEach((group, gIdx) => {
-        const icons = groupIcons[gIdx] ?? [];
-        const total = icons.length;
-        let groupMaxOpacity = 0;
-
-        icons.forEach((icon, itemIdx) => {
-          const motion = computeLogoWaveMotion(
-            state.showcaseProgress,
-            gIdx,
-            serviceGroups.length,
-            itemIdx,
-            total
-          );
-          if (motion.opacity > groupMaxOpacity) {
-            groupMaxOpacity = motion.opacity;
-          }
-          const x = motion.xNorm * halfW;
-          const y = motion.yNorm * halfH;
-          icon.style.opacity = motion.opacity.toFixed(3);
-          icon.style.transform = `perspective(900px) translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${motion.scale.toFixed(3)}) rotate(${motion.rotateDeg.toFixed(2)}deg) rotateY(${motion.tiltYDeg.toFixed(1)}deg)`;
-          icon.style.pointerEvents = phase2Interactive && motion.opacity > 0.45 ? 'auto' : 'none';
-        });
-
-        const isVisible = groupMaxOpacity > 0.01;
-        group.style.opacity = isVisible ? '1' : '0';
-        group.style.pointerEvents = 'none';
-        group.setAttribute('aria-hidden', isVisible ? 'false' : 'true');
-      });
-
-      if (activeIdx !== lastActiveWave) {
-        lastActiveWave = activeIdx;
-        groupDots.forEach((dot, idx) => {
-          const isCurrent = idx === activeIdx;
-          dot.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
-          dot.classList.toggle('border-[#7DD3FC]/70', isCurrent);
-          dot.classList.toggle('bg-[#38BDF8]/25', isCurrent);
-          dot.classList.toggle('text-white', isCurrent);
-          dot.classList.toggle('shadow-[0_0_20px_rgba(56,189,248,0.35)]', isCurrent);
-          dot.classList.toggle('border-white/15', !isCurrent);
-          dot.classList.toggle('bg-white/[0.04]', !isCurrent);
-          dot.classList.toggle('text-white/60', !isCurrent);
-        });
-
-        const activeGroup = serviceGroups[activeIdx];
-        const activeName = activeGroup?.dataset.tunnelGroupLabel;
-        const activeSub = activeGroup?.dataset.tunnelGroupSubtitle;
-        const activeWatermark = activeGroup?.dataset.tunnelGroupWatermark;
-        if (groupLabel && activeName) {
-          groupLabel.textContent = `0${activeIdx + 1}/0${serviceGroups.length} • ${activeName}`;
-        }
-        if (groupSubtitle && activeSub) {
-          groupSubtitle.textContent = activeSub;
-        }
-        if (worldWatermark && activeWatermark) {
-          worldWatermark.textContent = activeWatermark;
-        }
-      }
-
-      if (worldWatermark) {
-        const scrollDriftX = (progress - 0.45) * -90;
-        worldWatermark.style.transform = `translate3d(${(scrollDriftX - smoothPx * 28).toFixed(1)}px, ${(-smoothPy * 16).toFixed(1)}px, 0)`;
-      }
-
-      if (progressBar) {
-        progressBar.style.transform = `scaleX(${Math.max(0.04, state.showcaseProgress).toFixed(4)})`;
-      }
+    for(const extra of all('[data-extra]'))extra.hidden=id!=='all'&&extra.dataset.extra!==id;
+    for(const btn of buttons)btn.setAttribute('aria-pressed',String(btn.dataset.filter===id));
+    el('#filter-status').textContent='Menampilkan '+shown+' produk';
+    if(!full)el<HTMLAnchorElement>('#browse').href=id==='all'?'/produk/':'/produk/?filter='+id+'#katalog';
+  }
+  buttons.forEach(btn=>btn.onclick=()=>filter(btn.dataset.filter!));
+  const initial=new URLSearchParams(location.search).get('filter');
+  if(initial&&buttons.some(b=>b.dataset.filter===initial))filter(initial);
+  function expandExtra(){
+    const extra=document.getElementById(location.hash.slice(1));
+    if(extra instanceof HTMLDetailsElement && extra.hasAttribute('data-extra')){
+      filter('all');extra.open=true;extra.scrollIntoView({block:'center'});
     }
+  }
+  if(full){expandExtra();window.addEventListener('hashchange',expandExtra);}
+}
+const topics=all('[data-topic]');
+topics.forEach(btn=>btn.onclick=()=>{
+  topics.forEach(t=>t.setAttribute('aria-pressed',String(t===btn)));
+  for(const post of all('[data-category]'))post.hidden=btn.dataset.topic!=='all'&&post.dataset.category!==btn.dataset.topic;
+});
 
-    whiteoutEl.style.opacity = state.whiteoutOpacity.toFixed(3);
-    whiteoutEl.style.pointerEvents = state.whiteoutOpacity > 0.85 ? 'auto' : 'none';
-    phase4Copy.style.opacity = state.phase4RevealProgress.toFixed(3);
-    phase4Copy.style.transform = `translate3d(0, ${((1 - state.phase4RevealProgress) * 36).toFixed(1)}px, 0)`;
-
-    if (state.whiteoutOpacity >= 0.95) {
-      document.body.style.backgroundColor = '#FFFFFF';
-    }
-
-    renderVisual?.(progress, smoothPx, smoothPy);
-  };
-
-  applyProgress(0);
-
-  const tunnelTrigger = ScrollTrigger.create({
-    trigger: section,
-    pin: pinStage,
-    start: 'top top',
-    end: '+=620%',
-    scrub: 1.6,
-    onUpdate: (self) => applyProgress(self.progress),
-  });
-
-  // Allow users to click any of the 6 world pills to warp directly to that category wave
-  groupDots.forEach((dot, idx) => {
-    dot.addEventListener('click', () => {
-      const targetProgress = waveIndexToTunnelProgress(idx, serviceGroups.length);
-      const targetY = tunnelTrigger.start + (tunnelTrigger.end - tunnelTrigger.start) * targetProgress;
-      const win = window as Window & { __amcScrollTo?: (y: number) => void };
-      if (win.__amcScrollTo) {
-        win.__amcScrollTo(targetY);
-      } else {
-        window.scrollTo({ top: targetY, behavior: 'smooth' });
-      }
-    });
+const pause=el('#pause');
+if(pause)pause.onclick=()=>{
+  const paused=root.classList.toggle('paused');
+  pause.setAttribute('aria-pressed',String(paused));
+  pause.setAttribute('aria-label',paused?'Lanjutkan animasi':'Jeda animasi');
+  setIcon(pause,paused?'Play':'Pause');
+};
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle('idle',!e.isIntersecting)));
+all('.hero,.rails').forEach(node=>observer.observe(node));
+const progress=el('#progress');
+let frame=0;
+function scrollUpdate(){
+  if(frame)return;
+  frame=requestAnimationFrame(()=>{
+    const max=root.scrollHeight-innerHeight;
+    root.classList.toggle('scrolled',scrollY>30);
+    progress.style.transform='scaleX('+(max>0?scrollY/max:0)+')';
+    frame=0;
   });
 }
-
-function boot(): void {
-  initMotionCore();
-  initHeaderAndMenu();
-
-  const hasDetailStage = Boolean(document.getElementById('product-detail-stage'));
-  if (hasDetailStage) {
-    void import('./product-detail').then(({ initProductDetailExperience }) => {
-      initProductDetailExperience();
-    });
-  } else {
-    finishProductPortalEntry();
-  }
-
-  if (document.querySelector('[data-about-spheres]')) {
-    void import('./about-particles').then(({ initAboutFluidParticles }) => {
-      initAboutFluidParticles();
-    });
-  }
-
-  if (
-    document.getElementById('founder-hologram-canvas') ||
-    document.getElementById('ulasan-layanan')
-  ) {
-    void import('./about-experience').then(({ initAboutExperience }) => {
-      initAboutExperience();
-    });
-  }
-
-  if (document.getElementById('next-page-scroll-gate')) {
-    void import('./next-page-gate').then(({ initNextPageScrollGate }) => {
-      initNextPageScrollGate();
-    });
-  }
-
-  window.setTimeout(() => {
-    initMilestoneBInteractions();
-    setupDeferredCinematicTunnel();
-  }, 90);
-
-  initPreloader(() => {
-    const canvas = document.getElementById('hero-canvas') as HTMLCanvasElement | null;
-    if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    if (window.innerWidth < 768) {
-      void import('./hero-fallback-2d').then(({ mountHeroCanvas2DFallback }) => {
-        canvas.dataset.renderMode = 'canvas2d-mobile';
-        mountHeroCanvas2DFallback(canvas, 9);
-      });
-      return;
-    }
-
-    scheduleIdle(() => {
-      void import('./hero-scene').then(({ initHeroScene }) => {
-        initHeroScene();
-      });
-    });
-  });
+scrollUpdate();window.addEventListener('scroll',scrollUpdate,{passive:true});
+new ResizeObserver(scrollUpdate).observe(document.body);
+const fine=matchMedia('(pointer:fine) and (hover:hover) and (min-width:1025px) and (prefers-reduced-motion:no-preference)');
+const dot=el('#dot'), ring=el('#ring'), floats=el('.floats');
+let x=0,y=0,rx=0,ry=0,raf=0;
+function follow(){
+  rx+=(x-rx)*.22;ry+=(y-ry)*.22;
+  dot.style.transform='translate3d('+x+'px,'+y+'px,0)';
+  ring.style.transform='translate3d('+rx+'px,'+ry+'px,0)';
+  raf=Math.abs(x-rx)+Math.abs(y-ry)>.25?requestAnimationFrame(follow):0;
 }
-
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', boot, { once: true });
-} else {
-  boot();
-}
+const hide=()=>root.classList.remove('cursor');
+document.addEventListener('pointerleave',hide);
+window.addEventListener('blur',hide);
+fine.addEventListener('change',hide);
+document.addEventListener('pointermove',e=>{
+  if(!fine.matches||e.pointerType!=='mouse'||!(e.target instanceof Element)||e.target.closest('dialog,input,select'))return hide();
+  x=e.clientX;y=e.clientY;
+  if(!root.classList.contains('cursor')){rx=x;ry=y;root.classList.add('cursor');}
+  root.classList.toggle('hot',!!e.target.closest('button,a,summary'));
+  if(!raf)raf=requestAnimationFrame(follow);
+  if(floats&&!root.classList.contains('paused')&&scrollY<innerHeight){
+    floats.style.transform='translate3d('+(x/innerWidth-.5)*14+'px,'+(y/innerHeight-.5)*10+'px,0)';
+  }
+  const card=e.target.closest<HTMLElement>('.product');
+  if(card){
+    const box=card.getBoundingClientRect();
+    card.style.setProperty('--x',x-box.left+'px');card.style.setProperty('--y',y-box.top+'px');
+  }
+},{passive:true});

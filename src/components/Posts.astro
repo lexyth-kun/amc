@@ -1,0 +1,18 @@
+---
+import type {BlogPost} from '@/types/blog';
+import Icon from './Icon.astro';
+interface Props {posts:BlogPost[];title:string;index?:boolean}
+const {posts,title,index}=Astro.props;
+---
+<section class="wrap section posts">
+  <div class="section-top"><div><div class="eyebrow">Blog AMC</div><h2>{title}</h2></div>
+    <a class="more" href={index?'/blogs/rss.xml':'/blogs/'}>{index?'RSS':'Semua artikel'} <Icon name="ArrowRight"/></a>
+  </div>
+  <div class="tri">
+    {posts.map((post,i)=><a class="panel story" href={'/blogs/'+post.slug+'/'} data-category={post.category}>
+      <img src={post.coverImage} width="490" height="276" alt={post.coverImageAlt} loading={index&&i<3?'eager':'lazy'}/>
+      <div><small>{post.categoryLabel} · {post.readTimeMinutes} menit</small><h3>{post.title}</h3>
+        <span class="more">Baca artikel <Icon name="ArrowRight"/></span></div>
+    </a>)}
+  </div>
+</section>

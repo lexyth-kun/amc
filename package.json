@@ -1,5 +1,5 @@
 {
-  "name": "amc-landing-lusion",
+  "name": "amc-web",
   "type": "module",
   "version": "1.0.0",
   "private": true,
@@ -9,22 +9,28 @@
     "preview": "astro preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "catalog": "node scripts/catalog.mjs",
+    "prebuild": "npm run catalog",
+    "check": "astro check && tsc --noEmit",
+    "sync:root": "node scripts/sync-root.mjs",
+    "verify": "node scripts/verify.mjs"
   },
   "dependencies": {
-    "@astrojs/tailwind": "^5.1.5",
     "astro": "^5.5.0",
-    "gsap": "^3.12.7",
-    "lenis": "^1.2.3",
-    "tailwindcss": "^3.4.17",
-    "three": "^0.174.0"
+    "csv-parse": "^5.6.0"
   },
   "devDependencies": {
+    "@astrojs/check": "0.9.4",
     "@playwright/test": "^1.51.0",
-    "@types/three": "^0.174.0",
+    "@types/node": "^22.15.0",
+    "axe-core": "^4.10.3",
     "jsdom": "^26.0.0",
     "lighthouse": "^12.4.0",
     "typescript": "^5.8.2",
     "vitest": "^3.0.8"
+  },
+  "overrides": {
+    "@astrojs/language-server": "2.15.4"
   }
 }

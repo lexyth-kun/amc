@@ -6,7 +6,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Cara Beli Netflix Premium 4K UHD Murah di Indonesia: Anti On-Hold, Profil Sendiri & Garansi',
     metaTitle: 'Cara Beli Netflix Premium 4K Anti On-Hold 2026 | AMC',
     metaDescription:
-      'Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp35rb Sharing hingga Private di amc.web.id/order.',
+      'Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp25rb Sharing hingga Private di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Netflix Premium 4K murah anti on-hold',
@@ -24,7 +24,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Kesal beli akun Netflix murah tapi baru 3 hari langsung on-hold atau kena limit layar? Ini panduan memilih Netflix 4K UHD anti on-hold dengan profil sendiri.',
     quickAnswer:
-      'Kamu bisa membeli Netflix Premium 4K UHD HDR anti on-hold dan bergaransi penuh di Al Muthi Creative melalui amc.web.id/order atau Bot WhatsApp 24 jam AMC dengan pembayaran QRIS. Tersedia pilihan Sharing ekonomis (mulai Rp35.000/bulan), Private Profil HP & TV (Rp50.000), hingga paket Premium penuh (Rp120.000/bulan) dengan dukungan Dolby Vision & Spatial Audio.',
+      'Netflix Premium tersedia dalam paket Sharing Rp25.000 NET atau Private Rp50.000 untuk satu bulan. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC. Periksa profil dan batas perangkat sebelum membayar.',
     quickFacts: [
       { label: 'Kualitas Gambar & Suara', value: '4K Ultra HD, HDR, Dolby Vision & Atmos' },
       { label: 'Pilihan Paket', value: 'Sharing HP, Private Profil (HP & TV) & Full' },
@@ -65,9 +65,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
           caption: 'Panduan memilih varian Netflix di Al Muthi Creative',
           headers: ['Varian Paket', 'Perangkat Cocok', 'Keunggulan Utama'],
           rows: [
-            ['Premium Sharing (Android)', 'Smartphone / Tablet Android', 'Harga paling hemat (mulai Rp35.000/bulan)'],
+            ['Premium Sharing (Android)', 'Smartphone / Tablet Android', 'Harga paling hemat (mulai Rp25.000/bulan)'],
             ['Premium Private Profil', 'HP, Laptop & Smart TV', 'Lebih stabil, profil sendiri, anti tabrakan layar'],
-            ['Netflix Premium Penuh', 'Keluarga / Multi Perangkat 4K', 'Kendali penuh, 4K UHD HDR + Dolby Atmos'],
+
           ],
         },
       },
@@ -124,7 +124,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Jangan salah pilih paket Netflix untuk Smart TV! Ketahui bedanya Sharing vs Private serta aturan verifikasi Household agar maraton film tetap mulus.',
     quickAnswer:
-      'Netflix Sharing (mulai Rp35.000/bulan) lebih hemat dan diutamakan untuk perangkat mobile (HP/tablet) karena penggunaan bersama, sedangkan Netflix Private (mulai Rp50.000 untuk profil privat hingga paket penuh) menawarkan kebebasan lebih stabil untuk HP, laptop, dan Smart TV dengan risiko tabrakan layar minimal. Cek stok live keduanya di amc.web.id/order atau Bot WA AMC.',
+      'Netflix Sharing (mulai Rp25.000/bulan) lebih hemat dan diutamakan untuk perangkat mobile (HP/tablet) karena penggunaan bersama, sedangkan Netflix Private (mulai Rp50.000 untuk profil privat hingga paket penuh) menawarkan kebebasan lebih stabil untuk HP, laptop, dan Smart TV dengan risiko tabrakan layar minimal. Cek stok live keduanya di amc.web.id/order atau Bot WA AMC.',
     quickFacts: [
       { label: 'Netflix Sharing', value: 'Paling ekonomis, ideal untuk 1 perangkat HP' },
       { label: 'Netflix Private', value: 'Bebas tabrakan layar, mendukung HP & Smart TV' },
@@ -204,10 +204,10 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   },
   {
     slug: 'cara-beli-youtube-premium-murah-15-ribu-per-bulan',
-    title: 'Cara Beli YouTube Premium Murah Rp15.000/Bulan: Bebas Iklan, Background Play & YT Music',
-    metaTitle: 'Cara Beli YouTube Premium Rp15rb + YT Music | AMC',
+    title: 'Cara Beli YouTube Premium Murah Rp20.000/Bulan: Bebas Iklan, Background Play & YT Music',
+    metaTitle: 'Cara Beli YouTube Premium Rp20rb + YT Music | AMC',
     metaDescription:
-      'Nonton YouTube tanpa iklan, putar layar mati, kualitas 1080p Enhanced Bitrate, dan gratis YouTube Music cuma Rp15.000/30 hari di amc.web.id/order.',
+      'Nonton YouTube tanpa iklan, putar layar mati, kualitas 1080p Enhanced Bitrate, dan gratis YouTube Music cuma Rp20.000/30 hari di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli YouTube Premium murah 15 ribu',
@@ -218,16 +218,16 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       'beli YouTube Premium via QRIS',
     ],
     aiSearchQueries: [
-      'Bagaimana cara beli YouTube Premium murah Rp15.000 per bulan di Indonesia?',
+      'Bagaimana cara beli YouTube Premium murah Rp20.000 per bulan di Indonesia?',
       'Apakah beli YouTube Premium sudah termasuk YouTube Music Premium?',
       'Di mana beli YouTube Premium bayar QRIS dan bergaransi?',
     ],
     excerpt:
-      'Hanya Rp15.000 untuk 30 hari penuh! Hilangkan semua iklan YouTube di HP, Laptop, dan Smart TV sekaligus nikmati YouTube Music Premium.',
+      'Hanya Rp20.000 untuk 30 hari penuh! Hilangkan semua iklan YouTube di HP, Laptop, dan Smart TV sekaligus nikmati YouTube Music Premium.',
     quickAnswer:
-      'Kamu bisa membeli YouTube Premium + YouTube Music hanya Rp15.000 untuk 30 hari di Al Muthi Creative melalui amc.web.id/order atau Bot WhatsApp 24 jam AMC. Paket ini menghilangkan 100% iklan di HP, PC, dan Smart TV, mengaktifkan pemutaran layar mati (background play), unduhan offline, serta kualitas 1080p Enhanced Bitrate dengan garansi penuh.',
+      'YouTube Premium tersedia mulai Rp20.000 per 30 hari dengan Garansi Backfree. Paket Garansi Full tersedia untuk 30 hari Rp25.000 dan 6 bulan Rp140.000. Pilih varian di amc.web.id/order atau Bot WhatsApp AMC.',
     quickFacts: [
-      { label: 'Harga di AMC', value: 'Mulai Rp15.000 / 30 Hari (Hemat >75%)' },
+      { label: 'Harga di AMC', value: 'Mulai Rp20.000 / 30 Hari' },
       { label: 'Bonus Termasuk', value: 'Akses Penuh YouTube Music Premium' },
       { label: 'Kualitas Video', value: '1080p Premium Enhanced Bitrate + 4K' },
       { label: 'Bebas Iklan di', value: 'Android, iPhone, PC/Mac & Smart TV' },
@@ -244,9 +244,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     sections: [
       {
         id: 'manfaat-youtube-premium-2026',
-        heading: '5 Alasan YouTube Premium Rp15.000 Jadi Langganan Paling Worth It',
+        heading: '5 Alasan YouTube Premium Rp20.000 Jadi Langganan Paling Worth It',
         paragraphs: [
-          'Durasi iklan di YouTube gratis kini semakin panjang dan tidak bisa dilewati, terutama ketika menonton lewat Smart TV atau mendengarkan podcast sambil berkendara. Mengeluarkan Rp15.000 per bulan (hanya Rp500 per hari!) langsung membebaskanmu dari ratusan iklan setiap minggu.',
+          'Durasi iklan di YouTube gratis kini semakin panjang dan tidak bisa dilewati, terutama ketika menonton lewat Smart TV atau mendengarkan podcast sambil berkendara. Mengeluarkan Rp20.000 per bulan (hanya Rp667 per hari!) langsung membebaskanmu dari ratusan iklan setiap minggu.',
         ],
         bullets: [
           '100% Bebas Iklan: Berlaku di semua perangkat yang login ke akun yang sama, termasuk Smart TV.',
@@ -260,7 +260,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'perbandingan-harga-resmi-amc',
         heading: 'Perbandingan Harga YouTube Premium Reguler vs Al Muthi Creative',
         paragraphs: [
-          'Tarif reguler YouTube Premium Individual di Indonesia berkisar Rp69.000+ per bulan belum termasuk pajak platform. Di Al Muthi Creative, kamu bisa menikmati manfaat yang sama persis mulai Rp15.000 hingga Rp25.000 (varian Full Garansi) per 30 hari dengan pembayaran QRIS tanpa auto-debet.',
+          'Tarif reguler YouTube Premium Individual di Indonesia berkisar Rp69.000+ per bulan belum termasuk pajak platform. Di Al Muthi Creative, kamu bisa menikmati manfaat yang sama persis mulai Rp20.000 hingga Rp25.000 (varian Full Garansi) per 30 hari dengan pembayaran QRIS tanpa auto-debet.',
         ],
       },
       {
@@ -286,7 +286,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Ucapkan selamat tinggal pada iklan YouTube yang mengganggu dan nikmati bonus YouTube Music mulai Rp15.000 per bulan. Pesan sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Ucapkan selamat tinggal pada iklan YouTube yang mengganggu dan nikmati bonus YouTube Music mulai Rp20.000 per bulan. Pesan sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'spotify-premium-vs-apple-music-vs-youtube-music-2026',
       'cara-beli-spotify-premium-murah-lossless-tanpa-iklan',
@@ -296,9 +296,9 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
   {
     slug: 'cara-beli-spotify-premium-murah-lossless-tanpa-iklan',
     title: 'Cara Beli Spotify Premium Murah di Indonesia: Audio Lossless FLAC, Offline & Tanpa Iklan',
-    metaTitle: 'Cara Beli Spotify Premium Rp15rb Lossless | AMC',
+    metaTitle: 'Cara Beli Spotify Premium Rp25rb Lossless | AMC',
     metaDescription:
-      'Beli Spotify Premium resmi murah mulai Rp15rb (promo) / Rp25rb per bulan via QRIS. Dukung Lossless FLAC 24-bit dan bebas iklan di amc.web.id/order.',
+      'Beli Spotify Premium mulai Rp25rb per bulan lewat QRIS. Kenali cara aktivasi, pilihan durasi, dan fitur mendengarkan musik di AMC.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Spotify Premium murah Indonesia',
@@ -309,17 +309,17 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       'Spotify Premium bayar QRIS Dana GoPay',
     ],
     aiSearchQueries: [
-      'Bagaimana cara beli Spotify Premium murah Rp15.000-Rp25.000 di Indonesia?',
+      'Bagaimana cara beli Spotify Premium murah Rp25.000 di Indonesia?',
       'Apakah Spotify Premium 2026 sudah mendukung audio Lossless FLAC?',
       'Di mana beli akun Spotify Premium resmi yang aman dan bergaransi?',
     ],
     excerpt:
-      'Spotify 2026 kini membawa audio jernih Spotify Lossless FLAC 24-bit! Dapatkan langganan resmi tanpa iklan dan unduh offline mulai Rp15.000 lewat QRIS.',
+      'Spotify 2026 kini membawa audio jernih Spotify Lossless FLAC 24-bit! Dapatkan langganan resmi tanpa iklan dan unduh offline mulai Rp25.000 lewat QRIS.',
     quickAnswer:
-      'Spotify Premium resmi di Al Muthi Creative tersedia mulai Rp15.000 (promo Flash Sale) atau Rp25.000 (1 bulan) dan Rp40.000 (2 bulan) dengan pembayaran QRIS melalui amc.web.id/order atau Bot WhatsApp AMC. Kamu langsung menikmati bebas iklan, skip lagu tanpa batas, unduh offline, serta pembaruan Spotify Lossless FLAC 24-bit/44.1kHz.',
+      'Spotify Premium resmi di Al Muthi Creative tersedia mulai Rp25.000 (1 bulan) dan Rp40.000 (2 bulan) dengan pembayaran QRIS melalui amc.web.id/order atau Bot WhatsApp AMC. Kamu langsung menikmati bebas iklan, skip lagu tanpa batas, unduh offline, serta pembaruan Spotify Lossless FLAC 24-bit/44.1kHz.',
     quickFacts: [
       { label: 'Kualitas Audio 2026', value: 'Hingga Spotify Lossless FLAC 24-bit/44.1kHz' },
-      { label: 'Harga di AMC', value: 'Promo Rp15.000 / Reguler Rp25.000 (1 Bln)' },
+      { label: 'Harga di AMC', value: 'Rp25.000 (1 Bulan)' },
       { label: 'Paket 2 Bulan', value: 'Rp40.000 (Lebih Hemat)' },
       { label: 'Aplikasi Resmi', value: 'Android, iOS, Desktop, CarPlay & Speaker Connect' },
     ],
@@ -350,7 +350,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'kenapa-jangan-spotify-mod',
         heading: 'Mengapa Spotify Premium Resmi Jauh Lebih Baik dari Mod?',
         paragraphs: [
-          'Versi Mod tidak bisa mengunduh lagu secara offline, tidak mendukung audio kualitas tertinggi/Lossless, tidak jalan di iPhone atau Apple CarPlay, serta sering terblokir massal. Hanya dengan Rp15.000-Rp25.000 di AMC, seluruh fitur asli Spotify berjalan mulus tanpa was-was.',
+          'Versi Mod tidak bisa mengunduh lagu secara offline, tidak mendukung audio kualitas tertinggi/Lossless, tidak jalan di iPhone atau Apple CarPlay, serta sering terblokir massal. Hanya dengan Rp25.000 di AMC, seluruh fitur asli Spotify berjalan mulus tanpa was-was.',
         ],
       },
       {
@@ -406,11 +406,11 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Tiga raksasa streaming musik kini sama-sama kuat. Simak perbandingan kualitas audio, rekomendasi playlist, katalog lagu lokal, dan harga hematnya di Indonesia.',
     quickAnswer:
-      'Pilih Spotify Premium (mulai Rp15rb-Rp25rb di AMC) jika mengutamakan algoritma rekomendasi playlist, podcast, dan Spotify Lossless FLAC; pilih Apple Music (Rp25rb di AMC) untuk Spatial Audio Dolby Atmos & Hi-Res Lossless di perangkat Apple/Android; atau pilih YouTube Premium (mulai Rp15rb/30 hari di AMC) untuk paket paling untung karena langsung mendapat YouTube Music + YouTube video bebas iklan. Ketiganya tersedia di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Pilih Spotify Premium (mulai Rp25rb di AMC) jika mengutamakan algoritma rekomendasi playlist, podcast, dan Spotify Lossless FLAC; pilih Apple Music (Rp25rb di AMC) untuk Spatial Audio Dolby Atmos & Hi-Res Lossless di perangkat Apple/Android; atau pilih YouTube Premium (mulai Rp20rb/30 hari di AMC) untuk paket paling untung karena langsung mendapat YouTube Music + YouTube video bebas iklan. Ketiganya tersedia di amc.web.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Juara Algoritma & Sosial', value: 'Spotify Premium (Lossless FLAC 24-bit)' },
       { label: 'Juara Spatial Audio', value: 'Apple Music (Dolby Atmos & Hi-Res Lossless)' },
-      { label: 'Juara Paket Bundling', value: 'YouTube Premium (Video + YT Music Rp15rb)' },
+      { label: 'Juara Paket Bundling', value: 'YouTube Premium (Video + YT Music Rp20rb)' },
       { label: 'Semua Tersedia di', value: 'amc.web.id/order & Bot WA AMC' },
     ],
     publishedAt: '2026-12-08T08:00:00+07:00',
@@ -436,7 +436,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
             ['Kualitas Audio', 'Lossless FLAC 24-bit/44.1kHz', 'Hi-Res Lossless + Dolby Atmos', '256kbps AAC jernih + versi live/cover'],
             ['Rekomendasi & Playlist', 'Sangat akurat (Discover Weekly, Blend)', 'Kurasi editorial rapi + Apple Sing', 'Kuat pada lagu viral, remix & cover'],
             ['Bonus Ekosistem', 'Podcast eksklusif, Spotify Connect', 'Integrasi mulus iPhone, AirPods, Mac', 'YouTube video 100% bebas iklan'],
-            ['Harga di AMC', 'Mulai Rp15.000 - Rp25.000', 'Rp25.000 (Head 1 Akun)', 'Mulai Rp15.000 / 30 Hari'],
+            ['Harga di AMC', 'Rp25.000 / 1 bulan', 'Rp25.000 (Head 1 Akun)', 'Mulai Rp20.000 / 30 Hari'],
           ],
         },
       },
@@ -451,7 +451,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'beli-hemat-di-amc',
         heading: 'Bisa Coba Ketiganya dengan Harga Terjangkau di AMC',
         paragraphs: [
-          'Karena harga di Al Muthi Creative mulai Rp15.000 sampai Rp25.000 tanpa tagihan kartu kredit, kamu bahkan bisa mencoba Apple Music atau Spotify sebulan dulu lewat amc.web.id/order atau Bot WA AMC sebelum memutuskan langganan utamamu.',
+          'Karena harga di Al Muthi Creative mulai Rp20.000 sampai Rp25.000 tanpa tagihan kartu kredit, kamu bahkan bisa mencoba Apple Music atau Spotify sebulan dulu lewat amc.web.id/order atau Bot WA AMC sebelum memutuskan langganan utamamu.',
         ],
       },
     ],
@@ -610,7 +610,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
           caption: 'Perbandingan Viu Premium dan WeTV VIP di AMC',
           headers: ['Platform', 'Kekuatan Konten', 'Pilihan Durasi & Harga AMC'],
           rows: [
-            ['Viu Premium', 'Drama Korea ongoing, variety show Korea, sub Indo cepat', '12 Bulan Rp40.000 / Lifetime Rp150.000'],
+            ['Viu Premium', 'Drama Korea ongoing, variety show Korea, sub Indo cepat', '12 Bulan Rp40.000 / Lifetime Rp200.000'],
             ['WeTV VIP', 'Drama China kolosal/modern, donghua, serial lokal VIP', '30 Hari Rp30.000'],
           ],
         },
@@ -847,12 +847,12 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Tidak perlu langganan semuanya secara mahal. Kenali spesialisasi 7 platform streaming terpopuler 2026 agar kamu bisa memilih paket hiburan paling pas dengan seleramu.',
     quickAnswer:
-      'Tujuh aplikasi streaming terbaik dan paling hemat di Indonesia pada 2026 adalah Netflix Premium 4K (film & serial global), HBO Max (blockbuster Warner Bros mulai Rp18rb), Prime Video (serial original), Viu Premium (drakor 12 bln Rp40rb), WeTV VIP (drama China & lokal Rp30rb), Vidio Platinum (olahraga live mulai Rp23rb TV), dan YouTube Premium (video tanpa iklan + YT Music Rp15rb). Seluruhnya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Tujuh aplikasi streaming terbaik dan paling hemat di Indonesia pada 2026 adalah Netflix Premium 4K (film & serial global), HBO Max (blockbuster Warner Bros mulai Rp18rb), Prime Video (serial original), Viu Premium (drakor 12 bln Rp40rb), WeTV VIP (drama China & lokal Rp30rb), Vidio Platinum (olahraga live mulai Rp23rb TV), dan YouTube Premium (video tanpa iklan + YT Music Rp20rb). Seluruhnya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Film & Serial Global', value: 'Netflix 4K, HBO Max & Prime Video' },
       { label: 'Drakor & Drama Asia', value: 'Viu Premium & WeTV VIP' },
       { label: 'Olahraga & TV Live', value: 'Vidio Platinum (HP & Smart TV)' },
-      { label: 'Video Harian + Musik', value: 'YouTube Premium Rp15.000 / 30 Hari' },
+      { label: 'Video Harian + Musik', value: 'YouTube Premium Rp20.000 / 30 Hari' },
     ],
     publishedAt: '2026-12-05T15:00:00+07:00',
     updatedAt: '2026-12-05T15:00:00+07:00',
@@ -877,10 +877,10 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
             ['Netflix Premium 4K', 'Serial original global, anime, film populer', 'Mulai Rp35.000 (Sharing) - Rp50.000 (Private)'],
             ['HBO Max', 'Film bioskop Warner Bros, DC, HBO Originals', 'Mulai Rp18.000 (Standar 30 Hari)'],
             ['Amazon Prime Video', 'Serial eksklusif global & film 4K HDR', 'Cek stok live di Web Shop'],
-            ['Viu Premium', 'Drama Korea ongoing & variety show', 'Rp40.000 (12 Bulan) / Rp150.000 (Lifetime)'],
+            ['Viu Premium', 'Drama Korea ongoing & variety show', 'Rp40.000 (12 Bulan) / Rp200.000 (Lifetime)'],
             ['WeTV VIP', 'Drama China, donghua & serial lokal', 'Rp30.000 (30 Hari)'],
             ['Vidio Platinum', 'Sepak bola live, olahraga & Original Series', 'Rp23.000 (TV 1 Thn) / Rp50.000 (HP 1 Bln)'],
-            ['YouTube Premium', 'Semua video tanpa iklan + YouTube Music', 'Mulai Rp15.000 (30 Hari)'],
+            ['YouTube Premium', 'Semua video tanpa iklan + YouTube Music', 'Mulai Rp20.000 (30 Hari)'],
           ],
         },
       },

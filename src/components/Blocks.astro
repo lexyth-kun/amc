@@ -1,0 +1,44 @@
+---
+import Icon from './Icon.astro';
+import {faq,steps,routes,terms,botWA,refund,channel,wa,publicGroup} from '@/data/site';
+interface Props { blocks:('routes'|'steps'|'trust'|'faq'|'community'|'reseller')[]; full?:boolean }
+const {blocks,full}=Astro.props;
+---
+{blocks.map(block=>
+  block==='reseller'?<section class="wrap section duo">
+    <div class="panel feature"><h2>Program Reseller</h2>
+      <p>Daftar dengan biaya satu kali Rp25.000 atau deposit awal Rp50.000 yang bisa digunakan seluruhnya untuk belanja.</p>
+      <a href={terms+'/#reseller'} class="more">Pelajari syarat reseller <Icon name="ArrowUpRight"/></a>
+    </div>
+    <div class="panel feature"><h2>Cara bergabung</h2>
+      <p>Kirim “menu” ke Bot WhatsApp AMC, lalu pilih Join Reseller. Ikuti petunjuk verifikasi sesuai jalur pendaftaranmu.</p>
+      <a href={botWA} class="more">Buka Bot WhatsApp <Icon name="ArrowUpRight"/></a>
+    </div>
+  </section>:
+  block==='community'?<section class="wrap section community">
+    <div class="eyebrow">Info AMC</div><h2>Stok, promo, dan kabar terbaru</h2>
+    <div class="duo">
+      <a href={channel}><strong>Channel Telegram</strong><p>Ikuti @infoamc0 untuk pembaruan stok dan promo terbaru.</p><Icon name="ArrowUpRight"/></a>
+      <a href={publicGroup}><strong>Grup WhatsApp publik</strong><p>Gabung untuk info produk dan order bersama komunitas AMC.</p><Icon name="ArrowUpRight"/></a>
+    </div>
+  </section>:
+  block==='steps'?<section class="wrap section">
+    <div class="eyebrow">Cara order</div><h2>Tiga langkah untuk belanja</h2>
+    <div class="tri">{steps.map(([name,desc],i)=><div class="panel feature"><div class="bar"><b>0{i+1}</b></div><h3>{name}</h3><p>{desc}</p></div>)}</div>
+  </section>:
+  block==='routes'?<section class="wrap section" id="jalur">
+    <div class="eyebrow">Pesan dari mana saja</div><h2>Pilih jalur order</h2>
+    <div class="tri">{routes.map(([name,desc,href,,cta])=><div class="panel feature"><h3>{name}</h3><p>{desc}</p><a class={name==="Bot Telegram"?"btn telegram":"btn alt"} href={href}>{cta}</a></div>)}</div>
+  </section>:
+  block==='trust'?<section class="wrap section trust panel">
+    <img src="/sky/shield.svg" loading="lazy" alt="" width="140" height="146"/>
+    <div><div class="eyebrow">Belanja di AMC</div><h2>Jelas sejak awal</h2><p>Pembayaran QRIS otomatis 24 jam. Cek garansi setiap paket dan hitung estimasi refund sebelum mengajukan klaim.</p></div>
+    <div>{[[terms,'S&K & Cek Garansi','ShieldCheck'],[refund,'Kalkulator Refund','RefreshCw'],[channel,'Channel Telegram','Send']].map(([href,name])=><a class="more" href={href}>{name} <Icon name="ArrowUpRight"/></a>)}</div>
+  </section>:
+  <section class="wrap section faq" id="faq">
+    <div><div class="eyebrow">FAQ</div><h2>{full?'Bantuan belanja':'Sering ditanyakan'}</h2>
+      <a class="more" href={full?wa:'/faq/'}>{full?'Hubungi CS WhatsApp':'Lihat semua FAQ'} <Icon name="ArrowRight"/></a>
+    </div>
+    <div>{faq.slice(0,full?faq.length:4).map(([q,a])=><details class="panel"><summary>{q}<Icon name="ChevronDown"/></summary><p>{a}</p></details>)}</div>
+  </section>
+)}

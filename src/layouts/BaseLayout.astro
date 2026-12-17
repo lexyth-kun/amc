@@ -1,262 +1,108 @@
 ---
 import '@/styles/global.css';
-import content from '@/data/content.json';
-import products from '@/data/products.json';
-import Preloader from '@/components/Preloader.astro';
-import PageTransition from '@/components/PageTransition.astro';
-import Header from '@/components/Header.astro';
-import MenuOverlay from '@/components/MenuOverlay.astro';
-import { getProductDetailBySlug } from '@/data/product-details';
-import { withBase } from '@/utils/url';
-
-interface ArticleMeta {
-  publishedTime: string;
-  modifiedTime: string;
-  section: string;
-  tags: string[];
-}
-
-interface Props {
-  title?: string;
-  description?: string;
-  currentPath?: string;
-  showPreloader?: boolean;
-  ogType?: 'website' | 'article';
-  ogImage?: string;
-  keywords?: string;
-  articleMeta?: ArticleMeta;
-  extraJsonLd?: Record<string, unknown>[];
-}
-
-const {
-  title = 'Al Muthi Creative – Akun Premium Murah & Terpercaya',
-  description = content.seo.description,
-  currentPath = '/',
-  showPreloader = true,
-  ogType = 'website',
-  ogImage = 'https://amc.web.id/logo-amc.png',
-  keywords,
-  articleMeta,
-  extraJsonLd = [],
-} = Astro.props;
-
-const canonicalUrl =
-  currentPath === '/' ? 'https://amc.web.id/' : `https://amc.web.id${currentPath}`;
-
-const resolvedOgImage = ogImage.startsWith('http')
-  ? ogImage
-  : `https://amc.web.id${ogImage.startsWith('/') ? ogImage : `/${ogImage}`}`;
-
-const topThreeProducts = products.featuredProducts.slice(0, 3);
-
-const baseGraph: Record<string, unknown>[] = [
-  {
-    '@type': 'Organization',
-    '@id': 'https://amc.web.id/#organization',
-    name: 'Al Muthi Creative',
-    alternateName: 'AMC',
-    url: 'https://amc.web.id',
-    logo: 'https://amc.web.id/logo-amc.png',
-    contactPoint: [
-      {
-        '@type': 'ContactPoint',
-        telephone: '+62-851-1712-0101',
-        contactType: 'customer service',
-        availableLanguage: ['Indonesian'],
-      },
-      {
-        '@type': 'ContactPoint',
-        telephone: '+27-74-830-4118',
-        contactType: 'sales',
-        url: 'https://wa.me/27748304118',
-        availableLanguage: ['Indonesian'],
-      },
-    ],
-    sameAs: ['https://www.instagram.com/almuthi_creative', 'https://order.amc.web.id'],
-  },
-];
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph':
-    extraJsonLd.length > 0
-      ? [...baseGraph, ...extraJsonLd]
-      : [
-          ...baseGraph,
-          ...topThreeProducts.map((item) => {
-            const heroImg = getProductDetailBySlug(item.slug)?.heroImage ?? '/logo-amc.png';
-            return {
-              '@type': 'Product',
-              name: `${item.name} (${item.duration})`,
-              description: item.description,
-              sku: `amc-${item.slug}`,
-              image: `https://amc.web.id${heroImg}`,
-              brand: {
-                '@type': 'Brand',
-                name: 'Al Muthi Creative',
-              },
-              aggregateRating: {
-                '@type': 'AggregateRating',
-                ratingValue: '4.8',
-                reviewCount: '2000',
-              },
-              offers: {
-                '@type': 'Offer',
-                url: `https://amc.web.id/produk/${item.slug}/`,
-                priceCurrency: 'IDR',
-                price: String(item.price),
-                priceValidUntil: '2027-12-31',
-                itemCondition: 'https://schema.org/NewCondition',
-                availability: 'https://schema.org/InStock',
-                seller: {
-                  '@id': 'https://amc.web.id/#organization',
-                },
-                hasMerchantReturnPolicy: {
-                  '@type': 'MerchantReturnPolicy',
-                  applicableCountry: 'ID',
-                  returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-                  merchantReturnDays: 30,
-                  returnMethod: 'https://schema.org/ReturnByMail',
-                  returnFees: 'https://schema.org/FreeReturn',
-                },
-                shippingDetails: {
-                  '@type': 'OfferShippingDetails',
-                  shippingRate: {
-                    '@type': 'MonetaryAmount',
-                    value: '0',
-                    currency: 'IDR',
-                  },
-                  shippingDestination: {
-                    '@type': 'DefinedRegion',
-                    addressCountry: 'ID',
-                  },
-                  deliveryTime: {
-                    '@type': 'ShippingDeliveryTime',
-                    handlingTime: {
-                      '@type': 'QuantitativeValue',
-                      minValue: 0,
-                      maxValue: 0,
-                      unitCode: 'DAY',
-                    },
-                    transitTime: {
-                      '@type': 'QuantitativeValue',
-                      minValue: 0,
-                      maxValue: 0,
-                      unitCode: 'DAY',
-                    },
-                  },
-                },
-              },
-            };
-          }),
-        ],
+import Icon from '@/components/Icon.astro';
+import {site, shop, terms, nav, resources, contacts, phone, wa, admin, channel, instagram, bot, botWA, publicGroup} from '@/data/site';
+interface Props { title:string; description:string; graph?:object[]; article?:boolean }
+const {title,description,graph=[],article} = Astro.props;
+const path = Astro.url.pathname;
+const url = site+path;
+const logo = site+'/logo-amc.png';
+const organization = {
+  '@type':'Organization','@id':site+'/#organization',name:'Al Muthi Creative',alternateName:'AMC',
+  url:site+'/', logo, telephone:phone, sameAs:[admin,channel,instagram,publicGroup],
+  founder:{'@type':'Person',name:'Adrian Ali Muthi'},
+  contactPoint:[{'@type':'ContactPoint',contactType:'customer support',telephone:phone,url:wa,availableLanguage:'Indonesian'},
+    {'@type':'ContactPoint',name:'Bot WhatsApp AMC',contactType:'sales',telephone:'+27 74-830-4118',url:botWA},
+    {'@type':'ContactPoint',name:'Bot Telegram AMC',contactType:'sales',url:bot},
+    {'@type':'ContactPoint',name:'Admin Telegram',contactType:'customer support',url:admin}]
 };
+const website = {'@type':'WebSite','@id':site+'/#website',url:site+'/',name:'Al Muthi Creative',inLanguage:'id-ID',publisher:{'@id':organization['@id']}};
+const page = {'@type':path==='/about/'?'AboutPage':path==='/kontak/'?'ContactPage':'WebPage','@id':url+'#webpage',url,name:title,description,inLanguage:'id-ID',isPartOf:{'@id':website['@id']}};
+const schema = {'@context':'https://schema.org','@graph':[organization,website,...(path==='/blogs/'?[]:[page]),...graph]};
+const more = [['Semua kategori','/kategori/','Layers'],['Tentang AMC','/about/','Info'],...resources];
 ---
-
 <!doctype html>
-<html lang="id">
+<html lang="id" data-theme="light">
   <head>
-    <script is:inline>
-      (function () {
-        var p = window.location.pathname.toLowerCase();
-        if (p === '/order' || p === '/order/' || p.indexOf('/order/') === 0) {
-          var rest = window.location.pathname.replace(/^\/order\/?/i, '');
-          window.location.replace(
-            'https://order.amc.web.id/' + rest + window.location.search + window.location.hash
-          );
-        }
-        try {
-          var raw = window.sessionStorage.getItem('amc_product_portal_v1');
-          if (raw && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            var parsed = JSON.parse(raw);
-            if (parsed && Date.now() - parsed.ts < 5000) {
-              document.documentElement.classList.add('amc-portal-entering');
-            }
-          }
-        } catch (e) {}
-      })();
-    </script>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="theme-color" content="#dff4ff"/>
     <title>{title}</title>
-    <meta name="description" content={description} />
-    {keywords && <meta name="keywords" content={keywords} />}
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="theme-color" content="#38BDF8" />
-    <link rel="canonical" href={canonicalUrl} />
-    <link rel="alternate" type="application/rss+xml" title="Blog Al Muthi Creative (AMC)" href="https://amc.web.id/blogs/rss.xml" />
-    <link rel="icon" type="image/webp" href={withBase('/logo-amc.webp')} />
-    <link rel="apple-touch-icon" href={withBase('/logo-amc.png')} />
-
-    <meta property="og:type" content={ogType} />
-    <meta property="og:locale" content="id_ID" />
-    <meta property="og:site_name" content="Al Muthi Creative" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:image" content={resolvedOgImage} />
-    {articleMeta && (
-      <>
-        <meta property="article:published_time" content={articleMeta.publishedTime} />
-        <meta property="article:modified_time" content={articleMeta.modifiedTime} />
-        <meta property="article:section" content={articleMeta.section} />
-        {articleMeta.tags.map((tag) => <meta property="article:tag" content={tag} />)}
-      </>
-    )}
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={resolvedOgImage} />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
-      />
-    </noscript>
-
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-    <link rel="stylesheet" href={withBase('/amc-seasonal.css?v=20261212b')} />
+    <meta name="description" content={description}/>
+    <link rel="canonical" href={url}/>
+    <meta name="robots" content="index, follow, max-image-preview:large"/>
+    <meta property="og:type" content={article?'article':'website'}/>
+    <meta property="og:site_name" content="Al Muthi Creative"/>
+    <meta property="og:locale" content="id_ID"/>
+    <meta property="og:title" content={title}/>
+    <meta property="og:description" content={description}/>
+    <meta property="og:url" content={url}/>
+    <meta property="og:image" content={logo}/>
+    <meta property="og:image:alt" content="Logo Al Muthi Creative"/>
+    <meta name="twitter:card" content="summary"/>
+    <meta name="twitter:title" content={title}/>
+    <meta name="twitter:description" content={description}/>
+    <meta name="twitter:image" content={logo}/>
+    <link rel="icon" type="image/webp" href="/logo-amc.webp"/>
+    <link rel="apple-touch-icon" href="/logo-amc.png"/>
+    <link rel="alternate" type="application/rss+xml" href="/blogs/rss.xml" title="Blog AMC"/>
+    <link rel="preload" href="/sky/jakarta.woff2" as="font" type="font/woff2" crossorigin/>
+    <script is:inline src="/theme.js"></script>
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>
+    <script src="../scripts/main.ts"></script>
   </head>
-  <body class="bg-bg text-ink antialiased selection:bg-sky/30 selection:text-navy">
-    <a
-      href="#main-content"
-      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10002] focus:rounded-full focus:bg-amc-2 focus:px-5 focus:py-3 focus:font-display focus:font-bold focus:text-white"
-    >
-      Langsung ke konten utama
-    </a>
-
-    <canvas
-      id="amc-fluid-trail"
-      class="pointer-events-none fixed inset-0 z-[9996] h-full w-full"
-      aria-hidden="true"
-    ></canvas>
-    <div id="amc-cursor-dot" aria-hidden="true"></div>
-    <div id="amc-cursor-ring" aria-hidden="true">
-      <span id="amc-cursor-label">LIHAT</span>
-    </div>
-
-    {showPreloader && <Preloader />}
-    <PageTransition />
-    <Header currentPath={currentPath} />
-    <MenuOverlay currentPath={currentPath} />
-
-    <main id="main-content">
-      <slot />
-    </main>
-
-    <script>
-      import '../scripts/main.ts';
-    </script>
-    <script is:inline src={withBase('/amc-seasonal.js?v=20261212b')} data-amc-site="amc" defer></script>
+  <body id="atas">
+    <a class="skip" href="#utama">Langsung ke konten</a>
+    <div id="progress"></div><div id="dot"></div><div id="ring"></div>
+    <header class="navbar">
+      <a class="brand" href="/"><img src="/logo-amc.webp" width="56" height="56" alt=""/><span>AL MUTHI <b>CREATIVE</b></span></a>
+      <nav aria-label="Utama">
+        {nav.map(([text,href])=><a href={href} aria-current={path===href?'page':undefined}>{text}</a>)}
+        <details class="menu">
+          <summary>Lainnya <Icon name="ChevronDown"/></summary>
+          <div class="sheet">{more.map(([text,href])=><a href={href}>{text}</a>)}</div>
+        </details>
+      </nav>
+      <button data-search class="round" aria-label="Cari produk dan artikel" aria-keyshortcuts="/ Meta+k Control+k"><Icon name="Search"/></button>
+      <button class="round" id="theme" aria-label="Aktifkan mode gelap"><Icon name="Moon"/></button>
+      <a class="btn shop" href={shop}>Web Shop<Icon name="ArrowUpRight"/></a>
+      <button class="round mobile" aria-label="Buka navigasi" id="hamburger" aria-controls="drawer" aria-expanded="false"><Icon name="Menu"/></button>
+    </header>
+    <main id="utama" tabindex="-1"><slot/></main>
+    <footer>
+      <div class="wrap">
+        <div class="footgrid">
+          <div>
+            <a class="brand" href="/"><img src="/logo-amc.webp" width="56" height="56" alt=""/><span>AL MUTHI <b>CREATIVE</b></span></a>
+            <p>Aplikasi premium, top up game, dan layanan media sosial dalam satu katalog.</p>
+            <a class="btn" href={shop}>Mulai Order <Icon name="ArrowUpRight"/></a>
+          </div>
+          <div><strong>Jelajahi</strong>{[...nav,['Kategori','/kategori/'],['Tentang AMC','/about/']].map(([text,href])=><a href={href}>{text}</a>)}</div>
+          <div><strong>Layanan</strong>{[['Web Shop',shop],...resources].map(([text,href])=><a href={href}>{text}</a>)}</div>
+          <div><strong>Kontak resmi</strong>{contacts.filter(([name])=>!name.startsWith("Grup")&&!name.startsWith("Channel")).map(([name,tag,href])=><a href={href}>{name}<b>{tag}</b></a>)}</div>
+        </div>
+        <div class="footline"><span>© 2026 Al Muthi Creative</span><a href="#atas">Kembali ke atas <Icon name="ArrowUp"/></a></div>
+      </div>
+    </footer>
+    <dialog id="drawer" aria-label="Navigasi seluler">
+      <div class="bar"><strong>Jelajahi AMC</strong><button class="round close" aria-label="Tutup navigasi"><Icon name="X"/></button></div>
+      <nav aria-label="Menu seluler">{[...nav,...more].map(([text,href])=><a href={href}>{text}</a>)}
+        <a class="btn" href={shop}>Web Shop <Icon name="ArrowUpRight"/></a>
+      </nav>
+    </dialog>
+    <dialog id="spotlight" aria-label="Pencarian produk dan artikel">
+      <div class="bar"><Icon name="Search"/><input type="search" id="query" aria-label="Cari produk atau artikel" placeholder="Cari produk atau artikel…" autocomplete="off" autofocus/><button class="round close" aria-label="Tutup pencarian"><Icon name="X"/></button></div>
+      <p id="count" role="status"></p><div id="results"></div>
+    </dialog>
+    <dialog id="preview" aria-labelledby="preview-title">
+      <div class="bar"><img width="56" height="56" alt=""/><div><small></small><h2 id="preview-title"></h2></div><button class="round close" aria-label="Tutup produk"><Icon name="X"/></button></div>
+      <div class="plan">
+        <label for="variant">Pilih paket</label>
+        <select id="variant"></select>
+        <div aria-live="polite"><p id="package"></p><small id="saving"></small><strong id="amount"></strong><p id="warranty"></p></div>
+        <a class="more" href={terms}>Cek S&K & Garansi <Icon name="ArrowUpRight"/></a>
+      </div>
+      <div class="actions"><a id="detail" class="btn alt">Detail produk</a><a id="buy" class="btn">Mulai Order <Icon name="ArrowUpRight"/></a></div>
+    </dialog>
   </body>
 </html>

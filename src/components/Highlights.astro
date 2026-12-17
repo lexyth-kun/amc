@@ -1,0 +1,37 @@
+---
+import {active} from '@/data/catalog';
+import sales from '@/data/offers.json';
+import {formatRupiah as rp} from '@/utils/format';
+import Icon from './Icon.astro';
+interface Props { sale?:boolean; fresh?:boolean }
+const {sale,fresh}=Astro.props;
+const lookup=(sku:string)=>active.flatMap(p=>{
+  const index=p.plans.findIndex(plan=>plan.sku===sku);
+  return index===-1?[]:[{p,index,v:p.plans[index]}];
+});
+const latest=['AMC-0258','AMC-0257','AMC-0259','AMC-0018'].flatMap(lookup);
+const promos=sales.flatMap(offer=>lookup(offer.sku).map(data=>({...data,...offer})));
+---
+{!sale && latest.length>0 && <section class="wrap section latest">
+  <div class="eyebrow">Pembaruan katalog</div>
+  <h2>Paket terkini</h2>
+  <div class="products">
+    {latest.map(({p,v,index})=><button class="panel" data-product={p.slug} data-index={index} data-sku={v.sku}>
+      <img width="48" height="48" src={p.logo} alt="" loading="lazy"/>
+      <strong>{v.service}</strong><span>{v.label}</span>
+      <b>{v.regular > v.price && <del>{rp(v.regular)}</del>} {rp(v.price)}</b>
+    </button>)}
+  </div>
+</section>}
+{!fresh && promos.length>0 && <section class="wrap section discounts" id="promo">
+  <div class="section-top"><div><div class="eyebrow">Harga akhir</div><h2>{sale?'Paket promo aktif':'Promo Harga Coret NET AMC'}</h2></div>
+  {!sale && <a class="more" href="/flash-sale/">Lihat promo <Icon name="ArrowRight"/></a>}</div>
+  <p>Harga NET tidak dapat digabung dengan diskon reseller.</p>
+  <div class="pricelist panel">
+    {promos.map(({p,index,v,name,duration})=><button data-product={p.slug} data-index={index} data-sku={v.sku}>
+      <img src={p.logo} width="42" height="42" loading="lazy" alt=""/>
+      <span>{name}<small>{duration}</small></span>
+      <b><del>{rp(v.regular)}</del> {rp(v.price)}</b>
+    </button>)}
+  </div>
+</section>}
