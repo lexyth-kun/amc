@@ -14,7 +14,7 @@ https://refund.amc.web.id
 
 https://t.me/AMC_Bluebot
 
-Bot WhatsApp https://wa.me/27748304118
+Bot WhatsApp https://wa.me/628197642010
 
 CS WhatsApp +62 851-1712-0101 https://wa.me/6285117120101
 
@@ -22,7 +22,7 @@ Admin Telegram @almuthi_creative https://t.me/almuthi_creative
 
 Bot Telegram @AMC_Bluebot https://t.me/AMC_Bluebot
 
-Bot WhatsApp +27 74-830-4118 https://wa.me/27748304118
+Bot WhatsApp +62 819-764-2010 https://wa.me/628197642010
 
 Channel Telegram @infoamc0 https://t.me/infoamc0
 
@@ -49,6 +49,50 @@ https://amc.web.id/blogs/
 https://amc.web.id/blogs/rss.xml
 
 https://amc.web.id/llms-full.txt
+
+## Prompt AI & Agent Skill .md Gratis
+
+https://amc.web.id/prompts/
+
+- [Copywriter UMKM](https://amc.web.id/skills/amc-umkm-copywriter.md) Untuk pemilik toko dan admin yang menulis caption Instagram serta deskripsi produk.
+
+- [Audit landing page](https://amc.web.id/skills/amc-landing-page-audit.md) Untuk desainer dan developer yang memeriksa aksesibilitas, kecepatan dan alur pembelian.
+
+- [Perencana konten 30 hari](https://amc.web.id/skills/amc-content-calendar-30d.md) Untuk kreator dan tim kecil yang perlu jadwal produksi serta evaluasi mingguan.
+
+- [Pendamping riset skripsi](https://amc.web.id/skills/amc-skripsi-riset-asisten.md) Untuk mahasiswa yang ingin menyusun kerangka, meninjau literatur dan mengecek argumen.
+
+- [Perencana acara dan sponsor](https://amc.web.id/skills/amc-eo-event-planner.md) Untuk EO dan panitia yang menyiapkan proposal, rundown dan checklist teknis.
+
+- [Peta pasar dan celah kompetitor](https://amc.web.id/prompts/#riset-pasar) Bandingkan harga per unit, ulasan dan bukti permintaan lewat Gemini Deep Research.
+
+- [Dari foto produk ke brief video Veo](https://amc.web.id/prompts/#brief-veo) Susun tiga adegan vertikal yang bisa direkam ulang dengan alat milik UMKM.
+
+- [Bedah PDF sampai ke nomor halaman](https://amc.web.id/prompts/#bedah-pdf) Lacak angka, simpulan dan bagian yang perlu diperiksa lagi dalam laporan panjang.
+
+- [Rekap Sheets dan draf email mingguan](https://amc.web.id/prompts/#rekap-workspace) Cek baris ganda, buat rumus rekap, lalu siapkan email tindak lanjut di Google Workspace.
+
+- [Hook tiga detik untuk IG dan TikTok](https://amc.web.id/prompts/#hook-iklan) Buka iklan dengan situasi yang dikenali calon pembeli, lalu uji dua versi.
+
+- [Audit harga dan margin UMKM](https://amc.web.id/prompts/#audit-harga) Hitung dampak diskon, ongkir dan biaya platform sebelum mengubah penawaran.
+
+- [Cari penyebab bug sebelum menambal kode](https://amc.web.id/prompts/#debug-aplikasi) Persempit masalah dengan contoh minimal, jejak data dan tes regresi.
+
+- [Latihan sidang, presentasi atau wawancara](https://amc.web.id/prompts/#simulasi-tanya-jawab) Jawab satu pertanyaan setiap giliran dan dapatkan umpan balik berbasis bukti.
+
+- [Refactor tanpa mengubah perilaku fitur](https://amc.web.id/prompts/#refactor-aman) Petakan kontrak publik dan pisahkan perapian kode dari perbaikan bug.
+
+- [Artikel SEO dan dokumentasi yang bisa diuji](https://amc.web.id/prompts/#artikel-teknis) Ubah catatan teknis menjadi panduan dengan contoh nyata dan cara mengecek hasil.
+
+- [PRD fitur untuk desainer dan developer](https://amc.web.id/prompts/#prd-fitur) Turunkan ide menjadi alur pengguna, batas lingkup dan kriteria penerimaan.
+
+- [Kalender Reels, Carousel dan Story 30 hari](https://amc.web.id/prompts/#kalender-sosmed) Rencanakan satu bulan konten dari stok bahan dan jam kerja tim yang tersedia.
+
+- [Brief poster Canva dan arahan edit](https://amc.web.id/prompts/#brief-desain) Tentukan hierarki pesan untuk feed, lalu adaptasikan ke CapCut atau Adobe.
+
+- [Konsep acara, rundown dan RAB](https://amc.web.id/prompts/#rundown-rab) Cocokkan anggaran EO dengan durasi, kebutuhan teknis dan rencana cadangan.
+
+- [Balas chat dan follow-up tanpa mendesak](https://amc.web.id/prompts/#balasan-pelanggan) Siapkan jawaban untuk pertanyaan harga, keraguan dan pelanggan yang belum membalas.
 
 ## Produk aktif
 
@@ -509,12 +553,12 @@ Bagaimana jika akun tiba-tiba keluar atau terkendala di minggu kedua? Selama men
 - [Review Al Muthi Creative (AMC) dan Cara Memeriksa Keamanan Pesanan](https://amc.web.id/blogs/al-muthi-creative-review-ulasan-asli-pembeli-dan-keamanan/) Pelajari cara menilai ulasan pembeli dan memeriksa keaslian kanal Al Muthi Creative. Cek harga, aturan garansi, dan kontak resmi sebelum order.
 Saat menilai Al Muthi Creative, cek sumber ulasan dan tanggalnya, lalu cocokkan produk yang dibahas dengan paket pilihanmu. Simpan invoice resmi, dan hubungi CS jika perlu bantuan.
 Apakah ulasan di order.amc.web.id/#ulasan benar-benar dari pembeli asli? Cek sumber dan tanggal setiap ulasan langsung di Web Shop. Hindari mengandalkan tangkapan layar yang beredar tanpa tautan asal.
-Apa yang harus saya lakukan jika ada orang mengaku dari AMC di luar nomor resmi? Jangan transfer ke rekening/nomor tidak dikenal. Transaksi resmi AMC hanya melalui amc.web.id/order (order.amc.web.id), Bot WA +27 74-830-4118, dan CS Admin +62 851-1712-0101.
+Apa yang harus saya lakukan jika ada orang mengaku dari AMC di luar nomor resmi? Jangan transfer ke rekening/nomor tidak dikenal. Transaksi resmi AMC hanya melalui amc.web.id/order (order.amc.web.id), Bot WA +62 819-764-2010, dan CS Admin +62 851-1712-0101.
 Bisa mencoba paket berdurasi pendek terlebih dahulu? Ya. Wink dan Picsart memiliki paket 7 hari. Cocokkan fitur dengan kebutuhan sebelum memesan.
 
 - [Cara Beli Aplikasi Premium Otomatis 24 Jam Lewat Bot WhatsApp AMC](https://amc.web.id/blogs/cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc/) Panduan pesan aplikasi premium lewat Bot WhatsApp otomatis 24 jam Al Muthi Creative. Cukup ketik menu, pilih layanan, scan QRIS, akun langsung aktif!
 Untuk membeli aplikasi premium otomatis 24 jam lewat Bot WhatsApp Al Muthi Creative: (1) kirim pesan "menu" untuk melihat katalog lengkap, (2) ketik nama aplikasi seperti "gemini", "chatgpt", "canva", "adobe", atau "netflix" untuk cek harga & stok, (3) ketik perintah order sesuai format bot untuk menerima kode QRIS nominal tepat, dan (4) lakukan pembayaran agar detail akun dan bukti garansi langsung dikirim.
-Kenapa nomor Bot WhatsApp AMC berawalan +27? Nomor +27 74-830-4118 adalah nomor resmi server Bot Order Otomatis 24 Jam milik Al Muthi Creative yang tercantum resmi di amc.web.id dan order.amc.web.id.
+Bagaimana cara memastikan nomor Bot WhatsApp AMC resmi? Cocokkan nomor +62 819-764-2010 dengan tautan Bot WhatsApp di amc.web.id atau order.amc.web.id sebelum memesan.
 Untuk layanan invite seperti Canva atau Gemini, di mana saya kirim email saya? Bot akan memandu dengan jelas kapan kamu perlu menyertakan alamat email aktif pada catatan pesanan agar invite langsung terkirim.
 Bagaimana jika saya lebih suka melihat tampilan katalog web? Kamu bisa langsung membuka website amc.web.id/order kapan saja untuk berbelanja dengan tampilan visual lengkap.
 
@@ -647,7 +691,7 @@ Apakah ketiga layanan ini bergaransi penuh di AMC? Ya, Spotify Premium, Apple Mu
 - [Panduan Lengkap Garansi Akun Premium AMC: Aturan Sharing vs Private & Cara Klaim Cepat](https://amc.web.id/blogs/panduan-garansi-akun-premium-sharing-vs-private-amc/) Pahami sistem Full Garansi di Al Muthi Creative, perbedaan aturan pemakaian akun Sharing vs Private, dan langkah mudah klaim garansi ke CS 24 Jam.
 Seluruh layanan Aplikasi Premium berlabel Full Garansi di Al Muthi Creative dilindungi penuh selama masa aktif paket. Jika terjadi kendala akses atau login, pembeli cukup menghubungi WhatsApp CS 24 Jam (+62 851-1712-0101) dengan menyertakan nomor invoice dan tangkapan layar kendala. Khusus akun tipe Sharing, garansi tetap berlaku penuh selama pembeli tidak mengubah kata sandi, profil pengguna lain, atau pengaturan keamanan akun.
 Berapa lama waktu penanganan klaim garansi di AMC? Tim CS AMC siaga 24 jam dan segera menangani laporan kendala sesuai antrean begitu nomor invoice serta tangkapan layar kendala diterima.
-Apakah klaim garansi dikirim ke Bot WA +27 atau ke Admin CS +62? Bot WA +27 74-830-4118 khusus untuk pemesanan baru otomatis, sedangkan bantuan teknis dan klaim garansi ditangani langsung oleh Admin CS di +62 851-1712-0101.
+Apakah klaim garansi dikirim ke Bot WA atau ke Admin CS? Bot WA +62 819-764-2010 khusus untuk pemesanan baru otomatis, sedangkan bantuan teknis dan klaim garansi ditangani langsung oleh Admin CS di +62 851-1712-0101.
 Di mana saya bisa membaca syarat & ketentuan lengkap AMC? Kamu bisa membacanya kapan saja di halaman FAQ resmi amc.web.id/faq/ sebelum melakukan pembelian di amc.web.id/order.
 
 - [Top Up Diamond Free Fire (FF) & Membership Mingguan/Bulanan Murah 24 Jam via QRIS](https://amc.web.id/blogs/top-up-diamond-free-fire-ff-dan-membership-murah/) Top up Diamond Free Fire (FF) dan Membership Mingguan/Bulanan murah, legal via Player ID tanpa login, masuk 1-3 menit via QRIS di amc.web.id/order.

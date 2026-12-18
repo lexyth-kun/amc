@@ -23,7 +23,7 @@ Mengubah halaman depan `amc.web.id` menjadi pengalaman **spatial storytelling sa
 ### Goals
 1. Mereplikasi struktur urutan section, bobot scroll sinematik (`Lenis lerp: 0.09` + `GSAP ScrollTrigger`), transisi warna tajam antar-dunia, dan kualitas interaksi `lusion.co` dalam palet terang AMC (90% putih/terang + 1 momen kontras gelap `#061A3A` pada sekuens sinematik `300vh`).
 2. Memusatkan seluruh harga, stok promo, dan teks ke dua sumber kebenaran tunggal: `src/data/products.json` dan `src/data/content.json`.
-3. Menjaga 100% integritas jalur menuju toko utama `https://order.amc.web.id` (termasuk redirect `/order` & `/order/*`, deep-link `#aplikasi/<slug>`, `#buzzer`, `#game`, WhatsApp Admin `+62 851-1712-0101`, dan WhatsApp Bot `+27 74 830 4118`).
+3. Menjaga 100% integritas jalur menuju toko utama `https://order.amc.web.id` (termasuk redirect `/order` & `/order/*`, deep-link `#aplikasi/<slug>`, `#buzzer`, `#game`, WhatsApp Admin `+62 851-1712-0101`, dan WhatsApp Bot `+62 819-764-2010`).
 4. Mencapai target kualitas wajib: Lighthouse Mobile Performance ≥ 85, LCP < 2.5 dtk, CLS < 0.1, JS awal < 300 KB gzip (*lazy-load* Three.js setelah preloader), kontras teks WCAG AA ≥ 4.5:1, aksesibilitas keyboard penuh, dan dukungan `prefers-reduced-motion: reduce`.
 
 ### Non-Goals & Anti-Goals

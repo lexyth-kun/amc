@@ -56,7 +56,7 @@ describe('Katalog AMC',()=>{
   });
   it('distinguishes bot, support and public groups',()=>{
     expect([botWA,wa,bot,admin,channel,publicGroup,terms,refund]).toEqual([
-      'https://wa.me/27748304118','https://wa.me/6285117120101','https://t.me/AMC_Bluebot','https://t.me/almuthi_creative',
+      'https://wa.me/628197642010','https://wa.me/6285117120101','https://t.me/AMC_Bluebot','https://t.me/almuthi_creative',
       'https://t.me/infoamc0','https://chat.whatsapp.com/I9SnGv2ytfgEJFVUPP4hrf','https://snk.amc.web.id','https://refund.amc.web.id'
     ]);
   });

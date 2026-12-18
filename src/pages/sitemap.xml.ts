@@ -15,12 +15,13 @@ function escapeXml(str: string): string {
 }
 
 export const GET: APIRoute = () => {
-  const today = '2026-12-18';
+  const today = '2026-12-19';
   const blogPosts = getAllBlogPosts();
 
   const staticPages: { loc: string; priority: string; changefreq: string; lastmod: string }[] = [
     { loc: `${AMC_SITE_URL}/`, priority: '1.0', changefreq: 'daily', lastmod: today },
     { loc: `${AMC_SITE_URL}/blogs/`, priority: '0.95', changefreq: 'daily', lastmod: today },
+    { loc: `${AMC_SITE_URL}/prompts/`, priority: '0.9', changefreq: 'weekly', lastmod: today },
     { loc: `${AMC_SITE_URL}/produk/`, priority: '0.95', changefreq: 'daily', lastmod: today },
     { loc: `${AMC_SITE_URL}/flash-sale/`, priority: '0.9', changefreq: 'daily', lastmod: today },
     { loc: `${AMC_SITE_URL}/kategori/`, priority: '0.85', changefreq: 'weekly', lastmod: today },

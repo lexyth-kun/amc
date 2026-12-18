@@ -7,7 +7,7 @@ import {getAllBlogPosts,getRelatedBlogs} from '@/data/blogs';
 import {buildBlogPostJsonLd,formatIndonesianDate} from '@/utils/blog-seo';
 import {active,detail} from '@/data/catalog';
 import {formatRupiah as rp} from '@/utils/format';
-import {shop,terms} from '@/data/site';
+import {shop,terms,channel,publicGroup} from '@/data/site';
 export function getStaticPaths(){
   return getAllBlogPosts().map(post=>({params:{slug:post.slug},props:{post}}));
 }
@@ -37,6 +37,10 @@ const product=active.find(p=>p.slug===post.relatedProductSlug);
     <section id="faq"><h2>Pertanyaan umum</h2>{post.faqs.map(f=><details class="panel"><summary>{f.q}<Icon name="ChevronDown"/></summary><p>{f.a}</p></details>)}</section>
     <p>{post.closingSummary}</p>
     <div class="actions"><a class="btn" href={product?detail(product):shop}>{product?'Lihat paket':'Web Shop'} <Icon name="ArrowRight"/></a><a href={terms} class="btn alt">Cek S&K & Garansi</a></div>
+    <aside class="panel prompt-retention">
+      <h2><a href="/prompts/">Koleksi Prompt AI &amp; Skill .md Gratis <Icon name="ArrowRight"/></a></h2>
+      <p>Salin prompt untuk riset, menulis atau coding. Untuk kabar koleksi baru dan stok, ikuti <a href={publicGroup}>Grup WA Info</a> atau <a href={channel}>Channel @infoamc0</a>.</p>
+    </aside>
   </article>
   <Posts posts={getRelatedBlogs(post,3)} title="Baca juga"/>
 </Base>

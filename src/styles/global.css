@@ -478,3 +478,23 @@ html[data-amc-seasonal-fx="off"] :is(.floats,#founder-hologram-card) { transform
   .navbar { gap:4px; padding-inline:8px }
   .navbar .round, .navbar button[data-amc-fx] { width:40px; min-height:40px; height:40px }
 }
+
+/* Prompt library links */
+@media(min-width:1091px) and (max-width:1240px){
+  .navbar nav{font-size:13px;gap:14px}
+  .navbar .shop{padding-inline:13px}
+}
+.prompt-shortcut{display:flex;gap:20px;align-items:center;padding:clamp(19px,3vw,36px)}
+.prompt-shortcut strong{display:block;font-size:clamp(20px,2vw,28px);letter-spacing:-.035em;line-height:1.25;margin-bottom:6px}
+.prompt-shortcut span span{color:var(--body);font-size:15px}
+.prompt-shortcut .icon,.prompt-retention a{color:var(--blue)}
+.prompt-shortcut .icon:first-child{width:32px;height:32px}
+.prompt-shortcut .icon:last-child{margin-left:auto}
+.prompt-shortcut:hover{border-color:var(--blue)}
+.prose .prompt-retention{margin-top:44px;background:var(--pane)}
+.prose .prompt-retention h2{font-size:clamp(21px,2vw,26px);margin-bottom:10px}
+.prompt-retention p a,.prompt-retention h2 a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:480px){
+  .prompt-shortcut{gap:10px}
+  .prompt-shortcut .icon:first-child{display:none}
+}

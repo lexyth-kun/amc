@@ -8,11 +8,12 @@ export const phone = '+62 851-1712-0101';
 export const admin = 'https://t.me/almuthi_creative';
 export const instagram = 'https://www.instagram.com/almuthi_creative';
 export const bot = 'https://t.me/AMC_Bluebot';
-export const botWA = 'https://wa.me/27748304118';
+export const botWA = 'https://wa.me/628197642010';
 export const publicGroup = 'https://chat.whatsapp.com/I9SnGv2ytfgEJFVUPP4hrf';
 export const nav = [
   ['Produk','/produk/','LayoutGrid'], ['Promo','/flash-sale/','BadgePercent'],
-  ['Cara Order','/cara-order/','ListChecks'], ['Blog','/blogs/','BookOpen']
+  ['Cara Order','/cara-order/','ListChecks'], ['Blog','/blogs/','BookOpen'],
+  ['Prompt & Skill','/prompts/','Sparkles']
 ];
 export const resources = [
   ['S&K & Cek Garansi',terms,'ShieldCheck'], ['Kalkulator Refund',refund,'RefreshCw'],
@@ -20,13 +21,13 @@ export const resources = [
 ];
 export const contacts = [
   ['CS WhatsApp',phone,wa,'MessageCircle'],['Admin Telegram','@almuthi_creative',admin,'Send'],
-  ['Bot Telegram','@AMC_Bluebot',bot,'Send'],['Bot WhatsApp','+27 74-830-4118',botWA,'MessageCircle'],
+  ['Bot Telegram','@AMC_Bluebot',bot,'Send'],['Bot WhatsApp','+62 819-764-2010',botWA,'MessageCircle'],
   ['Channel Telegram','@infoamc0',channel,'Users'],['Grup WhatsApp','Info & order publik',publicGroup,'Users'],['Instagram','@almuthi_creative',instagram,'Globe']
 ];
 export const routes = [
   ['Web Shop','Pilih paket, bayar dengan QRIS, lalu pantau pesanan langsung dari riwayat belanja.',shop,'ShoppingBag','Buka Web Shop'],
   ['Bot Telegram','Buka @AMC_Bluebot dan tekan Start. Ikuti menu untuk memilih layanan dan mendapatkan invoice.',bot,'Send','Mulai di Telegram'],
-  ['Bot WhatsApp','Kirim “menu” ke +27 74-830-4118. Pilih produk di chat, lalu ikuti petunjuk pembayaran.',botWA,'MessageCircle','Mulai di WhatsApp']
+  ['Bot WhatsApp','Kirim “menu” ke +62 819-764-2010. Pilih produk di chat, lalu ikuti petunjuk pembayaran.',botWA,'MessageCircle','Mulai di WhatsApp']
 ];
 export const steps = [
   ['Pilih paket','Bandingkan harga, durasi, dan garansi. Buka jalur order yang kamu pilih untuk cek stok terakhir.','LayoutGrid'],

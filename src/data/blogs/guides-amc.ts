@@ -52,7 +52,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
           '1. Katalog Terbuka & Harga Jelas: Pembeli bisa melihat daftar paket, durasi, stok live, dan harga pasti sebelum mentransfer uang.',
           '2. Sistem Checkout Otomatis 24 Jam: Web Shop dan Bot WhatsApp terintegrasi QRIS sehingga pesanan tetap diproses meski tengah malam.',
           '3. Transparansi harga. Bandingkan harga akhir dengan rincian di invoice sebelum membayar.',
-          '4. Kanal bantuan. Untuk order baru, gunakan Bot WhatsApp +27 74-830-4118. Untuk klaim, hubungi CS +62 851-1712-0101.',
+          '4. Kanal bantuan. Untuk order baru, gunakan Bot WhatsApp +62 819-764-2010. Untuk klaim, hubungi CS +62 851-1712-0101.',
           '5. 100% Aplikasi Resmi Bukan Mod APK: Seluruh akun dipakai di aplikasi asli Play Store, App Store, atau situs resmi pengembang.',
         ],
       },
@@ -79,7 +79,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'identitas-dan-kanal-resmi',
         heading: 'Kanal Resmi Al Muthi Creative (Waspada Penipuan Atas Nama Toko)',
         paragraphs: [
-          'Al Muthi Creative didirikan dan dijalankan dengan standar layanan konsisten oleh Adrian Ali Muthi. Pastikan kamu hanya bertransaksi melalui kanal resmi: website amc.web.id, Web Shop order.amc.web.id (amc.web.id/order), Bot WA +27 74-830-4118, CS 24 Jam +62 851-1712-0101, Instagram @almuthi_creative, dan email info@amc.web.id.',
+          'Al Muthi Creative didirikan dan dijalankan dengan standar layanan konsisten oleh Adrian Ali Muthi. Pastikan kamu hanya bertransaksi melalui kanal resmi: website amc.web.id, Web Shop order.amc.web.id (amc.web.id/order), Bot WA +62 819-764-2010, CS 24 Jam +62 851-1712-0101, Instagram @almuthi_creative, dan email info@amc.web.id.',
         ],
       },
     ],
@@ -123,7 +123,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     ],
     aiSearchQueries: [
       'Bagaimana cara order akun premium lewat Bot WhatsApp Al Muthi Creative?',
-      'Apa saja perintah chat di Bot WhatsApp AMC +27 74-830-4118?',
+      'Apa saja perintah chat di Bot WhatsApp AMC +62 819-764-2010?',
       'Apakah Bot WhatsApp AMC aktif 24 jam termasuk dini hari?',
     ],
     excerpt:
@@ -131,7 +131,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     quickAnswer:
       'Untuk membeli aplikasi premium otomatis 24 jam lewat Bot WhatsApp Al Muthi Creative: (1) kirim pesan "menu" untuk melihat katalog lengkap, (2) ketik nama aplikasi seperti "gemini", "chatgpt", "canva", "adobe", atau "netflix" untuk cek harga & stok, (3) ketik perintah order sesuai format bot untuk menerima kode QRIS nominal tepat, dan (4) lakukan pembayaran agar detail akun dan bukti garansi langsung dikirim.',
     quickFacts: [
-      { label: 'Nomor Resmi Bot WA', value: '+27 74-830-4118' },
+      { label: 'Nomor Resmi Bot WA', value: '+62 819-764-2010' },
       { label: 'Jam Operasional', value: 'Otomatis 24 Jam Nonstop Setiap Hari' },
       { label: 'Perintah Mulai', value: 'Ketik "menu" atau langsung nama aplikasi' },
       { label: 'Pembayaran', value: 'QRIS Otomatis & Saldo AMC (1 Detik)' },
@@ -180,14 +180,14 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'perbedaan-bot-wa-dan-cs-admin',
         heading: 'Ingat Perbedaannya: Bot WA untuk Order, Admin CS untuk Bantuan & Garansi',
         paragraphs: [
-          'Agar pelayanan selalu super cepat, AMC memisahkan dua nomor resmi: Bot WhatsApp (+27 74-830-4118) khusus untuk pemesanan otomatis 24 jam, sementara WhatsApp CS Admin (+62 851-1712-0101) khusus untuk konsultasi kendala login dan klaim garansi.',
+          'Agar pelayanan selalu super cepat, AMC memisahkan dua nomor resmi: Bot WhatsApp (+62 819-764-2010) khusus untuk pemesanan otomatis 24 jam, sementara WhatsApp CS Admin (+62 851-1712-0101) khusus untuk konsultasi kendala login dan klaim garansi.',
         ],
       },
     ],
     faqs: [
       {
-        q: 'Kenapa nomor Bot WhatsApp AMC berawalan +27?',
-        a: 'Nomor +27 74-830-4118 adalah nomor resmi server Bot Order Otomatis 24 Jam milik Al Muthi Creative yang tercantum resmi di amc.web.id dan order.amc.web.id.',
+        q: 'Bagaimana cara memastikan nomor Bot WhatsApp AMC resmi?',
+        a: 'Cocokkan nomor +62 819-764-2010 dengan tautan Bot WhatsApp di amc.web.id atau order.amc.web.id sebelum memesan.',
       },
       {
         q: 'Untuk layanan invite seperti Canva atau Gemini, di mana saya kirim email saya?',
@@ -365,8 +365,8 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         a: 'Tim CS AMC siaga 24 jam dan segera menangani laporan kendala sesuai antrean begitu nomor invoice serta tangkapan layar kendala diterima.',
       },
       {
-        q: 'Apakah klaim garansi dikirim ke Bot WA +27 atau ke Admin CS +62?',
-        a: 'Bot WA +27 74-830-4118 khusus untuk pemesanan baru otomatis, sedangkan bantuan teknis dan klaim garansi ditangani langsung oleh Admin CS di +62 851-1712-0101.',
+        q: 'Apakah klaim garansi dikirim ke Bot WA atau ke Admin CS?',
+        a: 'Bot WA +62 819-764-2010 khusus untuk pemesanan baru otomatis, sedangkan bantuan teknis dan klaim garansi ditangani langsung oleh Admin CS di +62 851-1712-0101.',
       },
       {
         q: 'Di mana saya bisa membaca syarat & ketentuan lengkap AMC?',
@@ -537,7 +537,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
       {
         q: 'Apa yang harus saya lakukan jika ada orang mengaku dari AMC di luar nomor resmi?',
-        a: 'Jangan transfer ke rekening/nomor tidak dikenal. Transaksi resmi AMC hanya melalui amc.web.id/order (order.amc.web.id), Bot WA +27 74-830-4118, dan CS Admin +62 851-1712-0101.',
+        a: 'Jangan transfer ke rekening/nomor tidak dikenal. Transaksi resmi AMC hanya melalui amc.web.id/order (order.amc.web.id), Bot WA +62 819-764-2010, dan CS Admin +62 851-1712-0101.',
       },
       {
         q: 'Bisa mencoba paket berdurasi pendek terlebih dahulu?',

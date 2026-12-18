@@ -37,7 +37,7 @@ document.addEventListener('click',event=>{
 // Both search and preview use the same small public snapshot. No HTML is parsed from data.
 type Entry={name:string;href:string;logo:string;category:string};
 type Product=Entry & {slug:string;order:string;plans:[string,number,string,number][]};
-type Directory={products:Product[];posts:Entry[]};
+type Directory={products:Product[];posts:Entry[];resources?:(Entry & {keywords:string})[]};
 let pending:Promise<Directory>|undefined;
 function directory():Promise<Directory>{
   return pending ??= fetch('/search.json').then(r=>{
@@ -114,12 +114,18 @@ async function search(){
       button.onclick=()=>showProduct(p,index);
       addResult(button,p,p.plans[index][0]+' · '+rp(p.plans[index][1]));
     }
+    for(const entry of data.resources ?? []){
+      if(!matches(entry.name+' '+entry.keywords)) continue;
+      const link=document.createElement('a');
+      link.href=entry.href;
+      addResult(link,entry,entry.category);
+    }
     for(const post of query?posts:posts.slice(0,3)){
       const a=document.createElement('a');
       a.href=post.href;
       addResult(a,post,'Artikel · '+post.category);
     }
-    count.textContent=!query?'Pilihan produk dan artikel':results.children.length?results.children.length+' hasil':'Tidak ada hasil. Coba nama lain.';
+    count.textContent=!query?'Pilihan produk, prompt dan artikel':results.children.length?results.children.length+' hasil':'Tidak ada hasil. Coba nama lain.';
     results.scrollTop=0;
     select(0);
   } catch { showFailure(); }

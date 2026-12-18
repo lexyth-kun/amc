@@ -62,7 +62,7 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
 
   it('directs every single blog article closing CTA to amc.web.id/order and Bot WhatsApp without exposing raw wa.me text', () => {
     expect(AMC_ORDER_URL).toBe('https://order.amc.web.id');
-    expect(AMC_WA_BOT_BASE).toBe('https://wa.me/27748304118');
+    expect(AMC_WA_BOT_BASE).toBe('https://wa.me/628197642010');
 
     for (const post of ALL_BLOG_POSTS) {
       expect(
@@ -88,9 +88,7 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
 
     const allStrings = collectStrings(ALL_BLOG_POSTS);
     for (const str of allStrings) {
-      expect(str, `Found raw wa.me/27748304118 text in blog copy: "${str}"`).not.toContain(
-        'wa.me/27748304118'
-      );
+      expect(str, `Raw WhatsApp link in blog copy: "${str}"`).not.toMatch(/wa\.me\/\d+/i);
     }
   });
 

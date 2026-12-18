@@ -12,6 +12,7 @@ test('Info promo Telegram, detail SKU, pencarian artikel dan kanal publik',async
   await expect(page.locator('.intro')).toContainText('@infoamc0');
   await expect(page.locator('.intro a[href="'+bot+'"]')).toBeVisible();
   await expect(page.locator('.intro a[href="'+channel+'"]')).toBeVisible();
+  expect(botWA).toBe('https://wa.me/628197642010');
   await page.goto('/kontak/');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   for(const href of [botWA,bot,wa,admin,channel,publicGroup]){

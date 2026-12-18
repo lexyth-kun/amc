@@ -9,14 +9,22 @@ const group='https://chat.whatsapp.com/I9SnGv2ytfgEJFVUPP4hrf';
 const get=(path)=>readFileSync(join('dist',path),'utf8');
 const xml=(path)=>new JSDOM(get(path),{contentType:'application/xml'}).window.document;
 const pages=[...xml('sitemap.xml').querySelectorAll('loc')].map(loc=>loc.textContent);
-assert.equal(new Set(pages).size,118);
+assert.equal(pages.length,119);
+assert.equal(new Set(pages).size,pages.length);
+assert(pages.includes(site+'/prompts/'));
+const retired=/27[ -]?74[ -]?830[ -]?4118/;
+const whatsapp='https://wa.me/628197642010';
+const icons=new Set([...get('sky/icons.svg').matchAll(/id="([^"]+)"/g)].map(match=>match[1]));
+assert.equal(get('blogs/rss.xml').split(whatsapp).length-1,68);
 assert.equal(xml('blogs/rss.xml').querySelectorAll('item').length,68);
 const directory=JSON.parse(get('search.json'));
 const products=JSON.parse(readFileSync('src/data/products.json'));
 const active=products.filter(p=>p.plans.length);
 assert.equal(active.length,directory.products.length);
 assert.equal(directory.posts.length,68);
+assert(directory.resources.some(item=>item.href==='/prompts/'));
 for(const file of ['llms.txt','llms-full.txt','blogs/rss.xml','search.json','sitemap.xml']){
+  assert.doesNotMatch(get(file),retired);
   assert.doesNotMatch(get(file),/flash sale|\b1[12]\.1[12]\b|MENUNGGU ULASAN|amc-preloader|amc-seasonal|2\.000\+ ulasan|500\.000\+\+/i);
 }
 const ids=new Map(),fragments=[];
@@ -24,6 +32,7 @@ for(const url of pages){
   const path=new URL(url).pathname;
   const html=get(path+'index.html');
   assert.doesNotMatch(html,/flash sale|\b1[12]\.1[12]\b|MENUNGGU ULASAN|amc-preloader|amc-seasonal|2\.000\+ ulasan|aggregateRating|500\.000\+\+/i);
+  assert.doesNotMatch(html,retired);
   const dom=new JSDOM(html,{url});
   const doc=dom.window.document;
   assert.equal(doc.querySelectorAll('h1').length,1,path);
@@ -37,11 +46,40 @@ for(const url of pages){
   assert.equal(data['@context'],'https://schema.org');
   const graph=data['@graph'];
   const points=graph.find(item=>item['@type']==='Organization').contactPoint;
-  for(const link of ['https://wa.me/27748304118','https://wa.me/6285117120101','https://t.me/AMC_Bluebot','https://t.me/almuthi_creative']){
+  for(const link of [whatsapp,'https://wa.me/6285117120101','https://t.me/AMC_Bluebot','https://t.me/almuthi_creative']){
     assert(points.some(item=>item.url===link),link);
     assert(doc.querySelector('a[href="'+link+'"]'),link);
   }
-  if(/^\/blogs\/.+/.test(path))assert(graph.some(item=>item['@type']==='BlogPosting'));
+  assert.equal(points.find(item=>item.url===whatsapp)?.telephone,'+62 819-764-2010');
+  if(/^\/blogs\/.+/.test(path)){
+    assert(graph.some(item=>item['@type']==='BlogPosting'));
+    const panels=doc.querySelectorAll('article .prompt-retention');
+    assert.equal(panels.length,1,path);
+    for(const href of ['/prompts/',group,'https://t.me/infoamc0'])assert(panels[0].querySelector('a[href="'+href+'"]'),path);
+  }
+  if(path==='/prompts/'){
+    for(const type of ['CollectionPage','FAQPage'])assert(graph.some(item=>item['@type']===type));
+    assert(!doc.querySelector('script:not([src]):not([type="application/ld+json"]), style, [style], [onclick]'));
+    assert.equal(doc.querySelectorAll('.prompt-item').length,20);
+    assert.equal(doc.querySelectorAll('a[download]').length,5);
+    for(const link of doc.querySelectorAll('a[download]')){
+      const file=link.getAttribute('href');
+      assert.match(file,/^\/skills\/amc-[a-z0-9-]+\.md$/);
+      assert.equal(link.closest('article').querySelector('pre').textContent,get(file),file);
+      assert.doesNotMatch(get(file),retired);
+      for(const target of ['llms.txt','llms-full.txt']){
+        assert(get(target).includes(site+'/prompts/'));
+        assert(get(target).includes(site+file));
+      }
+    }
+    for(const use of doc.querySelectorAll('use'))assert(icons.has(use.getAttribute('href').split('#')[1]));
+    const picks=doc.querySelectorAll('.prompt-picks a');
+    assert.equal(picks.length,5);
+    for(const card of picks){
+      const plan=active.flatMap(p=>p.plans).find(v=>v.sku===card.dataset.sku);
+      assert.equal(card.querySelector('b').textContent,'Rp'+plan.regular.toLocaleString('id-ID'));
+    }
+  }
   if(/^\/produk\/.+/.test(path)){
     const product=products.find(p=>p.slug===path.split('/')[2]);
     const schema=graph.find(item=>item['@type']==='Product');

@@ -1,0 +1,135 @@
+---
+import {readFileSync} from 'node:fs';
+import Base from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+import {categories, prompts, skills} from '@/data/prompts';
+import {bot, botWA, channel, publicGroup, site, faqSchema} from '@/data/site';
+import {active, detail} from '@/data/catalog';
+import {formatRupiah as rp} from '@/utils/format';
+import '@/styles/prompts.css';
+
+const library = [
+  ...prompts.map(item=>({...item, href:''})),
+  ...skills.map(item=>({...item, text:readFileSync('public'+item.href,'utf8')})),
+];
+const packages = [
+  ['AMC-0018','Gemini AI Pro'], ['AMC-0015','ChatGPT Plus'],
+  ['AMC-0060','Claude Pro'], ['AMC-0011','Canva Pro'], ['AMC-0007','CapCut Pro'],
+].flatMap(([sku,name])=>{
+  const product = active.find(p=>p.plans.some(plan=>plan.sku===sku));
+  const plan = product?.plans.find(plan=>plan.sku===sku);
+  if(!product || !plan) return [];
+  const duration = plan.label.match(/\d+ (Bulan|Hari|Tahun)/i)?.[0];
+  const variant = plan.label.match(/Sharing|Invite|Team|Head/i)?.[0];
+  return [{sku, name, logo:product.logo, href:detail(product), price:rp(plan.regular),
+    label:[duration,variant].filter(Boolean).join(' · '), featured:['gemini','chatgpt'].includes(product.slug)}];
+});
+const faq = [
+  ['Perlu berlangganan untuk menyalin prompt?', 'Semua prompt dan file skill di sini gratis, tanpa daftar atau masuk grup. Pilih alat AI yang kamu punya. Fitur seperti riset web dan pembacaan PDF bergantung pada akses akunmu.'],
+  ['Apa bedanya prompt dan file skill?', 'Gunakan prompt untuk satu tugas. File skill berisi instruksi yang bisa dipakai berulang kali, termasuk pertanyaan awal, tahapan kerja dan cara mengecek hasil.'],
+  ['Data apa yang boleh saya masukkan?', 'Gunakan contoh anonim. Hapus nama pelanggan, nomor telepon, sandi, kode akses dan informasi internal dari dokumen. Jangan unggah berkas pribadi ke akun bersama.'],
+];
+const updates = [
+  ['Grup WA Publik',publicGroup,'Users'],['Channel @infoamc0',channel,'Send'],
+  ['Bot WA 0819-764-2010',botWA,'MessageCircle'],['Bot Telegram @AMC_Bluebot',bot,'Send'],
+];
+const url = site+'/prompts/';
+const collection = {
+  '@type':'CollectionPage','@id':url+'#webpage',url,name:'Prompt AI & Agent Skill .md Gratis',
+  inLanguage:'id-ID',isPartOf:{'@id':site+'/#website'},
+  mainEntity:{'@type':'ItemList',numberOfItems:library.length,itemListElement:library.map((item,i)=>({
+    '@type':'ListItem',position:i+1,name:item.title,url:url+'#'+item.slug
+  }))},
+};
+---
+<Base title="Prompt AI & Agent Skill .md Gratis | Al Muthi Creative"
+  description="Salin 15 prompt Gemini, ChatGPT dan Claude untuk riset, coding, UMKM hingga acara. Unduh 5 file Agent Skill .md gratis dari AMC tanpa daftar."
+  graph={[collection,faqSchema(faq)]}>
+  <div class="prompt-hub">
+    <header class="prompt-mast">
+      <div class="sky" aria-hidden="true"><i></i><i></i></div>
+      <div class="wrap">
+        <div>
+          <h1>Prompt AI gratis &amp; <span>Agent Skill .md</span></h1>
+          <p>Salin salah satu dari {prompts.length} prompt atau unduh {skills.length} skill. Isi <mark>[produk]</mark> dan bagian lain sesuai kebutuhanmu.</p>
+        </div>
+        <aside aria-label="Paket AI pilihan AMC" class="prompt-picks">
+          {packages.filter(p=>p.featured).map(p=>
+            <a href={p.href} data-sku={p.sku}>
+              <img src={p.logo} width="48" height="48" alt=""/>
+              <span><strong>{p.name}</strong><small>{p.label}</small></span>
+              <b>{p.price}</b><Icon name="ChevronRight"/>
+            </a>)}
+        </aside>
+      </div>
+    </header>
+    <div class="wrap">
+      <search aria-label="Koleksi prompt dan skill" hidden>
+        <label class="prompt-find">
+          <Icon name="Search"/><span>Cari</span>
+          <input type="search" id="prompt-query" placeholder="Riset, skripsi, RAB, caption…" autocomplete="off"/>
+        </label>
+        <div class="filters" role="group" aria-label="Kategori">
+          {Object.entries({all:'Semua',...categories}).map(([id,name])=>
+            <button type="button" data-kind={id} aria-pressed={id==='all'?'true':'false'}>{name}</button>)}
+        </div>
+      </search>
+      <div class="prompt-meta">
+        <p aria-live="polite" aria-atomic="true" id="prompt-count">{library.length} hasil</p>
+        <a class="more" href="#cara-pakai">Cara pakai skill .md <Icon name="CircleHelp"/></a>
+      </div>
+      <div id="prompt-empty" hidden>
+        <p>Belum ada yang cocok. Coba kata lain atau tampilkan semua kategori.</p>
+        <button type="button" class="more">Hapus pencarian dan filter</button>
+      </div>
+      <section aria-label="Koleksi gratis" class="prompt-grid">
+        {library.map(item=>
+          <article class="panel prompt-item" id={item.slug} data-kind={item.category}>
+            <div class="prompt-tag"><Icon name={item.href?'FileText':'Sparkles'}/>{categories[item.category]}</div>
+            <h2 id={'title-'+item.slug}>{item.title}</h2>
+            <p>{item.summary}</p>
+            <details>
+              <summary aria-describedby={'title-'+item.slug}>{item.href?'Pratinjau .md':'Lihat prompt'}<Icon name="ChevronDown"/></summary>
+              <pre id={'text-'+item.slug}>{item.href ? item.text : item.text.split(/(\[[^\]]+\])/g).map(part=>part.startsWith('[')?<mark>{part}</mark>:part)}</pre>
+            </details>
+            <div class="prompt-actions">
+              <button type="button" hidden class="btn" data-copy={'text-'+item.slug} aria-describedby={'title-'+item.slug}>
+                <Icon name="Copy"/>{item.href?'Salin Isi .md':'Salin Prompt'}
+              </button>
+              {item.href && <a class="btn alt" href={item.href} download aria-describedby={'title-'+item.slug}><Icon name="Download"/>Unduh .md</a>}
+              <span role="status"></span>
+            </div>
+          </article>
+        )}
+      </section>
+      <aside id="cara-pakai" class="panel skill-guide">
+        <h2>Cara pakai file skill .md</h2>
+        <p><strong>Antigravity, Claude Code, Codex atau Cursor</strong> — Unduh file ke folder proyek. Lampirkan sebagai konteks di chat agen atau minta agen membaca file itu sebelum memulai tugas. Untuk memasangnya di direktori skill, gunakan folder sesuai nama skill dan beri nama file <code>SKILL.md</code>.</p>
+        <p><strong>ChatGPT atau Gemini</strong> — Pilih “Salin Isi .md”, lalu tempel ke percakapan baru. Untuk instruksi kustom yang lebih singkat, ambil bagian alur kerja dan format hasilnya saja.</p>
+        <p>Coba mulai dengan <q>Baca amc-umkm-copywriter.md lalu bantu saya menulis caption untuk paket hampers kopi. Tanyakan dulu informasi yang kurang.</q></p>
+      </aside>
+      <section class="section prompt-tools">
+        <h2>Untuk menulis dan menyunting</h2>
+        <div class="prompt-picks">
+          {packages.filter(p=>!p.featured).map(p=>
+            <a href={p.href} data-sku={p.sku}>
+              <img src={p.logo} width="42" height="42" alt=""/>
+              <span><strong>{p.name}</strong><small>{p.label}</small></span>
+              <b>{p.price}</b><Icon name="ChevronRight"/>
+            </a>)}
+        </div>
+      </section>
+      <section class="section prompt-updates">
+        <h2>Mau update prompt, skill baru dan info restock?</h2>
+        <p>Ikuti grup atau channel pilihanmu. Untuk cek paket dan pesan langsung, gunakan bot AMC.</p>
+        <div>{updates.map(([label,href,icon])=><a class="more" href={href}><Icon name={icon}/>{label}</a>)}</div>
+      </section>
+      <section class="section faq">
+        <h2>Pertanyaan umum</h2>
+        <div>{faq.map(([question,answer])=>
+          <details class="panel"><summary>{question}<Icon name="ChevronDown"/></summary><p>{answer}</p></details>)}</div>
+      </section>
+    </div>
+  </div>
+  <script src="../../scripts/prompts.ts"></script>
+</Base>

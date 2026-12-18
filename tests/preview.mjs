@@ -4,7 +4,7 @@ import {extname,join,resolve} from 'node:path';
 
 const root=resolve('dist');
 const csp=readFileSync(join(root,'_headers'),'utf8').match(/Content-Security-Policy: (.*)/)[1];
-const mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2','.xml':'application/xml','.json':'application/json','.txt':'text/plain','.jpg':'image/jpeg'};
+const mime={'.md':'text/markdown; charset=utf-8','.html':'text/html','.js':'application/javascript','.css':'text/css','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2','.xml':'application/xml','.json':'application/json','.txt':'text/plain','.jpg':'image/jpeg'};
 createServer((req,res)=>{
   const path=new URL(req.url,'http://localhost').pathname;
   if(path==='/order'||path.startsWith('/order/')){

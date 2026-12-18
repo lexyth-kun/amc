@@ -36,7 +36,7 @@ const rows=[pick(['chatgpt','gemini','adobe','spotify','capcut','youtube','netfl
         <a class="btn telegram" href={bot}>Bot Telegram</a>
         <a href={terms} class="guarantee">Cek S&K & Garansi</a>
       </div>
-      <button data-search class="searchbar"><Icon name="Search"/>Cari produk atau artikel… <kbd aria-hidden="true">⌘ K</kbd><Icon name="ArrowRight"/></button>
+      <button data-search class="searchbar"><Icon name="Search"/>Cari produk, prompt, artikel… <kbd aria-hidden="true">⌘ K</kbd><Icon name="ArrowRight"/></button>
     </div>
   </header>
   <section class="rails" aria-label="Pilihan aplikasi, game, dan sosmed">
@@ -51,6 +51,10 @@ const rows=[pick(['chatgpt','gemini','adobe','spotify','capcut','youtube','netfl
   <Catalog/>
   <CinematicSequence/>
   <Blocks blocks={['trust','routes','community','steps','reseller','faq']}/>
+  <a class="wrap section panel prompt-shortcut" href="/prompts/">
+    <Icon name="Sparkles"/><span><strong>Prompt AI &amp; Agent Skill .md gratis</strong>
+    <span>Mulai dari riset kompetitor sampai kalender konten 30 hari.</span></span><Icon name="ArrowRight"/>
+  </a>
   <Posts posts={getAllBlogPosts().slice(0,3)} title="Artikel terbaru"/>
   <NextPageGate slot="gate"/>
   <script src="../scripts/hero-scene.ts"></script>
