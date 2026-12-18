@@ -1,0 +1,24 @@
+---
+import Icon from './Icon.astro';
+import {shop} from '@/data/site';
+const about = Astro.url.pathname==='/about/';
+---
+<a id="next-page-gate" href={about?shop:'/about/'}>
+  <span class="gate-hint">Terus gulir atau klik untuk lanjut</span>
+  <strong>{about?'Buka Web Shop':'Tentang AMC'} <Icon name="ArrowUpRight"/></strong>
+  <span class="gate-level" aria-hidden="true"><i></i></span>
+</a>
+<script src="../scripts/next-page-gate.ts"></script>
+<style is:global>
+  #next-page-gate{position:relative;isolation:isolate;display:grid;justify-items:center;align-content:center;text-align:center;overflow:hidden;min-height:clamp(260px,42svh,440px);background:linear-gradient(var(--card),var(--soft));color:var(--ink)}
+  #next-page-gate::before,#next-page-gate::after{content:"";position:absolute;inset:0;z-index:-1;background:url(/sky/cloud-0.webp) left bottom/46% 110% no-repeat;opacity:.75;transform:translateY(calc(12% - 24% * var(--charge,0)))}
+  #next-page-gate::after{background-image:url(/sky/cloud-1.webp);scale:-1 1}
+  [data-theme=dark] #next-page-gate::before,[data-theme=dark] #next-page-gate::after{opacity:.15}
+  #next-page-gate strong{display:flex;align-items:center;gap:.22em;font-size:clamp(36px,6vw,90px);letter-spacing:-.05em}
+  #next-page-gate .icon{width:.86em;height:.86em;transition:translate .28s}
+  #next-page-gate:hover .icon{translate:10% -10%}
+  #next-page-gate:focus-visible{outline-offset:-5px}
+  .gate-level{width:min(280px,65vw);height:4px;border-radius:6px;background:var(--rim);margin-top:14px}
+  .gate-level i{display:block;height:100%;background:var(--blue);transform:scaleX(var(--charge,0));transform-origin:left}
+  @media(prefers-reduced-motion:reduce){.gate-hint,.gate-level{display:none}}
+</style>

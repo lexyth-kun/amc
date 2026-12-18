@@ -11,6 +11,14 @@ Situs statis di [amc.web.id](https://amc.web.id) menggunakan Astro 5, Plus Jakar
 - `src/data/site.ts` berisi kanal resmi, tautan grup WhatsApp publik, panduan order, dan FAQ. Pisahkan Bot WA untuk order dari CS WhatsApp untuk bantuan.
 - `src/layouts/BaseLayout.astro` mengatur navigasi, pencarian, modal, dan metadata. Kebijakan keamanan dan cache berada di `public/_headers`. Kedua logo AMC asli dipakai langsung dari root.
 
+## Sky Ascent dan halaman Tentang
+
+Beranda dan `/about/` memakai `src/scripts/motion-core.ts` untuk membaca posisi scroll lokal, meredam gerak pointer, dan menghentikan frame ketika adegan keluar layar atau tab tersembunyi. Posisi scroll halaman tetap diatur browser. Gerbang footer menuju Tentang AMC, lalu Web Shop. Pengguna reduced motion dapat memakai tautan langsung tanpa perpindahan otomatis.
+
+- `CinematicSequence.astro` memakai katalog aktif dan preview yang sama dengan beranda. Saat menambah kategori, perbarui urutan kategori dan posisi di `cinematic-tunnel.ts`. Tes Sky Ascent membandingkan daftar slug di tur dengan seluruh katalog aktif.
+- `sky-renderer.ts` membentuk tekstur kerapatan awan sekali lalu memproyeksikannya pada enam kedalaman. Batas piksel dan DPR adaptif hanya berlaku untuk canvas. Tanpa WebGL2, dua lapisan CSS memakai aset awan header. Pada layar pendek atau reduced motion, gunakan pemilih kategori tanpa pin.
+- `review-archive.json` memuat sembilan kutipan dari `src/data/about.json` di commit `8180667`. Periksa kembali sumber kutipan di Web Shop sebelum memperbarui arsip.
+
 ## Build dan verifikasi
 
 Gunakan Node.js 22.12+ dan npm. Playwright menggunakan Chrome pada macOS atau Chromium Playwright di lingkungan lain.

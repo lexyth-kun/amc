@@ -1,0 +1,55 @@
+---
+import {active} from '@/data/catalog';
+import {shop} from '@/data/site';
+import Icon from './Icon.astro';
+import '@/styles/ascent.css';
+
+const groups=[
+  ['AI & Produktivitas','AI','Tulis, riset, dan atur pekerjaan sehari-hari.'],
+  ['Kreasi & Desain','Desain','Dari sketsa pertama sampai video siap tayang.'],
+  ['Hiburan & Musik','Hiburan','Temukan tempat menonton dan mendengarkan favoritmu.'],
+  ['VPN & Keamanan','VPN','Pilih VPN yang cocok untuk perangkatmu.'],
+  ['Buzzer Sosmed','Sosmed','Bandingkan layanan untuk tiap platform sosial.'],
+  ['Top Up Game','Game','Isi ulang sesuai game dan server yang kamu mainkan.']
+].map(([title,label,copy])=>({title,label,copy,items:active.filter(p=>p.category===title)}));
+---
+<section id="dunia-baru" class="cinematic-tunnel section" aria-label="Jelajahi layanan AMC">
+  <div id="cinematic-pin-stage">
+    <div class="atmosphere" aria-hidden="true">
+      <div class="cloud-bank"></div><div class="cloud-bank near"></div>
+      <canvas id="cinematic-canvas"></canvas>
+    </div>
+    <div class="flight-copy opening" data-stop>
+      <img src="/logo-amc.webp" loading="lazy" width="114" height="114" alt="AMC"/>
+      <h2>Masuk ke<br/>dunia baru.</h2>
+      <p>Jelajahi {active.length} layanan AMC di enam kategori.</p>
+      <a class="flight-skip" href="#setelah-langit">Lewati tur <Icon name="ChevronDown"/></a>
+    </div>
+    {groups.map(({items,title,copy})=>(
+      <div class="flight-copy world" data-stop hidden>
+        {[items.slice(0,Math.ceil(items.length/2)),items.slice(Math.ceil(items.length/2))].map((row,i)=>
+          <div class:list={['flight-arc',{'lower':i===1}]}>
+            {row.map(p=><button data-product={p.slug} aria-label={'Lihat paket '+p.name}>
+              <img src={p.logo} width="78" height="78" loading="lazy" alt=""/>
+              <span>{p.name}</span>
+            </button>)}
+          </div>
+        )}
+        <div class="flight-title"><h2>{title}</h2><p>{copy}</p></div>
+      </div>
+    ))}
+    <div class="flight-copy arrival" data-stop hidden>
+      <h2>Sudah tahu<br/>pilihanmu?</h2>
+      <p>Cek harga dan garansi sebelum mulai order.</p>
+      <div class="actions">
+        <a class="btn" href={shop}>Buka Web Shop <Icon name="ArrowUpRight"/></a>
+        <a class="btn alt" href="/produk/">Lihat semua produk</a>
+      </div>
+    </div>
+    <nav class="flight-nav" aria-label="Kategori layanan" hidden>
+      {groups.map(({label})=><button aria-pressed="false">{label}</button>)}
+    </nav>
+  </div>
+</section>
+<div id="setelah-langit" tabindex="-1"></div>
+<script src="../scripts/cinematic-tunnel.ts"></script>

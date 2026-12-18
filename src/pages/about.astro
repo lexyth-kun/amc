@@ -1,15 +1,57 @@
 ---
 import Base from '@/layouts/BaseLayout.astro';
-import Intro from '@/components/Intro.astro';
+import Icon from '@/components/Icon.astro';
+import NextPageGate from '@/components/NextPageGate.astro';
+import waves from '@/data/review-archive.json';
+import {shop,botWA} from '@/data/site';
+import '@/styles/about.css';
 import Blocks from '@/components/Blocks.astro';
 ---
 <Base title="Tentang Al Muthi Creative | AMC" description="Kenali Al Muthi Creative dan pendirinya, Adrian Ali Muthi. Temukan cara AMC melayani pemesanan aplikasi premium, top up game, dan layanan sosmed.">
-  <Intro kicker="Tentang kami" title="Al Muthi Creative" lead="Kami membantu kreator, pelajar, dan pemain game di Indonesia memilih layanan digital sesuai kebutuhan dan anggaran."/>
+  <header id="about-hero" class="intro" data-spheres-stage>
+    <div class="sky" aria-hidden="true"><i></i><i></i></div>
+    <canvas id="about-particles-canvas" aria-hidden="true" data-about-spheres></canvas>
+    <div class="wrap">
+      <div class="eyebrow">Tentang kami</div>
+      <h1>Al Muthi Creative</h1>
+      <p>Kami membantu kreator, pelajar, dan pemain game di Indonesia memilih layanan digital sesuai kebutuhan dan anggaran.</p>
+      <button id="pause" aria-label="Jeda animasi" aria-pressed="false"><Icon name="Pause"/></button>
+    </div>
+  </header>
   <section class="wrap section founder panel">
-    <img src="/adrian-founder.webp" alt="Adrian Ali Muthi" width="260" height="280"/>
+    <div id="founder-hologram-card">
+      <img src="/adrian-founder.webp" alt="Adrian Ali Muthi" width="260" height="280"/>
+      <canvas id="founder-hologram-canvas" data-photo-src="/adrian-founder.webp" aria-hidden="true"></canvas>
+    </div>
     <div><div class="eyebrow">Pendiri AMC</div><h2>Adrian Ali Muthi</h2>
     <p>Adrian merancang dan mengelola situs AMC, Web Shop, dan jalur pemesanan lewat bot. Tujuannya sederhana. Kamu bisa melihat biaya dan batas penggunaan setiap paket sebelum membayar.</p>
     <a class="more" href="/kontak/">Hubungi AMC</a></div>
   </section>
-  <Blocks blocks={['trust','routes']}/>
+  <Blocks blocks={['trust']}/>
+  <section id="ulasan-layanan" aria-label="Ulasan pembeli">
+    <div id="review-deck-stage" class="wrap">
+      <h2>Pengalaman pembeli</h2>
+      <div class="filters" role="group" aria-label="Layanan yang diulas" hidden>
+        {waves.map(({label})=><button aria-pressed="false">{label}</button>)}
+      </div>
+      <div class="review-deck">
+        {[0,1,2].map(i=><div class="review-flip">
+          {waves.map(({reviews})=><figure class="panel">
+            <figcaption><strong>{reviews[i].author}</strong>{reviews[i].service}</figcaption>
+            <blockquote>“{reviews[i].quote}”</blockquote>
+          </figure>)}
+        </div>)}
+      </div>
+      <a class="more" href={shop+'/#ulasan'}>Lihat ulasan di Web Shop <Icon name="ArrowUpRight"/></a>
+    </div>
+  </section>
+  <Blocks blocks={['routes']}/>
+  <section id="about-order-cta" data-spheres-stage>
+    <canvas data-about-spheres data-spheres-density="cta" aria-hidden="true"></canvas>
+    <div class="wrap"><h2>Siap mulai order?</h2>
+      <div class="actions"><a href={shop} class="btn">Buka Web Shop</a><a href={botWA} class="btn alt">Bot WhatsApp</a></div>
+    </div>
+  </section>
+  <NextPageGate slot="gate"/>
+  <script src="../scripts/about-experience.ts"></script>
 </Base>

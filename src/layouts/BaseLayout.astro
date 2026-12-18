@@ -82,7 +82,7 @@ const more = [['Semua kategori','/kategori/','Layers'],['Tentang AMC','/about/',
           <div><strong>Kontak resmi</strong>{contacts.filter(([name])=>!name.startsWith("Grup")&&!name.startsWith("Channel")).map(([name,tag,href])=><a href={href}>{name}<b>{tag}</b></a>)}</div>
         </div>
         <div class="footline"><span>© 2026 Al Muthi Creative</span><a href="#atas">Kembali ke atas <Icon name="ArrowUp"/></a></div>
-      </div>
+      </div><slot name="gate"/>
     </footer>
     <dialog id="drawer" aria-label="Navigasi seluler">
       <div class="bar"><strong>Jelajahi AMC</strong><button class="round close" aria-label="Tutup navigasi"><Icon name="X"/></button></div>

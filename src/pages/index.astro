@@ -3,6 +3,8 @@ import Base from '@/layouts/BaseLayout.astro';
 import Icon from '@/components/Icon.astro';
 import Highlights from '@/components/Highlights.astro';
 import Catalog from '@/components/Catalog.astro';
+import CinematicSequence from '@/components/CinematicSequence.astro';
+import NextPageGate from '@/components/NextPageGate.astro';
 import Posts from '@/components/Posts.astro';
 import Blocks from '@/components/Blocks.astro';
 import {active} from '@/data/catalog';
@@ -14,7 +16,7 @@ const rows=[pick(['chatgpt','gemini','adobe','spotify','capcut','youtube','netfl
   pick(['game-mlbb','buzzer-tiktok','game-roblox','game-freefire','buzzer-instagram','game-pubg','buzzer-telegram','game-valorant','game-genshin','buzzer-facebook','game-hok','buzzer-shopee'])];
 ---
 <Base title="Al Muthi Creative | Aplikasi Premium, AI & Top Up Game" description="Bandingkan paket ChatGPT, Gemini, Canva, Netflix, top up game, dan layanan sosmed di Al Muthi Creative. Bayar via QRIS 24 jam dan cek garansi per paket." graph={[faqSchema(faq.slice(0,4))]}>
-  <header class="hero">
+  <header class="hero" id="hero-scene">
     <div class="sky" aria-hidden="true">
       <i></i><i></i>
       <div class="orbits"><div></div><div></div><div></div></div>
@@ -47,6 +49,9 @@ const rows=[pick(['chatgpt','gemini','adobe','spotify','capcut','youtube','netfl
   </section>
   <Highlights/>
   <Catalog/>
+  <CinematicSequence/>
   <Blocks blocks={['trust','routes','community','steps','reseller','faq']}/>
   <Posts posts={getAllBlogPosts().slice(0,3)} title="Artikel terbaru"/>
+  <NextPageGate slot="gate"/>
+  <script src="../scripts/hero-scene.ts"></script>
 </Base>
