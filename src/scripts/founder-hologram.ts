@@ -1,3 +1,4 @@
+import {reduced as preference} from './motion-core';
 function createHologramPortraitTexture(
   img: HTMLImageElement,
   tint: 'primary' | 'ghost'
@@ -92,14 +93,15 @@ export function initFounderHologram(): void {
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
 
-  const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
   let reduced = preference.matches;
   const photoSrc = canvas.dataset.photoSrc || '';
   let width = 360;
   let height = 380;
-  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  let dpr = Math.min(window.devicePixelRatio || 1, 1.5);
   let visible = false;
   let rafId = 0;
+  let lastPaint = 0;
+  const frameInterval = innerWidth < 768 || navigator.hardwareConcurrency <= 4 ? 32 : 16;
 
   let targetNx = 0;
   let targetNy = 0;
@@ -122,7 +124,7 @@ export function initFounderHologram(): void {
     const rect = canvas.getBoundingClientRect();
     width = Math.max(260, rect.width);
     height = Math.max(280, rect.height);
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -131,6 +133,11 @@ export function initFounderHologram(): void {
   const drawHologram = (now: number) => {
     window.cancelAnimationFrame(rafId);
     if (!visible || reduced || document.hidden || document.documentElement.classList.contains('paused')) return;
+    if (now - lastPaint < frameInterval) {
+      rafId = requestAnimationFrame(drawHologram);
+      return;
+    }
+    lastPaint = now;
     ctx.clearRect(0, 0, width, height);
 
     currentNx += (targetNx - currentNx) * 0.1;
@@ -306,6 +313,7 @@ export function initFounderHologram(): void {
 
   preference.addEventListener('change', () => {
     reduced = preference.matches;
+    if (!reduced) resize();
     drawHologram(performance.now());
   });
   document.addEventListener('visibilitychange', () => drawHologram(performance.now()));
@@ -340,7 +348,7 @@ export function initFounderHologram(): void {
   const io = new IntersectionObserver(
     (entries) => {
       visible = Boolean(entries[0]?.isIntersecting);
-      if (visible) {
+      if (visible && !reduced && !document.hidden && !document.documentElement.classList.contains('paused')) {
         window.cancelAnimationFrame(rafId);
         rafId = window.requestAnimationFrame(drawHologram);
       } else {
@@ -351,5 +359,5 @@ export function initFounderHologram(): void {
   );
   io.observe(canvas);
 
-  window.addEventListener('resize', resize);
+  window.addEventListener('resize', () => { if (!reduced) resize(); });
 }

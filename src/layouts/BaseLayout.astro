@@ -25,6 +25,8 @@ const more = [['Semua kategori','/kategori/','Layers'],['Tentang AMC','/about/',
 <html lang="id" data-theme="light">
   <head>
     <meta charset="utf-8"/>
+    <script is:inline src="/amc-fx.js?v=20261218fx1"></script>
+    <link rel="stylesheet" href="/amc-fx.css?v=20261218fx1"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="theme-color" content="#dff4ff"/>
     <title>{title}</title>
@@ -65,6 +67,7 @@ const more = [['Semua kategori','/kategori/','Layers'],['Tentang AMC','/about/',
       </nav>
       <button data-search class="round" aria-label="Cari produk dan artikel" aria-keyshortcuts="/ Meta+k Control+k"><Icon name="Search"/></button>
       <button class="round" id="theme" aria-label="Aktifkan mode gelap"><Icon name="Moon"/></button>
+      <button type="button" class="round" data-amc-fx="icon" role="switch" aria-checked="false" aria-label="Efek animasi"></button>
       <a class="btn shop" href={shop}>Web Shop<Icon name="ArrowUpRight"/></a>
       <button class="round mobile" aria-label="Buka navigasi" id="hamburger" aria-controls="drawer" aria-expanded="false"><Icon name="Menu"/></button>
     </header>
@@ -85,7 +88,7 @@ const more = [['Semua kategori','/kategori/','Layers'],['Tentang AMC','/about/',
       </div><slot name="gate"/>
     </footer>
     <dialog id="drawer" aria-label="Navigasi seluler">
-      <div class="bar"><strong>Jelajahi AMC</strong><button class="round close" aria-label="Tutup navigasi"><Icon name="X"/></button></div>
+      <div class="bar"><strong>Jelajahi AMC</strong><button type="button" class="round" data-amc-fx="icon" role="switch" aria-checked="false" aria-label="Efek animasi"></button><button class="round close" aria-label="Tutup navigasi"><Icon name="X"/></button></div>
       <nav aria-label="Menu seluler">{[...nav,...more].map(([text,href])=><a href={href}>{text}</a>)}
         <a class="btn" href={shop}>Web Shop <Icon name="ArrowUpRight"/></a>
       </nav>

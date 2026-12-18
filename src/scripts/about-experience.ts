@@ -1,10 +1,10 @@
 import {initFounderHologram} from './founder-hologram';
 import {initAboutFluidParticles} from './about-particles';
 import {computeReviewDeckFlipState,waveIndexToScrollProgress} from '../utils/about-interactive';
-import {scene,reduced,revealSections} from './motion-core';
+import {scene,reduced,revealSections,whenEnabled} from './motion-core';
 
-initAboutFluidParticles();
-initFounderHologram();
+whenEnabled(initAboutFluidParticles);
+whenEnabled(initFounderHologram);
 revealSections();
 
 const track=document.querySelector<HTMLElement>('#ulasan-layanan')!;

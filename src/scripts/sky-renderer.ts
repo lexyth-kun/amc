@@ -157,7 +157,7 @@ export function skyRenderer(canvas:HTMLCanvasElement){
   const aspect=gl.getUniformLocation(clouds,'aspect'),pixelRatio=gl.getUniformLocation(particles,'dpr');
   // Clouds tolerate a lower resolution than text. Leave the DOM at native
   // resolution and adjust the drawing buffer only after sustained pressure.
-  let quality=1, slow=0, fast=0, samples=0;
+  let quality=navigator.hardwareConcurrency<=4 || innerWidth<768 ? .8 : 1, slow=0, fast=0, samples=0;
   return (p:number,x:number,y:number,dt:number)=>{
     if(dt>0){
       samples++;

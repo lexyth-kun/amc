@@ -1,3 +1,4 @@
+import {reduced as preference} from './motion-core';
 import {
   findSphereAtPoint,
   stepSphereParticlePhysics,
@@ -48,8 +49,7 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
   const stage = canvas.closest<HTMLElement>('[data-spheres-stage]') ?? canvas.parentElement;
   if (!ctx || !stage) return null;
 
-  const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const isMobile = window.innerWidth < 768;
+  const isMobile = window.innerWidth < 768 || navigator.hardwareConcurrency <= 4;
   const density = canvas.dataset.spheresDensity === 'cta' ? 'cta' : 'hero';
   const count =
     density === 'cta'
@@ -62,7 +62,7 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
 
   let width = 0;
   let height = 0;
-  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  let dpr = Math.min(window.devicePixelRatio || 1, 1.5);
   let visible = false;
   let paused = false;
   let rafId = 0;
@@ -82,7 +82,7 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
     const rect = canvas.getBoundingClientRect();
     width = Math.max(320, rect.width);
     height = Math.max(320, rect.height);
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -206,6 +206,10 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
   const render = (now: number) => {
     window.cancelAnimationFrame(rafId);
     if (preference.matches || paused || !visible || document.hidden) return;
+    if (isMobile && now - lastTime < 32) {
+      rafId = requestAnimationFrame(render);
+      return;
+    }
     const dt = Math.min(2, Math.max(0.4, (now - lastTime) / 16.667));
     lastTime = now;
 
@@ -246,7 +250,16 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
   canvas.dataset.sphereCount = String(spheres.length);
   render(performance.now());
 
-  preference.addEventListener('change', () => render(performance.now()));
+  preference.addEventListener('change', () => {
+    if (preference.matches) {
+      cancelAnimationFrame(rafId);
+      pointer.active = false;
+      releaseGrab();
+      return;
+    }
+    resize();
+    render(performance.now());
+  });
   document.addEventListener('visibilitychange', () => render(performance.now()));
 
   stage.addEventListener('pointerdown', (e) => {
@@ -287,6 +300,7 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
   stage.addEventListener(
     'pointermove',
     (e) => {
+      if (preference.matches || paused) return;
       const pos = getLocalPos(e.clientX, e.clientY);
       if (pointer.active) {
         pointer.vx = Math.max(-28, Math.min(28, pos.x - pointer.x));
@@ -319,7 +333,7 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
   const io = new IntersectionObserver(
     (entries) => {
       visible = Boolean(entries[0]?.isIntersecting);
-      if (visible && !paused) {
+      if (visible && !paused && !preference.matches) {
         lastTime = performance.now();
         window.cancelAnimationFrame(rafId);
         rafId = window.requestAnimationFrame(render);
@@ -332,6 +346,7 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
   io.observe(canvas);
 
   window.addEventListener('resize', () => {
+    if (preference.matches) return;
     resize();
     if (!paused) render(performance.now());
   });
@@ -339,7 +354,7 @@ function mountInteractiveSphereCanvas(canvas: HTMLCanvasElement): SphereInstance
   return {
     setPaused: (nextPaused: boolean) => {
       paused = nextPaused;
-      if (!paused && visible) {
+      if (!paused && visible && !preference.matches) {
         lastTime = performance.now();
         window.cancelAnimationFrame(rafId);
         rafId = window.requestAnimationFrame(render);

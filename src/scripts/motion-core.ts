@@ -1,4 +1,26 @@
-export const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+// All scene owners share the state resolved in the head, including OS defaults.
+const osMotion = matchMedia('(prefers-reduced-motion: reduce)');
+class MotionPreference extends EventTarget {
+  get matches() {
+    const value = document.documentElement.dataset.amcSeasonalFx;
+    return value ? value === 'off' : osMotion.matches;
+  }
+}
+export const reduced = new MotionPreference();
+let last = reduced.matches;
+function syncMotion() {
+  if (last === reduced.matches) return;
+  last = reduced.matches;
+  reduced.dispatchEvent(new Event('change'));
+}
+window.addEventListener('amc:seasonal-change', syncMotion);
+osMotion.addEventListener('change', syncMotion);
+
+// Do not allocate canvas textures on a cold start with effects disabled.
+export function whenEnabled(init: () => void) {
+  if (!reduced.matches) return init();
+  reduced.addEventListener('change', init, { once: true });
+}
 export const clamp = (x:number) => Math.min(1, Math.max(0,x));
 
 // Each scene sleeps between gestures. A sticky stage is measured against its
@@ -9,6 +31,7 @@ export function scene(track:HTMLElement, stage:HTMLElement,
   let x=0, y=0, tx=0, ty=0, progress=0;
   function draw(now:number) {
     frame=0;
+    if(reduced.matches) return;
     const rect=track.getBoundingClientRect();
     const travel=track===stage ? rect.height : rect.height-stage.offsetHeight;
     const target=clamp(-rect.top/Math.max(1,travel));
@@ -30,6 +53,7 @@ export function scene(track:HTMLElement, stage:HTMLElement,
   function reset(){
     cancelAnimationFrame(frame);
     frame=last=0;
+    if(reduced.matches) x=y=tx=ty=0;
     fresh=true;
     wake();
   }

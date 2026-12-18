@@ -16,22 +16,31 @@ let render:ReturnType<typeof skyRenderer>=null;
 let tried=false;
 
 function prepareRenderer(){
-  if(tried || document.hidden || !track.classList.contains('pinned')) return;
+  if(reduced.matches || tried || document.hidden || !track.classList.contains('pinned')) return;
   tried=true;
   try{render=skyRenderer(canvas)}catch{render=null}
   canvas.hidden=!render;
   stage.dataset.renderer=render?'webgl2':'css';
 }
 
+let idle=0, scheduled=0;
 const prepare=new IntersectionObserver(([entry])=>{
-  if(!entry.isIntersecting) return;
+  if(reduced.matches || !entry.isIntersecting) return;
   prepare.disconnect();
   stage.querySelectorAll('img').forEach(image=>{image.loading='eager'});
   // Compile the shaders near the approach. Only the visible stage draws frames.
-  if(window.requestIdleCallback) window.requestIdleCallback(prepareRenderer,{timeout:300});
-  else requestAnimationFrame(prepareRenderer);
+  if(window.requestIdleCallback) idle=window.requestIdleCallback(prepareRenderer,{timeout:300});
+  else scheduled=requestAnimationFrame(prepareRenderer);
 },{rootMargin:'1350px'});
-prepare.observe(track);
+function approach(){
+  prepare.disconnect();
+  if(idle) window.cancelIdleCallback(idle);
+  cancelAnimationFrame(scheduled);
+  idle=scheduled=0;
+  if(!reduced.matches && !tried) prepare.observe(track);
+}
+approach();
+reduced.addEventListener('change',approach);
 
 function select(index:number){
   if(index===current) return;
@@ -46,6 +55,7 @@ function activate(){
   const pinned=roomy.matches&&!reduced.matches;
   track.classList.toggle('pinned',pinned);
   canvas.hidden=!pinned||!render;
+  stage.dataset.renderer=pinned && render?'webgl2':'css';
   controls.hidden=false;
   if(!pinned){
     select(1);

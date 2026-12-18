@@ -460,3 +460,21 @@ del{margin-right:6px;text-decoration-thickness:1.4px}
   .community a{border-bottom:none;padding:20px 0 8px}
   .community a:last-child{padding-bottom:20px;border-bottom:1px solid var(--line)}
 }
+
+html[data-amc-seasonal-fx="off"] { scroll-behavior: auto !important }
+html[data-amc-seasonal-fx="off"] *,
+html[data-amc-seasonal-fx="off"] *::before,
+html[data-amc-seasonal-fx="off"] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+html[data-amc-seasonal-fx="off"] :is(#pause,.track [aria-hidden],[data-about-spheres],#founder-hologram-canvas) { display:none }
+html[data-amc-seasonal-fx="off"] .rail { overflow-x:auto; mask-image:none; padding:6px 14px }
+html[data-amc-seasonal-fx="off"] :is(.floats,#founder-hologram-card) { transform:none !important }
+#drawer [data-amc-fx] { margin-left:auto }
+.navbar button[data-amc-fx] { width:44px; height:44px }
+@media(max-width:420px) {
+  .navbar { gap:4px; padding-inline:8px }
+  .navbar .round, .navbar button[data-amc-fx] { width:40px; min-height:40px; height:40px }
+}

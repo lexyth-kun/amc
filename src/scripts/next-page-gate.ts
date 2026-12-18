@@ -4,6 +4,11 @@ import {reduced} from './motion-core';
 const gate=document.querySelector<HTMLAnchorElement>('#next-page-gate')!;
 let charge=0, last=0, frame=0, navigating=false;
 let touchY:number|undefined;
+reduced.addEventListener('change',()=>{
+  cancelAnimationFrame(frame);
+  frame=0;
+  paint(0);
+});
 function bottom(){
   return !reduced.matches && !document.querySelector('dialog[open]') &&
     isAtDocumentBottom(scrollY,innerHeight,document.documentElement.scrollHeight,4);

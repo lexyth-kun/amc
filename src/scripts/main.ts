@@ -1,3 +1,4 @@
+import {reduced} from './motion-core';
 import {formatRupiah as rp} from '../utils/format';
 const el = <T extends HTMLElement=HTMLElement>(selector:string)=>document.querySelector<T>(selector)!;
 const all = (selector:string)=>Array.from(document.querySelectorAll<HTMLElement>(selector));
@@ -219,8 +220,15 @@ const hide=()=>root.classList.remove('cursor');
 document.addEventListener('pointerleave',hide);
 window.addEventListener('blur',hide);
 fine.addEventListener('change',hide);
+reduced.addEventListener('change',()=>{
+  if(!reduced.matches) return;
+  cancelAnimationFrame(raf);
+  raf=0;
+  hide();
+  floats?.style.removeProperty('transform');
+});
 document.addEventListener('pointermove',e=>{
-  if(!fine.matches||e.pointerType!=='mouse'||!(e.target instanceof Element)||e.target.closest('dialog,input,select'))return hide();
+  if(reduced.matches||!fine.matches||e.pointerType!=='mouse'||!(e.target instanceof Element)||e.target.closest('dialog,input,select'))return hide();
   x=e.clientX;y=e.clientY;
   if(!root.classList.contains('cursor')){rx=x;ry=y;root.classList.add('cursor');}
   root.classList.toggle('hot',!!e.target.closest('button,a,summary'));
