@@ -29,17 +29,12 @@ describe('Katalog AMC',()=>{
     for(const r of expected){
       const plan=plans.find(v=>v.sku===r.sku);
       expect(plan).toMatchObject({service:r.service,regular:Number(r.amount),note:r.warranty_note.trim(),instant:r.fulfillment==='INSTANT'});
-      if(!['AMC-0011','AMC-0018'].includes(r.sku))expect(plan?.label).toBe(r.package.trim().replace(/\s+/g,' '));
+      if(r.sku!=='AMC-0011')expect(plan?.label).toBe(r.package.trim().replace(/\s+/g,' '));
     }
   });
-  it('applies only eight NET prices to the selected variants',()=>{
-    expect(sales).toHaveLength(8);
-    expect(plans.filter(v=>v.price<v.regular)).toHaveLength(8);
-    const prices=[[20000,13000],[35000,23000],[35000,25000],[60000,29000],[40000,33000],[60000,49000],[120000,109000],[350000,303000]];
-    sales.forEach((sale,i)=>{
-      const plan=plans.find(v=>v.sku===sale.sku)!;
-      expect([plan.regular,plan.price]).toEqual(prices[i]);
-    });
+  it('shows regular prices only while NET promos run on the Telegram bot',()=>{
+    expect(sales).toHaveLength(0);
+    expect(plans.filter(v=>v.price!==v.regular)).toHaveLength(0);
     expect(formatRupiah(1050000)).toBe('Rp1.050.000');
   });
   it('keeps unavailable services out of offers and search',()=>{
@@ -50,8 +45,10 @@ describe('Katalog AMC',()=>{
   });
   it('publishes the corrected Gemini invite and new plans without overstating coverage',()=>{
     const find=(sku:string)=>plans.find(v=>v.sku==='AMC-'+sku)!;
-    expect(find('0018').label).toContain('3 Bulan Invite');
-    expect(find('0019').label).toContain('1 Tahun Invite');
+    expect(find('0018')).toMatchObject({label:'3 Bulan Invite · Full Garansi (Email Kamu)',regular:25000,price:25000});
+    expect(find('0019')).toMatchObject({label:'10 Bulan Invite - Email Kamu',regular:75000,price:75000});
+    expect(plans.some(v=>v.sku==='AMC-0020')).toBe(false);
+    expect(plans.filter(v=>v.service==='Gemini AI Pro').map(v=>v.sku)).toEqual(['AMC-0018','AMC-0019']);
     expect(find('0258')).toMatchObject({price:60000,service:'Gemini AI Ultra'});
     expect(find('0258').label).toContain('1 Bulan Invite · No Garansi');
     expect(find('0257')).toMatchObject({service:'VPN Surfshark',label:'1 Bulan',price:25000});

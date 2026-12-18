@@ -67,7 +67,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
           headers: ['Kategori', 'Contoh Layanan Populer', 'Keunggulan di AMC'],
           rows: [
             ['AI & Produktivitas', 'ChatGPT Plus, Claude Pro, Gemini AI Pro, Zoom, Drive', 'Update model 2026 terbaru (GPT-6.2, Opus 5.5, Gemini 4)'],
-            ['Desain & Editing', 'Adobe CC, Adobe Express, Canva Pro, CapCut Pro, Alight Motion, Wink', 'Harga coret NET untuk paket pilihan'],
+            ['Desain & Editing', 'Adobe CC, Adobe Express, Canva Pro, CapCut Pro, Alight Motion, Wink', 'Promo berkala via Bot Telegram @AMC_Bluebot'],
             ['Streaming & Musik', 'Netflix, YouTube Premium, Spotify', 'Pilih akses dan durasi yang sesuai perangkat'],
             ['VPN & Keamanan', 'ExpressVPN, Surfshark VPN, GetContact Premium', 'Protokol Lightway/WireGuard No-Logs & proteksi spam'],
             ['Buzzer Sosmed', 'Instagram, TikTok, Shopee, Facebook, Telegram', '100% aman tanpa password, tanpa OTP, tanpa akses admin'],
@@ -404,7 +404,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     excerpt:
       'Permintaan akun AI, editing, streaming, dan top up game terus meroket setiap bulan. Pelajari cara memulai usaha reseller digital modal ringan dengan dukungan ekosistem AMC.',
     quickAnswer:
-      'Untuk menjadi reseller Al Muthi Creative, pilih Join Reseller di Bot WhatsApp. Daftar dengan biaya sekali bayar Rp25.000 atau deposit awal Rp50.000 yang bisa digunakan untuk belanja. Harga coret NET tidak bisa digabung dengan diskon reseller.',
+      'Untuk menjadi reseller Al Muthi Creative, pilih Join Reseller di Bot WhatsApp. Daftar dengan biaya sekali bayar Rp25.000 atau deposit awal Rp50.000 yang bisa digunakan untuk belanja. Harga promo dari Bot Telegram tidak bisa digabung dengan diskon reseller.',
     quickFacts: [
       { label: 'Katalog Siap Jual', value: '41+ Layanan (AI, Desain, Streaming, Game, Buzzer)' },
       { label: 'Keunggulan Reseller', value: 'Checkout 1 Detik via Saldo AMC & Bot WA 24 Jam' },

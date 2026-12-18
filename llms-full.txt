@@ -1,6 +1,6 @@
 # Al Muthi Creative (AMC)
 
-Aplikasi premium dan AI, top up game, dan layanan sosmed. Bayar dengan QRIS 24 jam. Garansi mengikuti varian. Harga coret NET tidak dapat digabung dengan diskon reseller.
+Aplikasi premium dan AI, top up game, dan layanan sosmed. Bayar dengan QRIS 24 jam. Garansi mengikuti varian. Promo berkala dibagikan melalui Bot Telegram @AMC_Bluebot dan Channel @infoamc0.
 
 ## Kanal resmi
 
@@ -54,16 +54,16 @@ https://amc.web.id/llms-full.txt
 
 - [ChatGPT](https://amc.web.id/produk/chatgpt/) mulai Rp25.000
   - ChatGPT Go Sharing · 1 Bulan · Rp25.000 · Cek ketentuan garansi sebelum bayar
-  - ChatGPT Plus Sharing · 1 Bulan · Rp49.000 · Cek ketentuan garansi sebelum bayar
+  - ChatGPT Plus Sharing · 1 Bulan · Rp60.000 · Cek ketentuan garansi sebelum bayar
   - ChatGPT Plus Private · 1 Bulan · Rp190.000 · Cek ketentuan garansi sebelum bayar
 
-- [Claude Pro](https://amc.web.id/produk/claude/) mulai Rp109.000
-  - Claude Pro Sharing · 1 Bulan · Rp109.000 · Cek ketentuan garansi sebelum bayar
+- [Claude Pro](https://amc.web.id/produk/claude/) mulai Rp120.000
+  - Claude Pro Sharing · 1 Bulan · Rp120.000 · Cek ketentuan garansi sebelum bayar
 
-- [Gemini AI](https://amc.web.id/produk/gemini/) mulai Rp23.000
-  - Gemini AI Pro · 3 Bulan Invite · Full Garansi (Email Kamu) · Rp23.000 · Full Garansi sesuai durasi
+- [Gemini AI](https://amc.web.id/produk/gemini/) mulai Rp25.000
+  - Gemini AI Pro · 3 Bulan Invite · Full Garansi (Email Kamu) · Rp25.000 · Full Garansi sesuai durasi
   - Gemini AI Ultra · 1 Bulan Invite · No Garansi (Email Kamu) · Rp60.000 · No Garansi · Via Invite ke email Google kamu
-  - Gemini AI Pro · 1 Tahun Invite - Email Kamu · Rp75.000 · Cek ketentuan garansi sebelum bayar
+  - Gemini AI Pro · 10 Bulan Invite - Email Kamu · Rp75.000 · Cek ketentuan garansi sebelum bayar
 
 - [Discord Nitro](https://amc.web.id/produk/discord/) mulai Rp20.000
   - 1 Bulan (Code Redeem) · Rp20.000 · Simpan rekaman penukaran pertama.
@@ -87,21 +87,21 @@ https://amc.web.id/llms-full.txt
 - [Adobe Creative Cloud](https://amc.web.id/produk/adobe/) mulai Rp125.000
   - 1 Bulan · Rp125.000 · All Apps 20+ · Full garansi sesuai durasi
   - 2 Bulan · Rp200.000 · All Apps 20+ · Full garansi sesuai durasi
-  - 4 Bulan · Rp303.000 · All Apps 20+ · Full garansi sesuai durasi
+  - 4 Bulan · Rp350.000 · All Apps 20+ · Full garansi sesuai durasi
   - 1 Tahun · Rp1.050.000 · All Apps 20+ · Full garansi sesuai durasi
 
-- [Adobe Express](https://amc.web.id/produk/adobe-express/) mulai Rp29.000
-  - Adobe Express 1 Tahun · Rp29.000 · Cek ketentuan garansi sebelum bayar
+- [Adobe Express](https://amc.web.id/produk/adobe-express/) mulai Rp60.000
+  - Adobe Express 1 Tahun · Rp60.000 · Cek ketentuan garansi sebelum bayar
 
-- [Canva Pro / Edu](https://amc.web.id/produk/canva/) mulai Rp13.000
-  - Pro Head 1 Bulan · Rp13.000 · Support all device · Full garansi sesuai durasi paket
+- [Canva Pro / Edu](https://amc.web.id/produk/canva/) mulai Rp20.000
+  - Pro Head 1 Bulan · Rp20.000 · Support all device · Full garansi sesuai durasi paket
   - Pro Head 3 Bulan · Rp55.000 · Support all device · Full garansi sesuai durasi paket
   - Edu Member · Rp200.000 · Support all device · Full garansi sesuai durasi paket
   - Edu Head · Rp750.000 · Support all device · Full garansi sesuai durasi paket
 
 - [CapCut Pro](https://amc.web.id/produk/capcut/) mulai Rp10.000
   - Team · 7 Hari · Rp10.000 · Maksimal login 1–2 device · Full garansi sesuai durasi
-  - Team · 30 Hari · Rp33.000 · Maksimal login 1–2 device · Full garansi sesuai durasi
+  - Team · 30 Hari · Rp40.000 · Maksimal login 1–2 device · Full garansi sesuai durasi
 
 - [Alight Motion](https://amc.web.id/produk/alight/) mulai Rp10.000
   - 1 Tahun · Rp10.000 · Cek ketentuan garansi sebelum bayar
@@ -112,8 +112,8 @@ https://amc.web.id/llms-full.txt
 - [Meitu](https://amc.web.id/produk/meitu/) mulai Rp25.000
   - 1 Bulan · Rp25.000 · Cek ketentuan garansi sebelum bayar
 
-- [Netflix Premium](https://amc.web.id/produk/netflix/) mulai Rp25.000
-  - Premium Sharing · 1 Bulan · Rp25.000 · Cek ketentuan garansi sebelum bayar
+- [Netflix Premium](https://amc.web.id/produk/netflix/) mulai Rp35.000
+  - Premium Sharing · 1 Bulan · Rp35.000 · Cek ketentuan garansi sebelum bayar
   - Premium Private · 1 Bulan · Rp50.000 · Cek ketentuan garansi sebelum bayar
 
 - [YouTube Premium](https://amc.web.id/produk/youtube/) mulai Rp25.000
@@ -394,15 +394,15 @@ Data apa yang diperlukan untuk top up game? Siapkan ID pemain dan server atau zo
 
 Apa arti refill pada layanan sosmed? Refill adalah pengisian ulang jika jumlah turun dalam periode yang tertulis. Pertahankan akun dan konten publik, jangan ganti username atau membuat pesanan ganda. Paket No Refill tidak mencakup pengisian ulang.
 
-Apakah promo NET bisa digabung dengan diskon reseller? Harga coret NET adalah harga akhir. Diskon reseller tidak berlaku lagi untuk paket yang sudah mendapat promo NET.
+Di mana saya bisa mendapatkan promo AMC? Promo berkala dibagikan langsung melalui Bot Telegram @AMC_Bluebot dan Channel Telegram @infoamc0. Harga promo adalah harga akhir dan tidak dapat digabung dengan diskon reseller. Harga di situs ini adalah harga reguler.
 
 ## Artikel
 
 - [Cara Buat Animasi Video AI Pakai Claude (Remotion, Manim & Motion Graphics 2026)](https://amc.web.id/blogs/cara-buat-animasi-video-ai-pakai-claude-remotion-manim/) Tutorial cara buat animasi video AI 60fps pakai Claude Pro (Opus 5.5 & Sonnet 5.5) dengan Remotion dan Manim. Order Claude Pro di amc.web.id/order.
-Cara membuat animasi video AI pakai Claude di 2026 adalah memanfaatkan Claude Pro (Opus 5.5 atau Sonnet 5.5) untuk menulis kode animasi berbasis Remotion (React/TypeScript) untuk video explainer, UI showcase, dan Reels/TikTok, atau Manim (Python) untuk animasi matematika dan edukasi. Kamu cukup jelaskan alur adegan (storyboard), pratinjau langsung di browser, lalu render ke MP4 60fps. Dapatkan Claude Pro resmi bergaransi mulai Rp109.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.
+Cara membuat animasi video AI pakai Claude di 2026 adalah memanfaatkan Claude Pro (Opus 5.5 atau Sonnet 5.5) untuk menulis kode animasi berbasis Remotion (React/TypeScript) untuk video explainer, UI showcase, dan Reels/TikTok, atau Manim (Python) untuk animasi matematika dan edukasi. Kamu cukup jelaskan alur adegan (storyboard), pratinjau langsung di browser, lalu render ke MP4 60fps. Dapatkan Claude Pro resmi bergaransi mulai Rp120.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.
 Apakah pemula tanpa pengalaman coding React bisa buat animasi video pakai Claude + Remotion? Bisa! Claude akan menuliskan seluruh kode komponen adegan sekaligus perintah terminal langkah demi langkah. Kamu cukup menyalin hasil error (jika ada) kembali ke Claude agar diperbaiki otomatis.
 Apakah hasil video animasi dari Remotion dan Manim bebas watermark? 100% bebas watermark dan dapat langsung diunggah untuk konten YouTube, TikTok, Instagram Reels, hingga video iklan bisnis komersial.
-Di mana bisa berlangganan Claude Pro murah tanpa kartu kredit di Indonesia? Kamu bisa membeli Claude Pro resmi bergaransi penuh mulai Rp109.000/bulan bayar QRIS di amc.web.id/order atau melalui tombol Order Via Bot WA AMC.
+Di mana bisa berlangganan Claude Pro murah tanpa kartu kredit di Indonesia? Kamu bisa membeli Claude Pro resmi bergaransi penuh mulai Rp120.000/bulan bayar QRIS di amc.web.id/order atau melalui tombol Order Via Bot WA AMC.
 
 - [Cara Buat Animasi Video AI & Motion Graphics Pakai OpenAI Codex dan ChatGPT Plus (GPT-6.2)](https://amc.web.id/blogs/cara-buat-animasi-video-ai-pakai-codex-dan-chatgpt-plus/) Panduan membuat animasi video AI dan visualisasi data otomatis pakai OpenAI Codex dan ChatGPT Plus GPT-6.2. Beli akun hemat di amc.web.id/order.
 Untuk membuat animasi video AI memakai OpenAI Codex di ChatGPT Plus (GPT-6.2 Astra & Sol), kamu dapat menugaskan Codex membangun kode animasi Remotion, skrip Python Manim/MoviePy, sekaligus pipeline FFmpeg otomatis untuk memotong klip, memasang subtitle dinamis, dan merender banyak variasi video iklan sekaligus. Akses ChatGPT Plus Private bergaransi penuh tanpa kartu kredit tersedia di amc.web.id/order atau Bot WhatsApp 24 jam AMC.
@@ -411,16 +411,16 @@ Bisakah saya memakai Codex untuk membuat video animasi tanpa menginstal software
 Bagaimana cara beli ChatGPT Plus tanpa kartu kredit? Cukup pesan melalui amc.web.id/order atau klik tombol Order Via Bot WA AMC lalu bayar menggunakan QRIS lokal.
 
 - [Cara Buat Animasi Video AI, Motion Web & Veo 3 Pakai Google Antigravity + Gemini AI Pro](https://amc.web.id/blogs/cara-buat-animasi-video-ai-pakai-google-antigravity-gemini/) Tutorial buat animasi video AI dan video sinematik Veo 3 dengan Google Antigravity (AGY) dan Gemini 4. Beli Gemini AI Pro di amc.web.id/order.
-Cara buat animasi video AI pakai Google Antigravity (AGY) adalah memanfaatkan platform agentic Google Antigravity (IDE, Antigravity 2.0, atau CLI agy) untuk merancang animasi Remotion, Three.js 3D, atau GSAP, lalu membiarkan agen memeriksa sendiri hasil visualnya lewat fitur browser bawaan sebelum merender MP4. Padukan dengan Gemini AI Pro (Gemini 4 & Veo 3 + Google Drive 2TB mulai Rp23.000 di amc.web.id/order atau Bot WhatsApp 24 jam AMC) untuk klip video sinematik AI.
+Cara buat animasi video AI pakai Google Antigravity (AGY) adalah memanfaatkan platform agentic Google Antigravity (IDE, Antigravity 2.0, atau CLI agy) untuk merancang animasi Remotion, Three.js 3D, atau GSAP, lalu membiarkan agen memeriksa sendiri hasil visualnya lewat fitur browser bawaan sebelum merender MP4. Padukan dengan Gemini AI Pro (Gemini 4 & Veo 3 + Google Drive 2TB mulai Rp25.000 di amc.web.id/order atau Bot WhatsApp 24 jam AMC) untuk klip video sinematik AI.
 Apakah Google Antigravity bisa menjalankan proyek Remotion, Three.js, dan FFmpeg sekaligus? Ya, Antigravity memiliki akses terminal, manajemen file, dan browser preview bawaan sehingga bisa menginstal paket, merender video, hingga mengecek hasilnya dalam satu alur kerja.
 Apakah penyimpanan Google Drive 2TB dari Gemini AI Pro cukup untuk menyimpan aset video 4K? Sangat lega! Ruang 2TB mampu menampung ratusan gigabyte aset mentah, klip Veo 3, dan file render final langsung di akun Google pribadimu.
 Bagaimana cara memesan Gemini AI Pro di Al Muthi Creative? Buka amc.web.id/order lalu pilih Gemini AI Pro, atau klik tombol Order Via Bot WA AMC dan ketik "gemini".
 
 - [Cara Buat Website Pakai Claude AI dari Nol Sampai Online Gratis (HTML, Astro & Cloudflare Pages)](https://amc.web.id/blogs/cara-buat-website-pakai-claude-dari-nol-sampai-online/) Panduan cara buat website profesional, landing page UMKM, dan toko online pakai Claude Pro sampai live di Cloudflare Pages. Order di amc.web.id/order.
-Cara buat website pakai Claude AI dari nol sampai online di 2026 terdiri dari 5 tahap: (1) rancang struktur halaman, palet warna, dan teks copywriting di Claude Pro (Opus 5.5 / Sonnet 5.5), (2) minta Claude membangun kode HTML/CSS/JS atau Astro + Tailwind CSS yang responsif mobile, (3) uji tampilan langsung lewat Claude Artifacts atau server lokal, (4) unggah kode ke GitHub, dan (5) hubungkan ke Cloudflare Pages agar website online gratis berkecepatan tinggi. Dapatkan Claude Pro resmi mulai Rp109.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.
+Cara buat website pakai Claude AI dari nol sampai online di 2026 terdiri dari 5 tahap: (1) rancang struktur halaman, palet warna, dan teks copywriting di Claude Pro (Opus 5.5 / Sonnet 5.5), (2) minta Claude membangun kode HTML/CSS/JS atau Astro + Tailwind CSS yang responsif mobile, (3) uji tampilan langsung lewat Claude Artifacts atau server lokal, (4) unggah kode ke GitHub, dan (5) hubungkan ke Cloudflare Pages agar website online gratis berkecepatan tinggi. Dapatkan Claude Pro resmi mulai Rp120.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.
 Apakah saya harus mengerti bahasa pemrograman untuk membuat website pakai Claude? Tidak wajib. Pemula bisa memakai bahasa Indonesia sehari-hari untuk menjelaskan desain dan fitur yang diinginkan, lalu mengikuti panduan unggah ke Cloudflare Pages yang dituliskan Claude.
 Berapa biaya hosting website statis hasil buatan Claude? Gratis 100% di Cloudflare Pages atau GitHub Pages dengan bandwidth kencang! Kamu hanya perlu membayar biaya domain (sekitar Rp50.000-Rp150.000/tahun) bila ingin memakai alamat domain sendiri.
-Apakah versi Claude gratis cukup untuk membuat website multi-halaman? Untuk 1 halaman sederhana kadang cukup, tetapi untuk website lengkap dengan banyak revisi dan halaman blog SEO, Claude Pro (Rp109.000/bulan di AMC) jauh lebih nyaman tanpa sering terhenti limit pesan.
+Apakah versi Claude gratis cukup untuk membuat website multi-halaman? Untuk 1 halaman sederhana kadang cukup, tetapi untuk website lengkap dengan banyak revisi dan halaman blog SEO, Claude Pro (Rp120.000/bulan di AMC) jauh lebih nyaman tanpa sering terhenti limit pesan.
 
 - [Cara Buat Aplikasi Web, Android & iOS Pakai Claude Pro & Claude Code Tanpa Pusing Coding Manual](https://amc.web.id/blogs/cara-buat-aplikasi-android-ios-web-pakai-claude-code/) Tutorial cara buat aplikasi kasir UMKM, aplikasi Android/iOS, dan web app SaaS pakai Claude Pro dan Claude Code. Beli Claude Pro di amc.web.id/order.
 Kamu bisa membuat aplikasi web, Android, hingga iOS memakai Claude Pro dan Claude Code dengan cara: (1) tulis dokumen spesifikasi fitur singkat (PRD), (2) pilih stack ramah AI seperti Next.js + Supabase untuk Web App/PWA atau Expo (React Native) / Flutter untuk Android & iOS, (3) minta Claude menyusun arsitektur database, backend, serta layar UI per fitur secara bertahap sambil menulis tes otomatis. Aktifkan Claude Pro hemat bergaransi di amc.web.id/order atau Bot WhatsApp 24 jam AMC.
@@ -443,7 +443,7 @@ Di mana tempat beli Gemini AI Pro, Claude Pro, dan ChatGPT Plus hemat di Indones
 - [Tren Vibe Coding 2026: Perbandingan Claude Code vs OpenAI Codex vs Google Antigravity](https://amc.web.id/blogs/vibe-coding-2026-claude-vs-codex-vs-google-antigravity/) Perbandingan lengkap developer 2026: Claude Code (Opus 5.5) vs OpenAI Codex (GPT-6.2) vs Google Antigravity (AGY) untuk bikin web, app, dan animasi.
 Tiga pilar utama tren Vibe Coding 2026 adalah: (1) Claude Code / Claude Pro (Opus 5.5 & Sonnet 5.5) sebagai juara kualitas kode bersih, estetika UI web, dan refactoring besar; (2) OpenAI Codex / ChatGPT Plus (GPT-6.2 Astra & Sol) sebagai juara delegasi tugas paralel berbasis cloud GitHub dan skrip otomasi; serta (3) Google Antigravity (AGY) sebagai juara orkestrasi multi-agent lengkap dengan browser visual QA otomatis dan integrasi Gemini 4. Semua langganan AI pendukungnya tersedia hemat di amc.web.id/order atau Bot WhatsApp 24 jam AMC.
 Apakah pemula tanpa latar belakang IT bisa ikut tren vibe coding 2026? Sangat bisa! Mulailah dari hal paling visual seperti membuat website profil atau animasi video pendek, lalu naik bertahap ke aplikasi web dengan database.
-Jika hanya memilih satu langganan AI dulu untuk vibe coding, mana yang paling pas? Untuk budget paling hemat mulai dari Gemini AI Pro (mulai Rp23.000), atau langsung ambil Claude Pro (Rp109.000/bulan) untuk kualitas antarmuka dan penulisan kode paling rapi.
+Jika hanya memilih satu langganan AI dulu untuk vibe coding, mana yang paling pas? Untuk budget paling hemat mulai dari Gemini AI Pro (mulai Rp25.000), atau langsung ambil Claude Pro (Rp120.000/bulan) untuk kualitas antarmuka dan penulisan kode paling rapi.
 Bisakah membeli Claude Pro, ChatGPT Plus, dan Gemini AI Pro sekaligus di AMC? Bisa! Seluruh layanan AI flagship tersedia dalam satu katalog resmi di amc.web.id/order dan Bot WhatsApp 24 jam AMC.
 
 - [Cara Buat Video AI Sinematik & Iklan Produk Pakai Gemini Veo 3, Grok Imagine 1.5 & CapCut Pro](https://amc.web.id/blogs/cara-buat-video-ai-sinematik-veo-3-grok-imagine-capcut/) Tutorial buat video AI sinematik realistis dan iklan UMKM pakai Gemini Veo 3, Grok Imagine 1.5, plus finishing 4K CapCut Pro di amc.web.id/order.
@@ -453,7 +453,7 @@ Lebih bagus Veo 3 atau Grok Imagine Video 1.5? Veo 3 sangat kuat dalam pencahaya
 Di mana beli semua tools video AI tersebut dalam satu tempat? Cek ketersediaan masing-masing aplikasi di amc.web.id/order sebelum memesan. Grok AI belum tersedia.
 
 - [Cara Buat Landing Page 3D Interaktif ala Studio Kreatif Pakai Claude Pro, Three.js & GSAP](https://amc.web.id/blogs/cara-buat-landing-page-3d-interaktif-pakai-claude-threejs/) Pelajari cara bikin landing page 3D interaktif dengan scroll sinematik ala studio kreatif memakai Claude Pro, Three.js, GSAP ScrollTrigger, dan Astro.
-Cara membuat landing page 3D interaktif yang tetap ringan dan berperingkat SEO tinggi adalah menggabungkan Astro (HTML statis super cepat), GSAP ScrollTrigger + Lenis untuk animasi scroll sinematik, serta Three.js yang di-lazy-load dengan fallback Canvas 2D untuk perangkat mobile. Dengan Claude Pro (Opus 5.5 & Sonnet 5.5, Rp109.000/bln di amc.web.id/order atau Bot WhatsApp 24 jam AMC), kamu dapat merancang arsitektur ini secara bersih bahkan tanpa menguasai matematika WebGL dari nol.
+Cara membuat landing page 3D interaktif yang tetap ringan dan berperingkat SEO tinggi adalah menggabungkan Astro (HTML statis super cepat), GSAP ScrollTrigger + Lenis untuk animasi scroll sinematik, serta Three.js yang di-lazy-load dengan fallback Canvas 2D untuk perangkat mobile. Dengan Claude Pro (Opus 5.5 & Sonnet 5.5, Rp120.000/bln di amc.web.id/order atau Bot WhatsApp 24 jam AMC), kamu dapat merancang arsitektur ini secara bersih bahkan tanpa menguasai matematika WebGL dari nol.
 Apakah website 3D dengan Three.js aman untuk SEO Google? Sangat aman selama konten utama (heading H1/H2, deskripsi produk, FAQ, dan tautan internal) berada pada elemen HTML semantik asli dan kanvas 3D berfungsi sebagai lapisan visual yang di-lazy-load.
 Bisakah Claude Pro membuat efek kursor interaktif dan transisi antar halaman? Ya, Claude Opus 5.5 dan Sonnet 5.5 sangat mahir menulis animasi GSAP, efek tombol magnetik, dan transisi antar rute yang halus.
 Di mana saya bisa berlangganan Claude Pro hemat untuk belajar bikin web 3D? Pesan langsung di amc.web.id/order atau melalui tombol Order Via Bot WA AMC dengan pembayaran QRIS.
@@ -462,7 +462,7 @@ Di mana saya bisa berlangganan Claude Pro hemat untuk belajar bikin web 3D? Pesa
 Kamu bisa membangun Bot WhatsApp toko online otomatis 24 jam menggunakan Node.js + database ringan SQLite dengan bantuan Claude Pro (untuk merancang alur percakapan & struktur kode bersih) dan OpenAI Codex (untuk otomasi pengujian serta skrip perintah admin stok). Lengkapi kebutuhan langganan Claude Pro & ChatGPT Plus Private bergaransi di amc.web.id/order, atau rasakan sendiri contoh nyatanya lewat Bot WhatsApp 24 jam AMC.
 Apakah membuat Bot WhatsApp membutuhkan server mahal? Tidak. Bot berbasis Node.js dan SQLite sangat hemat memori dan dapat berjalan stabil 24 jam pada VPS Linux entry-level.
 Apakah saya bisa mencoba langsung bagaimana respons Bot WhatsApp 24 Jam AMC bekerja? Tentu! Klik tombol Order Via Bot WA di bawah artikel ini lalu ketik "menu" untuk melihat langsung alur bot otomatis Al Muthi Creative.
-AI mana yang paling enak dipakai untuk membuat kode bot WhatsApp? Claude Pro (Rp109.000/bulan) sangat bagus untuk merancang alur percakapan dan arsitektur kode rapi, sementara ChatGPT Plus Private (Rp190.000/bulan) unggul untuk debugging dan otomasi tes dengan Codex.
+AI mana yang paling enak dipakai untuk membuat kode bot WhatsApp? Claude Pro (Rp120.000/bulan) sangat bagus untuk merancang alur percakapan dan arsitektur kode rapi, sementara ChatGPT Plus Private (Rp190.000/bulan) unggul untuk debugging dan otomasi tes dengan Codex.
 
 - [20+ Prompt Siap Pakai Claude, Codex & Google Antigravity (Bikin Animasi Video, Website & Aplikasi)](https://amc.web.id/blogs/daftar-prompt-claude-codex-antigravity-bikin-animasi-website-aplikasi/) Kumpulan prompt siap pakai untuk Claude Pro, OpenAI Codex, dan Google Antigravity guna membuat animasi video AI, website SEO, aplikasi, dan bot WA.
 Kunci prompt terbaik untuk Claude, OpenAI Codex, dan Google Antigravity di 2026 adalah menyertakan 4 elemen: peran & stack teknis, spesifikasi desain/durasi terukur, larangan pola klise, serta syarat verifikasi otomatis (build, unit test, dan cek visual). Gunakan template prompt siap pakai di bawah ini bersama Claude Pro, ChatGPT Plus Private, atau Gemini AI Pro bergaransi penuh dari amc.web.id/order atau Bot WhatsApp 24 jam AMC.
@@ -489,19 +489,19 @@ Apa yang terjadi jika akun Sharing melanggar aturan ubah password? Sesuai syarat
 Bagaimana cara upgrade dari Sharing ke Private? Kamu bisa langsung memesan paket ChatGPT Plus Private kapan saja melalui amc.web.id/order atau mengetik "chatgpt" di Bot WA AMC.
 
 - [Cara Langganan Claude Pro Murah di Indonesia: Akses Opus 5.5, Sonnet 5.5 & Fable 5.2](https://amc.web.id/blogs/cara-langganan-claude-pro-murah-indonesia-opus-sonnet/) Cara beli dan langganan Claude Pro murah di Indonesia bayar QRIS. Nikmati Claude Opus 5.5, Sonnet 5.5 1M konteks, dan Fable 5.2 di amc.web.id/order.
-Kamu bisa berlangganan Claude Pro di Indonesia tanpa kartu kredit melalui Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp AMC mulai Rp109.000/bulan. Paket ini membuka akses ke Claude Opus 5.5, Sonnet 5.5 dengan konteks 1 juta token, Fable 5.2, serta Haiku 5.5 dengan pembayaran QRIS dan garansi penuh.
+Kamu bisa berlangganan Claude Pro di Indonesia tanpa kartu kredit melalui Al Muthi Creative (amc.web.id/order) atau Bot WhatsApp AMC mulai Rp120.000/bulan. Paket ini membuka akses ke Claude Opus 5.5, Sonnet 5.5 dengan konteks 1 juta token, Fable 5.2, serta Haiku 5.5 dengan pembayaran QRIS dan garansi penuh.
 Apakah Claude Pro di AMC cocok untuk coding dan skripsi? Sangat cocok. Claude Opus 5.5 dan Sonnet 5.5 adalah dua model unggulan yang banyak dipilih programmer untuk debugging kode serta mahasiswa untuk merangkum jurnal panjang.
 Apakah saya perlu VPN untuk memakai Claude Pro di Indonesia? Claude dapat diakses langsung dari Indonesia tanpa VPN. Namun jika kamu butuh privasi tambahan saat bekerja di Wi-Fi publik, AMC juga menyediakan ExpressVPN dan Surfshark VPN.
 Bagaimana jika ada kendala login di tengah masa langganan? Semua paket Claude Pro di AMC dilindungi full garansi sesuai masa aktif. Hubungi CS 24 Jam (+62 851-1712-0101) dengan nomor invoice untuk penanganan cepat.
 
 - [Cara Beli Adobe Creative Cloud All Apps Murah & Bergaransi (Photoshop, Premiere, After Effects)](https://amc.web.id/blogs/cara-beli-adobe-creative-cloud-all-apps-murah-resmi/) Beli Adobe Creative Cloud All Apps 20+ (Photoshop, Premiere, After Effects, Firefly AI 2026) mulai Rp125rb/bulan bayar QRIS di amc.web.id/order.
-Adobe Creative Cloud All Apps di AMC tersedia mulai Rp125.000 untuk satu bulan. Paket empat bulan mendapat harga NET Rp303.000. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC dan bayar dengan QRIS.
+Adobe Creative Cloud All Apps di AMC tersedia mulai Rp125.000 untuk satu bulan. Paket empat bulan tersedia seharga Rp350.000. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC dan bayar dengan QRIS.
 Apakah Generative Fill Photoshop dan Adobe Firefly berjalan di paket Adobe CC AMC? Ya, seluruh fitur AI berbasis cloud termasuk Generative Fill, Generative Expand, dan Adobe Firefly aktif penuh.
 Bisakah Adobe CC ini diinstal di MacBook M1/M2/M3/M4 dan Windows? Bisa. Kamu mengunduh aplikasi resmi langsung dari Adobe Creative Cloud Desktop sehingga sepenuhnya kompatibel dengan Windows dan macOS Apple Silicon maupun Intel.
 Apakah garansinya penuh jika terjadi kendala lisensi di tengah bulan? Ya, seluruh paket Adobe Creative Cloud di Al Muthi Creative dilengkapi garansi penuh selama masa aktif dengan dukungan CS 24 Jam.
 
-- [Cara Beli Netflix Premium 4K UHD Murah di Indonesia: Anti On-Hold, Profil Sendiri & Garansi](https://amc.web.id/blogs/cara-beli-netflix-premium-4k-murah-anti-on-hold/) Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp25rb Sharing hingga Private di amc.web.id/order.
-Netflix Premium tersedia dalam paket Sharing Rp25.000 NET atau Private Rp50.000 untuk satu bulan. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC. Periksa profil dan batas perangkat sebelum membayar.
+- [Cara Beli Netflix Premium 4K UHD Murah di Indonesia: Anti On-Hold, Profil Sendiri & Garansi](https://amc.web.id/blogs/cara-beli-netflix-premium-4k-murah-anti-on-hold/) Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp35rb Sharing hingga Private di amc.web.id/order.
+Netflix Premium tersedia dalam paket Sharing Rp35.000 atau Private Rp50.000 untuk satu bulan. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC. Periksa profil dan batas perangkat sebelum membayar.
 Apakah Netflix dari AMC bisa ditonton di Smart TV dan Apple TV? Bisa! Pastikan kamu memilih varian yang mendukung Smart TV (seperti paket Private HP & TV atau Premium Penuh) saat checkout di amc.web.id/order.
 Apakah film Netflix bisa diunduh untuk ditonton offline saat perjalanan? Ya, fitur download offline tersedia di aplikasi resmi Netflix pada smartphone dan tablet.
 Bagaimana jika akun tiba-tiba keluar atau terkendala di minggu kedua? Selama mengikuti aturan profil (tidak mengubah kata sandi dan profil pengguna lain), kamu cukup chat CS 24 Jam AMC (+62 851-1712-0101) dengan nomor invoice untuk perbaikan atau penggantian segera.
@@ -519,7 +519,7 @@ Untuk layanan invite seperti Canva atau Gemini, di mana saya kirim email saya? B
 Bagaimana jika saya lebih suka melihat tampilan katalog web? Kamu bisa langsung membuka website amc.web.id/order kapan saja untuk berbelanja dengan tampilan visual lengkap.
 
 - [ChatGPT Plus vs Claude Pro vs Gemini AI Pro 2026: Mana AI Terbaik untuk Kamu?](https://amc.web.id/blogs/chatgpt-plus-vs-claude-pro-vs-gemini-pro-terbaik-2026/) Perbandingan jujur ChatGPT Plus (GPT-6.2), Claude Pro (Opus 5.5), dan Gemini AI Pro 2TB untuk coding, skripsi, konten, dan bisnis. Cek di AMC.
-Di tahun 2026, pilih ChatGPT Plus Private (Rp190.000/bulan di AMC) untuk asisten serba bisa dengan privasi total (GPT-6.2 Astra & Sol), pilih Claude Pro (Rp109.000/bulan) untuk kualitas coding dan penulisan panjang paling rapi (Opus 5.5 & Sonnet 5.5), atau pilih Gemini AI Pro (mulai Rp23.000/3 bulan) jika butuh ekosistem Google Docs/Gmail, video AI Veo 3, dan bonus penyimpanan Google Drive 2TB. Ketiganya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.
+Di tahun 2026, pilih ChatGPT Plus Private (Rp190.000/bulan di AMC) untuk asisten serba bisa dengan privasi total (GPT-6.2 Astra & Sol), pilih Claude Pro (Rp120.000/bulan) untuk kualitas coding dan penulisan panjang paling rapi (Opus 5.5 & Sonnet 5.5), atau pilih Gemini AI Pro (mulai Rp25.000/3 bulan) jika butuh ekosistem Google Docs/Gmail, video AI Veo 3, dan bonus penyimpanan Google Drive 2TB. Ketiganya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.
 Jika budget di bawah Rp50.000, AI berbayar mana yang paling direkomendasikan? Gemini AI Pro adalah pilihan paling bernilai di bawah Rp50.000 karena sudah mendukung lini Gemini 4 terbaru, aktivasi invite email pribadi, dan integrasi Google One.
 Apakah saya bisa beli ChatGPT, Claude, dan Gemini sekaligus di satu tempat? ChatGPT, Claude, dan Gemini tersedia di amc.web.id/order dan Bot WA AMC. Stok mengikuti varian yang aktif.
 Apakah semua paket AI di AMC bergaransi? Ya, paket bertanda Full Garansi dilindungi penuh selama masa aktif dengan dukungan tim CS 24 Jam AMC.
@@ -530,11 +530,11 @@ Apakah top up MLBB di AMC aman dari risiko diamond minus atau banned? 100% aman.
 Apakah bisa top up MLBB jam 1 pagi saat reset event skin? Bisa! Sistem Web Shop amc.web.id/order dan Bot WA AMC aktif otomatis 24 jam penuh.
 Bagaimana jika diamond belum masuk setelah 5 menit? Simpan bukti transaksi QRIS dan nomor invoice lalu hubungi CS 24 Jam AMC (+62 851-1712-0101) agar segera dicek dan dibantu.
 
-- [Adobe Creative Cloud vs Adobe Express 2026: Perbedaan Fitur Firefly AI, Harga & Cara Pilih](https://amc.web.id/blogs/adobe-cc-vs-adobe-express-perbedaan-dan-harga-2026/) Bingung pilih Adobe CC (Rp125rb/bln) atau Adobe Express (Rp29rb/thn)? Bandingkan fitur Firefly, kebutuhan spek laptop, dan harga di amc.web.id/order.
-Adobe Creative Cloud (Rp125.000/bulan di AMC) cocok bagi profesional yang butuh 20+ aplikasi desktop berat seperti Photoshop, Premiere Pro, dan After Effects. Sementara Adobe Express (hanya Rp29.000 untuk 1 Tahun penuh di AMC) berjalan ringan di browser dan HP dengan Firefly Quick Actions, template sosmed, dan hapus latar belakang instan. Keduanya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.
+- [Adobe Creative Cloud vs Adobe Express 2026: Perbedaan Fitur Firefly AI, Harga & Cara Pilih](https://amc.web.id/blogs/adobe-cc-vs-adobe-express-perbedaan-dan-harga-2026/) Bingung pilih Adobe CC (Rp125rb/bln) atau Adobe Express (Rp60rb/thn)? Bandingkan fitur Firefly, kebutuhan spek laptop, dan harga di amc.web.id/order.
+Adobe Creative Cloud (Rp125.000/bulan di AMC) cocok bagi profesional yang butuh 20+ aplikasi desktop berat seperti Photoshop, Premiere Pro, dan After Effects. Sementara Adobe Express (hanya Rp60.000 untuk 1 Tahun penuh di AMC) berjalan ringan di browser dan HP dengan Firefly Quick Actions, template sosmed, dan hapus latar belakang instan. Keduanya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.
 Apakah Adobe Express bisa membuka file PSD Photoshop atau AI Illustrator? Ya, Adobe Express terintegrasi native dengan format PSD dan AI sehingga kamu bisa memodifikasi aset desain dari desainer grafis langsung di browser.
 Apakah Adobe Express 1 Tahun di AMC bergaransi? Ya, paket Adobe Express 1 Tahun dilengkapi garansi penuh AMC dengan dukungan CS 24 Jam.
-Bagaimana cara memesan Adobe Express Rp29.000/tahun? Kunjungi amc.web.id/order lalu pilih Adobe Express atau chat Bot WA AMC untuk checkout QRIS instan.
+Bagaimana cara memesan Adobe Express Rp60.000/tahun? Kunjungi amc.web.id/order lalu pilih Adobe Express atau chat Bot WA AMC untuk checkout QRIS instan.
 
 - [Jasa Buzzer Instagram Aman Tanpa Password: Tambah Followers, Likes & Views Reels Terpercaya](https://amc.web.id/blogs/jasa-buzzer-instagram-aman-tanpa-password-followers-likes/) Tingkatkan kredibilitas akun bisnis dengan jasa buzzer Instagram aman tanpa password. Tambah followers, likes, dan views Reels di amc.web.id/order.
 Al Muthi Creative menyediakan layanan Buzzer Instagram (followers, likes, dan views Feed/Reels/Story) yang 100% aman tanpa pernah meminta kata sandi akunmu. Kamu cukup mengirimkan username atau tautan postingan publik (akun tidak diprivat), pilih paket transparan di amc.web.id/order atau Bot WhatsApp AMC, bayar via QRIS, dan pengerjaan langsung diproses dengan dukungan Admin 24 Jam.
@@ -542,20 +542,20 @@ Apakah layanan Buzzer Instagram AMC meminta password akun saya? Sama sekali tida
 Apakah akun saya harus dibuka publik selama pengerjaan? Ya, akun wajib dalam status publik dan username tidak diganti selama proses berlangsung agar sistem dapat mengirimkan interaksi ke target yang benar.
 Bisa konsultasi paket yang cocok untuk peluncuran produk baru? Bisa! Kamu bisa melihat katalog paket langsung di amc.web.id/order atau bertanya ke CS 24 Jam AMC.
 
-- [Cara Beli Gemini AI Pro Murah dengan Bonus Google Drive 2TB & Veo 3 (Invite Email Pribadi)](https://amc.web.id/blogs/cara-beli-gemini-ai-pro-murah-google-one-2tb-veo-3/) Beli Gemini AI Pro (Gemini 4) invite resmi ke email pribadi plus Google Drive 2TB dan Veo 3 mulai Rp23.000 bayar QRIS di amc.web.id/order.
-Gemini AI Pro tersedia melalui undangan ke email Google kamu. Paket 3 bulan berharga Rp23.000 setelah promo NET, sementara paket 1 tahun Rp75.000. Gemini AI Ultra 1 bulan adalah paket terpisah dengan harga Rp60.000 dan status No Garansi.
+- [Cara Beli Gemini AI Pro Murah dengan Bonus Google Drive 2TB & Veo 3 (Invite Email Pribadi)](https://amc.web.id/blogs/cara-beli-gemini-ai-pro-murah-google-one-2tb-veo-3/) Beli Gemini AI Pro (Gemini 4) invite resmi ke email pribadi plus Google Drive 2TB dan Veo 3 mulai Rp25.000 bayar QRIS di amc.web.id/order.
+Gemini AI Pro tersedia melalui undangan ke email Google kamu. Paket 3 bulan berharga Rp25.000, sementara paket 10 bulan Rp75.000. Gemini AI Ultra 1 bulan adalah paket terpisah dengan harga Rp60.000 dan status No Garansi.
 Apakah file Google Drive 2TB saya bisa dilihat oleh penjual atau anggota lain? Tidak. Ruang penyimpanan di grup Google One bersifat sepenuhnya pribadi. Tidak ada anggota lain maupun admin grup yang dapat melihat file, foto, atau riwayat chat Gemini milikmu.
 Bagaimana jika email saya pernah bergabung ke grup keluarga Google sebelumnya? Google membatasi perpindahan grup keluarga sekali dalam 12 bulan. Jika akun lama terkena batas perpindahan, kamu cukup menggunakan email Gmail lain atau membeli Gmail Fresh siap pakai di AMC.
 Apakah paket Gemini AI Pro di AMC ada garansinya? Ya, pilih varian Full Garansi agar seluruh masa aktif dilindungi jaminan penggantian atau perbaikan dari tim CS 24 Jam AMC.
 
 - [Perbedaan Netflix Sharing vs Private (HP & Smart TV): Aturan Household, Harga & Tips Aman](https://amc.web.id/blogs/perbedaan-netflix-sharing-vs-private-hp-tv/) Pahami perbedaan Netflix Sharing vs Private untuk HP dan Smart TV, aturan Household 2026, serta tips pilih paket paling awet di amc.web.id/order.
-Netflix Sharing (mulai Rp25.000/bulan) lebih hemat dan diutamakan untuk perangkat mobile (HP/tablet) karena penggunaan bersama, sedangkan Netflix Private (mulai Rp50.000 untuk profil privat hingga paket penuh) menawarkan kebebasan lebih stabil untuk HP, laptop, dan Smart TV dengan risiko tabrakan layar minimal. Cek stok live keduanya di amc.web.id/order atau Bot WA AMC.
+Netflix Sharing (mulai Rp35.000/bulan) lebih hemat dan diutamakan untuk perangkat mobile (HP/tablet) karena penggunaan bersama, sedangkan Netflix Private (mulai Rp50.000 untuk profil privat hingga paket penuh) menawarkan kebebasan lebih stabil untuk HP, laptop, dan Smart TV dengan risiko tabrakan layar minimal. Cek stok live keduanya di amc.web.id/order atau Bot WA AMC.
 Apakah saya bisa menonton di Smart TV jika membeli paket Android Only? Tidak disarankan. Paket khusus Android dioptimalkan untuk perangkat mobile. Untuk Smart TV, pilih paket Private HP & TV di amc.web.id/order.
 Apakah profil saya punya PIN sendiri agar riwayat tidak tercampur? Ya, pada paket profil pribadi di AMC kamu mendapatkan profil sendiri lengkap dengan PIN agar rekomendasi film tetap sesuai seleramu.
 Bagaimana cara order cepat paket Netflix Private? Buka amc.web.id/order atau ketik "netflix" di Bot WA AMC lalu pilih varian Private HP & TV.
 
-- [Cara Beli CapCut Pro Murah & Aman: Ekspor Video 4K 60fps & AI Auto-Caption Tanpa Watermark](https://amc.web.id/blogs/cara-beli-capcut-pro-murah-tanpa-watermark-4k/) Cara beli CapCut Pro Team murah dan bergaransi penuh mulai Rp10rb (7 hari) dan Rp33rb NET (30 hari), bukan Mod APK! Order di amc.web.id/order.
-CapCut Pro Team tersedia untuk 7 hari seharga Rp10.000 atau 30 hari dengan harga promo NET Rp33.000. Pilih durasi sesuai jadwal edit, bayar lewat QRIS, dan simpan salinan proyek di perangkatmu.
+- [Cara Beli CapCut Pro Murah & Aman: Ekspor Video 4K 60fps & AI Auto-Caption Tanpa Watermark](https://amc.web.id/blogs/cara-beli-capcut-pro-murah-tanpa-watermark-4k/) Cara beli CapCut Pro Team murah dan bergaransi penuh mulai Rp10rb (7 hari) dan Rp40rb (30 hari), bukan Mod APK! Order di amc.web.id/order.
+CapCut Pro Team tersedia untuk 7 hari seharga Rp10.000 atau 30 hari seharga Rp40.000. Pilih durasi sesuai jadwal edit, bayar lewat QRIS, dan simpan salinan proyek di perangkatmu.
 Apakah CapCut Pro dari AMC bisa dipakai di iPhone (iOS) dan Laptop? Bisa. Karena menggunakan akun resmi bukan file modifikasi, akun CapCut Pro dapat login di aplikasi asli Android, iPhone/iPad, Windows, maupun MacBook.
 Apakah fitur AI Auto-Caption bahasa Indonesia berfungsi penuh? Ya, seluruh fitur AI berbasis server seperti Auto-Caption, AI Vocal Isolation, dan Efek Pro terbuka 100%.
 Bagaimana jika akun CapCut Pro bermasalah sebelum 30 hari? Akun CapCut Pro di AMC dilengkapi Full Garansi. Cukup hubungi CS 24 Jam (+62 851-1712-0101) dengan nomor invoice untuk penanganan cepat.
@@ -566,8 +566,8 @@ Apakah Grok AI di AMC bisa dipakai di HP dan laptop? Paket Grok AI belum tersedi
 Apakah pembelian SuperGrok di AMC mendapat garansi? Saat ini tidak ada paket Grok AI aktif. Cek ketentuan paket yang tersedia di snk.amc.web.id.
 Bisa bayar pakai Dana, GoPay, atau transfer BCA? Bisa. QRIS AMC menerima pembayaran otomatis dari seluruh e-wallet dan mobile banking di Indonesia.
 
-- [Cara Beli Canva Pro Murah & Aman di Indonesia: Canva AI Studio, Brand Kit & Affinity](https://amc.web.id/blogs/cara-beli-canva-pro-murah-aman-full-garansi/) Cara beli Canva Pro murah di Indonesia mulai Rp13rb NET via QRIS. Buka Canva AI Studio, Affinity, Brand Kit, dan Magic Studio di amc.web.id/order.
-Paket Canva Pro Head satu bulan tersedia seharga Rp13.000 NET di Al Muthi Creative. Periksa perbedaan peran Head dan Member di katalog dan pastikan email yang digunakan untuk bergabung sudah benar.
+- [Cara Beli Canva Pro Murah & Aman di Indonesia: Canva AI Studio, Brand Kit & Affinity](https://amc.web.id/blogs/cara-beli-canva-pro-murah-aman-full-garansi/) Cara beli Canva Pro murah di Indonesia mulai Rp20rb via QRIS. Buka Canva AI Studio, Affinity, Brand Kit, dan Magic Studio di amc.web.id/order.
+Paket Canva Pro Head satu bulan tersedia seharga Rp20.000 di Al Muthi Creative. Periksa perbedaan peran Head dan Member di katalog dan pastikan email yang digunakan untuk bergabung sudah benar.
 Apakah desain saya di Canva Pro bisa dilihat anggota tim lain? Tidak, selama kamu tidak memilih opsi "Bagikan dengan Tim". Secara bawaan desain yang kamu buat tetap berada di ruang pribadi kecuali kamu bagikan secara manual.
 Apakah bisa perpanjang di email Canva yang sama bulan berikutnya? Bisa! Kamu cukup order ulang di amc.web.id/order atau Bot WA AMC menggunakan email yang sama.
 Apa bedanya Canva Pro Member dan Canva Pro Head? Canva Pro Member menikmati semua fitur Pro untuk pemakaian sendiri, sedangkan Canva Pro Head memiliki kendali sebagai ketua tim yang dapat mengundang anggota lain.
@@ -622,8 +622,8 @@ Apakah bisa top up VP tengah malam sebelum store reset? Bisa, layanan berjalan 2
 
 - [Rekomendasi AI Coding Terbaik untuk Programmer & Developer Indonesia 2026](https://amc.web.id/blogs/rekomendasi-ai-coding-terbaik-developer-indonesia/) Ulasan AI coding terbaik 2026: Claude Opus 5.5, ChatGPT GPT-6.2 Sol, dan Gemini 4 Carbon. Bandingkan performa dan harga hemat di amc.web.id/order.
 Tiga AI coding terbaik di 2026 adalah Claude Pro (Opus 5.5 & Sonnet 5.5) untuk refactoring kode bersih dan konteks 1 juta token, ChatGPT Plus Private (GPT-6.2 Astra & Sol) untuk arsitektur kompleks dan privasi repositori pribadi, serta Gemini AI Pro (Gemini 4 Carbon & Hydrogen) untuk analisis multimodal dan iterasi cepat. Developer Indonesia bisa berlangganan hemat bayar QRIS di amc.web.id/order atau Bot WA AMC.
-Jika hanya mampu langganan satu AI untuk coding, pilih Claude Pro atau ChatGPT Plus? Pilih Claude Pro jika fokus utamamu adalah menulis kode bersih lintas banyak berkas dengan biaya lebih hemat (Rp109.000/bulan). Pilih ChatGPT Plus Private (Rp190.000/bulan) jika kamu mengutamakan akun pribadi penuh dengan privasi kode mutlak.
-Apakah Gemini 4 juga bagus untuk programmer pemula? Sangat bagus. Gemini AI Pro mudah dijangkau mulai Rp23.000 dan mampu menjelaskan pesan error, tangkapan layar kode, serta logika algoritma langkah demi langkah.
+Jika hanya mampu langganan satu AI untuk coding, pilih Claude Pro atau ChatGPT Plus? Pilih Claude Pro jika fokus utamamu adalah menulis kode bersih lintas banyak berkas dengan biaya lebih hemat (Rp120.000/bulan). Pilih ChatGPT Plus Private (Rp190.000/bulan) jika kamu mengutamakan akun pribadi penuh dengan privasi kode mutlak.
+Apakah Gemini 4 juga bagus untuk programmer pemula? Sangat bagus. Gemini AI Pro mudah dijangkau mulai Rp25.000 dan mampu menjelaskan pesan error, tangkapan layar kode, serta logika algoritma langkah demi langkah.
 Bagaimana cara order akun AI developer di AMC? Buka amc.web.id/order atau kirim pesan ke Bot WA AMC lalu ketik nama layanan seperti "claude" atau "chatgpt".
 
 - [Cara Beli ExpressVPN Murah di Indonesia: Protokol Lightway Cepat, Aman Wi-Fi Publik & No-Logs](https://amc.web.id/blogs/cara-beli-expressvpn-murah-indonesia-protokol-lightway/) Cara beli ExpressVPN murah dan bergaransi di Indonesia bayar QRIS tanpa kartu kredit. Protokol Lightway cepat dan No-Logs resmi di amc.web.id/order.
@@ -693,7 +693,7 @@ Apakah bisa bayar UC PUBG pakai GoPay, Dana, atau transfer BRI/BCA? Bisa! Pembay
 Berapa lama proses UC masuk setelah pembayaran berhasil? Proses pengiriman berlangsung otomatis sekitar 1 sampai 3 menit selama 24 jam penuh.
 
 - [Cara Beli Google Drive 2TB / Google One Murah & Aman untuk Backup Foto dan Kerja](https://amc.web.id/blogs/cara-beli-google-drive-2tb-google-one-murah-aman/) Penyimpanan Gmail dan Google Photos penuh? Pelajari cara beli Google Drive 2TB / Google One murah, privat, dan aman bayar QRIS di amc.web.id/order.
-Kamu dapat memperluas kapasitas Google Drive, Gmail, dan Google Photos hingga 2TB dengan biaya jauh lebih hemat melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC. Tersedia layanan Google Drive / Google One serta paket bundling Gemini AI Pro + Drive 2TB (mulai Rp23.000) yang diaktifkan via invite ke email pribadimu sehingga seluruh file tetap 100% rahasia.
+Kamu dapat memperluas kapasitas Google Drive, Gmail, dan Google Photos hingga 2TB dengan biaya jauh lebih hemat melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC. Tersedia layanan Google Drive / Google One serta paket bundling Gemini AI Pro + Drive 2TB (mulai Rp25.000) yang diaktifkan via invite ke email pribadimu sehingga seluruh file tetap 100% rahasia.
 Apakah data saya hilang jika masa aktif Google One habis? File tidak langsung terhapus seketika, tetapi kamu tidak bisa mengunggah file baru atau menerima email sampai kuota diperpanjang kembali atau ruang dikosongkan. Kamu bisa memperpanjang dengan mudah di AMC sebelum masa aktif berakhir.
 Apakah ruang penyimpanan berlaku untuk backup WhatsApp di Android? Ya, kuota Google One langsung terhubung dengan pencadangan WhatsApp, Google Photos, Gmail, dan Google Drive di akun Gmail yang sama.
 Bisa bayar pakai transfer bank lokal atau QRIS? Ya, semua transaksi di amc.web.id/order dan Bot WA AMC mendukung QRIS lokal 24 jam.
@@ -759,16 +759,16 @@ Apa beda HBO Max Standar dan Premium? HBO Max Standar menyajikan streaming Full 
 Apakah bisa order kedua layanan sekaligus lewat Bot WA? Bisa! Hubungi Bot WhatsApp AMC lalu ketik "hbo" atau cek seluruh katalog di amc.web.id/order.
 
 - [Peluang Usaha Reseller Aplikasi Premium & Top Up Game dengan Bot Otomatis dan Saldo AMC](https://amc.web.id/blogs/peluang-reseller-aplikasi-premium-dan-top-up-game-saldo-amc/) Ingin penghasilan tambahan jadi reseller aplikasi premium dan top up game tanpa stok ribet? Pakai Bot 24 Jam dan Saldo AMC di amc.web.id/order.
-Untuk menjadi reseller Al Muthi Creative, pilih Join Reseller di Bot WhatsApp. Daftar dengan biaya sekali bayar Rp25.000 atau deposit awal Rp50.000 yang bisa digunakan untuk belanja. Harga coret NET tidak bisa digabung dengan diskon reseller.
+Untuk menjadi reseller Al Muthi Creative, pilih Join Reseller di Bot WhatsApp. Daftar dengan biaya sekali bayar Rp25.000 atau deposit awal Rp50.000 yang bisa digunakan untuk belanja. Harga promo dari Bot Telegram tidak bisa digabung dengan diskon reseller.
 Produk apa yang paling cepat laku untuk reseller pemula? Canva Pro, CapCut Pro, YouTube Premium, Spotify Premium, Gemini AI Pro, Netflix, dan Top Up Diamond Mobile Legends merupakan layanan dengan perputaran tercepat setiap hari.
 Apakah ada paket khusus yang cocok dijual kembali oleh reseller? Untuk stok dan pembelian dalam jumlah besar, hubungi admin. Gunakan paket yang tercantum di Web Shop dan patuhi batas penggunaan pada tiap produk.
 Bagaimana cara mulai mendaftar atau memesan sebagai reseller? Langsung buat akun di amc.web.id/order untuk mulai transaksi dan isi Saldo AMC, atau cek katalog lengkapnya di Bot WA AMC.
 
 - [Paket Aplikasi Wajib Content Creator TikTok, Reels & YouTube 2026 (Budget di Bawah Rp100 Ribu)](https://amc.web.id/blogs/paket-aplikasi-wajib-content-creator-tiktok-reels-hemat/) Rekomendasi stack wajib content creator TikTok, Reels, dan YouTube 2026: CapCut Pro, Canva Pro, Wink VIP, dan Gemini AI Pro di amc.web.id/order.
-Contoh kombinasi kreator di AMC mencakup Gemini AI Pro 3 bulan Rp23.000, Canva Pro Head 1 bulan Rp13.000, CapCut Pro Team 30 hari Rp33.000, dan Wink VIP 7 hari Rp7.000. Total awal Rp76.000 dengan harga promo NET dan masa akses berbeda.
+Contoh kombinasi kreator di AMC mencakup Gemini AI Pro 3 bulan Rp25.000, Canva Pro Head 1 bulan Rp20.000, CapCut Pro Team 30 hari Rp40.000, dan Wink VIP 7 hari Rp7.000. Total awal Rp92.000 dengan masa akses berbeda.
 Apakah semua aplikasi kreator ini bisa dibeli dalam satu toko? Ya, Al Muthi Creative menyediakan 41+ layanan lengkap mulai dari AI, desain, editing video, hingga buzzer sosmed di satu Web Shop amc.web.id/order dan satu Bot WA AMC.
 Apakah pemula tanpa laptop mahal bisa memakai stack ini? Bisa! Gemini AI Pro, Canva Pro, CapCut Pro, dan Wink VIP semuanya berjalan mulus di smartphone Android maupun iPhone.
-Apakah ada promo untuk aplikasi kreator? Lihat daftar harga coret NET di amc.web.id/flash-sale/. Harga akhir tidak dapat digabung dengan diskon reseller.
+Apakah ada promo untuk aplikasi kreator? Promo berkala dibagikan langsung melalui Bot Telegram @AMC_Bluebot dan Channel @infoamc0. Harga promo tidak dapat digabung dengan diskon reseller.
 
 - [Cara Aman Menggunakan Jasa Buzzer Sosial Media untuk UMKM & Kreator Agar Akun Tetap Sehat](https://amc.web.id/blogs/cara-aman-menggunakan-jasa-buzzer-sosmed-anti-banned/) Pelajari 5 aturan aman memakai jasa buzzer Instagram, TikTok, Shopee, FB, dan Telegram agar akun bisnis bebas shadowban dan aman tanpa login.
 Lima aturan aman memakai jasa buzzer sosial media adalah: (1) jangan pernah memberi password atau kode OTP, (2) tingkatkan jumlah interaksi secara proporsional mengikuti rasio postingan, (3) jaga akun tetap publik dan jangan ubah username selama pengerjaan, (4) padukan dengan jadwal unggah konten organik konsisten, dan (5) pesan di penyedia transparan dengan CS aktif seperti Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC.

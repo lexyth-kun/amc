@@ -1,10 +1,1 @@
-[
-  {"sku":"AMC-0011","name":"Canva Pro","duration":"1 Bulan · Head","regular":20000,"net":13000},
-  {"sku":"AMC-0018","name":"Gemini AI Pro","duration":"3 Bulan · Invite","regular":35000,"net":23000},
-  {"sku":"AMC-0024","name":"Netflix","duration":"1 Bulan · Sharing","regular":35000,"net":25000},
-  {"sku":"AMC-0059","name":"Adobe Express","duration":"1 Tahun","regular":60000,"net":29000},
-  {"sku":"AMC-0008","name":"CapCut Pro","duration":"30 Hari · Team","regular":40000,"net":33000},
-  {"sku":"AMC-0015","name":"ChatGPT Plus","duration":"1 Bulan · Sharing","regular":60000,"net":49000},
-  {"sku":"AMC-0060","name":"Claude Pro","duration":"1 Bulan · Sharing","regular":120000,"net":109000},
-  {"sku":"AMC-0003","name":"Adobe Creative Cloud","duration":"4 Bulan","regular":350000,"net":303000}
-]
+[]

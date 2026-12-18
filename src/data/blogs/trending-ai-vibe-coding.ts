@@ -24,12 +24,12 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Tren kreator 2026: ubah naskah teks menjadi video animasi explainer 1080p/4K 60fps tanpa After Effects manual menggunakan Claude Pro + Remotion atau Manim.',
     quickAnswer:
-      'Cara membuat animasi video AI pakai Claude di 2026 adalah memanfaatkan Claude Pro (Opus 5.5 atau Sonnet 5.5) untuk menulis kode animasi berbasis Remotion (React/TypeScript) untuk video explainer, UI showcase, dan Reels/TikTok, atau Manim (Python) untuk animasi matematika dan edukasi. Kamu cukup jelaskan alur adegan (storyboard), pratinjau langsung di browser, lalu render ke MP4 60fps. Dapatkan Claude Pro resmi bergaransi mulai Rp109.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Cara membuat animasi video AI pakai Claude di 2026 adalah memanfaatkan Claude Pro (Opus 5.5 atau Sonnet 5.5) untuk menulis kode animasi berbasis Remotion (React/TypeScript) untuk video explainer, UI showcase, dan Reels/TikTok, atau Manim (Python) untuk animasi matematika dan edukasi. Kamu cukup jelaskan alur adegan (storyboard), pratinjau langsung di browser, lalu render ke MP4 60fps. Dapatkan Claude Pro resmi bergaransi mulai Rp120.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Mesin AI Ideal', value: 'Claude Opus 5.5 & Sonnet 5.5 (1M Konteks)' },
       { label: 'Framework Video', value: 'Remotion (React 60fps) & Manim (Python)' },
       { label: 'Kualitas Ekspor', value: '1080p hingga 4K 60fps MP4 bebas watermark' },
-      { label: 'Akses Claude Pro', value: 'Rp109.000/bln via QRIS di amc.web.id/order' },
+      { label: 'Akses Claude Pro', value: 'Rp120.000/bln via QRIS di amc.web.id/order' },
     ],
     publishedAt: '2026-12-11T11:30:00+07:00',
     updatedAt: '2026-12-11T11:30:00+07:00',
@@ -93,7 +93,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
         id: 'syarat-akun-claude-optimal',
         heading: 'Kenapa Harus Pakai Claude Pro (Bukan Versi Gratis)?',
         paragraphs: [
-          'Membuat animasi video melibatkan beberapa kali iterasi kode panjang lintas banyak komponen adegan. Akun Claude gratis langsung mentok batas pesan setelah 3 sampai 5 revisi. Dengan Claude Pro di Al Muthi Creative (Rp109.000/bulan via QRIS), kamu mendapat jendela konteks besar Sonnet 5.5, kecerdasan Opus 5.5, dan Fable 5.2 dengan garansi penuh masa aktif.',
+          'Membuat animasi video melibatkan beberapa kali iterasi kode panjang lintas banyak komponen adegan. Akun Claude gratis langsung mentok batas pesan setelah 3 sampai 5 revisi. Dengan Claude Pro di Al Muthi Creative (Rp120.000/bulan via QRIS), kamu mendapat jendela konteks besar Sonnet 5.5, kecerdasan Opus 5.5, dan Fable 5.2 dengan garansi penuh masa aktif.',
         ],
       },
     ],
@@ -108,7 +108,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana bisa berlangganan Claude Pro murah tanpa kartu kredit di Indonesia?',
-        a: 'Kamu bisa membeli Claude Pro resmi bergaransi penuh mulai Rp109.000/bulan bayar QRIS di amc.web.id/order atau melalui tombol Order Via Bot WA AMC.',
+        a: 'Kamu bisa membeli Claude Pro resmi bergaransi penuh mulai Rp120.000/bulan bayar QRIS di amc.web.id/order atau melalui tombol Order Via Bot WA AMC.',
       },
     ],
     closingSummary:
@@ -240,12 +240,12 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Keunggulan unik Google Antigravity (AGY) adalah agen yang bisa menulis kode animasi, membuka pratinjau browser sendiri untuk mengecek visual, lalu memolesnya hingga mulus.',
     quickAnswer:
-      'Cara buat animasi video AI pakai Google Antigravity (AGY) adalah memanfaatkan platform agentic Google Antigravity (IDE, Antigravity 2.0, atau CLI agy) untuk merancang animasi Remotion, Three.js 3D, atau GSAP, lalu membiarkan agen memeriksa sendiri hasil visualnya lewat fitur browser bawaan sebelum merender MP4. Padukan dengan Gemini AI Pro (Gemini 4 & Veo 3 + Google Drive 2TB mulai Rp23.000 di amc.web.id/order atau Bot WhatsApp 24 jam AMC) untuk klip video sinematik AI.',
+      'Cara buat animasi video AI pakai Google Antigravity (AGY) adalah memanfaatkan platform agentic Google Antigravity (IDE, Antigravity 2.0, atau CLI agy) untuk merancang animasi Remotion, Three.js 3D, atau GSAP, lalu membiarkan agen memeriksa sendiri hasil visualnya lewat fitur browser bawaan sebelum merender MP4. Padukan dengan Gemini AI Pro (Gemini 4 & Veo 3 + Google Drive 2TB mulai Rp25.000 di amc.web.id/order atau Bot WhatsApp 24 jam AMC) untuk klip video sinematik AI.',
     quickFacts: [
       { label: 'Platform Agentic', value: 'Google Antigravity (IDE, App 2.0 & CLI agy)' },
       { label: 'Keunggulan Unik', value: 'Verifikasi visual otomatis via built-in browser' },
       { label: 'Sinergi Video AI', value: 'Gemini AI Pro (Gemini 4 + Veo 3 + 2TB Drive)' },
-      { label: 'Harga Gemini Pro AMC', value: 'Mulai Rp23.000 (3 Bulan) via QRIS' },
+      { label: 'Harga Gemini Pro AMC', value: 'Mulai Rp25.000 (3 Bulan) via QRIS' },
     ],
     publishedAt: '2026-12-11T10:30:00+07:00',
     updatedAt: '2026-12-11T10:30:00+07:00',
@@ -289,9 +289,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         id: 'hemat-ekosistem-google-ai',
-        heading: 'Aktifkan Ekosistem Gemini AI Pro Mulai Rp23.000 di AMC',
+        heading: 'Aktifkan Ekosistem Gemini AI Pro Mulai Rp25.000 di AMC',
         paragraphs: [
-          'Untuk mendukung penyimpanan file render video besar dan akses penuh lini Gemini 4 (Carbon, Neon, Hydrogen) serta Veo 3, kamu bisa mengaktifkan Gemini AI Pro invite resmi ke email Google pribadimu mulai Rp23.000 di amc.web.id/order atau lewat Bot WhatsApp 24 jam AMC.',
+          'Untuk mendukung penyimpanan file render video besar dan akses penuh lini Gemini 4 (Carbon, Neon, Hydrogen) serta Veo 3, kamu bisa mengaktifkan Gemini AI Pro invite resmi ke email Google pribadimu mulai Rp25.000 di amc.web.id/order atau lewat Bot WhatsApp 24 jam AMC.',
         ],
       },
     ],
@@ -341,12 +341,12 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Tidak perlu bayar jasa pembuatan web jutaan rupiah! Pelajari alur nyata membuat website kencang ber-SEO 100/100 memakai Claude Pro hingga live di domain sendiri.',
     quickAnswer:
-      'Cara buat website pakai Claude AI dari nol sampai online di 2026 terdiri dari 5 tahap: (1) rancang struktur halaman, palet warna, dan teks copywriting di Claude Pro (Opus 5.5 / Sonnet 5.5), (2) minta Claude membangun kode HTML/CSS/JS atau Astro + Tailwind CSS yang responsif mobile, (3) uji tampilan langsung lewat Claude Artifacts atau server lokal, (4) unggah kode ke GitHub, dan (5) hubungkan ke Cloudflare Pages agar website online gratis berkecepatan tinggi. Dapatkan Claude Pro resmi mulai Rp109.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Cara buat website pakai Claude AI dari nol sampai online di 2026 terdiri dari 5 tahap: (1) rancang struktur halaman, palet warna, dan teks copywriting di Claude Pro (Opus 5.5 / Sonnet 5.5), (2) minta Claude membangun kode HTML/CSS/JS atau Astro + Tailwind CSS yang responsif mobile, (3) uji tampilan langsung lewat Claude Artifacts atau server lokal, (4) unggah kode ke GitHub, dan (5) hubungkan ke Cloudflare Pages agar website online gratis berkecepatan tinggi. Dapatkan Claude Pro resmi mulai Rp120.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Model Terbaik', value: 'Claude Opus 5.5 & Sonnet 5.5 (Kode UI Terbersih)' },
       { label: 'Hosting Gratis Cepat', value: 'Cloudflare Pages / Vercel via GitHub' },
       { label: 'Waktu Pembuatan', value: '30 Menit hingga 1 Hari untuk Website Lengkap' },
-      { label: 'Akses Claude Pro', value: 'Rp109.000/bln via QRIS di amc.web.id/order' },
+      { label: 'Akses Claude Pro', value: 'Rp120.000/bln via QRIS di amc.web.id/order' },
     ],
     publishedAt: '2026-12-11T10:00:00+07:00',
     updatedAt: '2026-12-11T10:00:00+07:00',
@@ -404,7 +404,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah versi Claude gratis cukup untuk membuat website multi-halaman?',
-        a: 'Untuk 1 halaman sederhana kadang cukup, tetapi untuk website lengkap dengan banyak revisi dan halaman blog SEO, Claude Pro (Rp109.000/bulan di AMC) jauh lebih nyaman tanpa sering terhenti limit pesan.',
+        a: 'Untuk 1 halaman sederhana kadang cukup, tetapi untuk website lengkap dengan banyak revisi dan halaman blog SEO, Claude Pro (Rp120.000/bulan di AMC) jauh lebih nyaman tanpa sering terhenti limit pesan.',
       },
     ],
     closingSummary:
@@ -444,7 +444,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       { label: 'Otak Utama', value: 'Claude Opus 5.5 (Agentic Coding) & Sonnet 5.5' },
       { label: 'Stack Web App / PWA', value: 'Next.js / Vite React + Supabase / Firebase' },
       { label: 'Stack Android & iOS', value: 'Expo (React Native) atau Flutter' },
-      { label: 'Harga Claude Pro AMC', value: 'Rp109.000 / Bulan (Full Garansi)' },
+      { label: 'Harga Claude Pro AMC', value: 'Rp120.000 / Bulan (Full Garansi)' },
     ],
     publishedAt: '2026-12-11T09:30:00+07:00',
     updatedAt: '2026-12-11T09:30:00+07:00',
@@ -633,7 +633,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       { label: '4 Permukaan AGY', value: 'Antigravity IDE, App 2.0, CLI (agy) & Python SDK' },
       { label: 'Sistem Ekstensi', value: 'Skills, Rules, Hooks, Plugins & MCP Server' },
       { label: 'Verifikasi Visual', value: 'Built-in Browser Automation & Screenshot QA' },
-      { label: 'Sinergi AI Google', value: 'Gemini AI Pro (Gemini 4) mulai Rp23.000 di AMC' },
+      { label: 'Sinergi AI Google', value: 'Gemini AI Pro (Gemini 4) mulai Rp25.000 di AMC' },
     ],
     publishedAt: '2026-12-11T08:30:00+07:00',
     updatedAt: '2026-12-11T08:30:00+07:00',
@@ -679,7 +679,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
         id: 'lengkapi-dengan-gemini-claude-chatgpt',
         heading: 'Kombinasi Terbaik untuk Developer Indonesia',
         paragraphs: [
-          'Banyak developer modern memadukan Google Antigravity bersama langganan Gemini AI Pro (mulai Rp23.000/3 bulan untuk Gemini 4 & penyimpanan Google Drive 2TB), Claude Pro (Rp109.000/bulan), atau ChatGPT Plus Private (Rp190.000/bulan) yang semuanya tersedia bergaransi lewat QRIS di Al Muthi Creative.',
+          'Banyak developer modern memadukan Google Antigravity bersama langganan Gemini AI Pro (mulai Rp25.000/3 bulan untuk Gemini 4 & penyimpanan Google Drive 2TB), Claude Pro (Rp120.000/bulan), atau ChatGPT Plus Private (Rp190.000/bulan) yang semuanya tersedia bergaransi lewat QRIS di Al Muthi Creative.',
         ],
       },
     ],
@@ -758,7 +758,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
             ['Kekuatan Paling Menonjol', 'Desain UI rapi, kode modular, konteks 1M token', 'Tugas paralel cloud sandbox, Python & FFmpeg', 'Multi-agent, Artifacts, Browser QA otomatis'],
             ['Pengalaman Pemula', 'Sangat ramah lewat Artifacts & bahasa natural', 'Sangat cepat dengan mode Instant hingga Extra High', 'Terstruktur dengan langkah checklist & preview visual'],
             ['Cocok untuk Proyek', 'Landing page premium, SaaS, animasi Remotion', 'Otomasi backend, bot, skrip batch & riset', 'Aplikasi web end-to-end, otomasi lintas layanan'],
-            ['Akses Hemat di AMC', 'Claude Pro Rp109.000/bln', 'ChatGPT Plus Private Rp190.000/bln', 'Gemini AI Pro mulai Rp23.000/3 bln'],
+            ['Akses Hemat di AMC', 'Claude Pro Rp120.000/bln', 'ChatGPT Plus Private Rp190.000/bln', 'Gemini AI Pro mulai Rp25.000/3 bln'],
           ],
         },
       },
@@ -783,7 +783,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Jika hanya memilih satu langganan AI dulu untuk vibe coding, mana yang paling pas?',
-        a: 'Untuk budget paling hemat mulai dari Gemini AI Pro (mulai Rp23.000), atau langsung ambil Claude Pro (Rp109.000/bulan) untuk kualitas antarmuka dan penulisan kode paling rapi.',
+        a: 'Untuk budget paling hemat mulai dari Gemini AI Pro (mulai Rp25.000), atau langsung ambil Claude Pro (Rp120.000/bulan) untuk kualitas antarmuka dan penulisan kode paling rapi.',
       },
       {
         q: 'Bisakah membeli Claude Pro, ChatGPT Plus, dan Gemini AI Pro sekaligus di AMC?',
@@ -857,7 +857,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
         id: 'editing-dan-upscale-4k',
         heading: 'Sentuhan Akhir di CapCut Pro & Wink VIP Biar Siap Viral',
         paragraphs: [
-          'Setelah mendapatkan 4 sampai 6 klip sinematik dari Gemini Veo 3 atau Grok Imagine Video 1.5, gabungkan di CapCut Pro (mulai Rp10.000/7 hari atau Rp33.000/30 hari di AMC), tambahkan voiceover narasi, transisi beat musik, AI Auto-Caption, dan jika perlu tajamkan ulang detail wajah/produk memakai Wink VIP (Rp7.000).',
+          'Setelah mendapatkan 4 sampai 6 klip sinematik dari Gemini Veo 3 atau Grok Imagine Video 1.5, gabungkan di CapCut Pro (mulai Rp10.000/7 hari atau Rp40.000/30 hari di AMC), tambahkan voiceover narasi, transisi beat musik, AI Auto-Caption, dan jika perlu tajamkan ulang detail wajah/produk memakai Wink VIP (Rp7.000).',
         ],
       },
     ],
@@ -906,7 +906,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Ingin punya website dengan objek 3D yang bereaksi terhadap kursor dan transisi scroll sinematik tetapi tetap ngebut di HP? Ini resep teknisnya dengan Claude Pro.',
     quickAnswer:
-      'Cara membuat landing page 3D interaktif yang tetap ringan dan berperingkat SEO tinggi adalah menggabungkan Astro (HTML statis super cepat), GSAP ScrollTrigger + Lenis untuk animasi scroll sinematik, serta Three.js yang di-lazy-load dengan fallback Canvas 2D untuk perangkat mobile. Dengan Claude Pro (Opus 5.5 & Sonnet 5.5, Rp109.000/bln di amc.web.id/order atau Bot WhatsApp 24 jam AMC), kamu dapat merancang arsitektur ini secara bersih bahkan tanpa menguasai matematika WebGL dari nol.',
+      'Cara membuat landing page 3D interaktif yang tetap ringan dan berperingkat SEO tinggi adalah menggabungkan Astro (HTML statis super cepat), GSAP ScrollTrigger + Lenis untuk animasi scroll sinematik, serta Three.js yang di-lazy-load dengan fallback Canvas 2D untuk perangkat mobile. Dengan Claude Pro (Opus 5.5 & Sonnet 5.5, Rp120.000/bln di amc.web.id/order atau Bot WhatsApp 24 jam AMC), kamu dapat merancang arsitektur ini secara bersih bahkan tanpa menguasai matematika WebGL dari nol.',
     quickFacts: [
       { label: 'Core Engine', value: 'Astro 5 (Static) + Tailwind CSS + GSAP 3' },
       { label: 'Lapisan 3D Ringan', value: 'Three.js Lazy-Loaded + Canvas 2D Fallback' },
@@ -1039,7 +1039,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'AI mana yang paling enak dipakai untuk membuat kode bot WhatsApp?',
-        a: 'Claude Pro (Rp109.000/bulan) sangat bagus untuk merancang alur percakapan dan arsitektur kode rapi, sementara ChatGPT Plus Private (Rp190.000/bulan) unggul untuk debugging dan otomasi tes dengan Codex.',
+        a: 'Claude Pro (Rp120.000/bulan) sangat bagus untuk merancang alur percakapan dan arsitektur kode rapi, sementara ChatGPT Plus Private (Rp190.000/bulan) unggul untuk debugging dan otomasi tes dengan Codex.',
       },
     ],
     closingSummary:

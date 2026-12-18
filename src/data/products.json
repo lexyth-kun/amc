@@ -22,7 +22,7 @@
         "service": "ChatGPT",
         "label": "ChatGPT Plus Sharing · 1 Bulan",
         "regular": 60000,
-        "price": 49000,
+        "price": 60000,
         "note": "",
         "instant": false
       },
@@ -51,7 +51,7 @@
         "service": "Claude",
         "label": "Claude Pro Sharing · 1 Bulan",
         "regular": 120000,
-        "price": 109000,
+        "price": 120000,
         "note": "",
         "instant": false
       }
@@ -70,8 +70,8 @@
         "sku": "AMC-0018",
         "service": "Gemini AI Pro",
         "label": "3 Bulan Invite · Full Garansi (Email Kamu)",
-        "regular": 35000,
-        "price": 23000,
+        "regular": 25000,
+        "price": 25000,
         "note": "",
         "instant": false
       },
@@ -87,7 +87,7 @@
       {
         "sku": "AMC-0019",
         "service": "Gemini AI Pro",
-        "label": "1 Tahun Invite - Email Kamu",
+        "label": "10 Bulan Invite - Email Kamu",
         "regular": 75000,
         "price": 75000,
         "note": "",
@@ -266,7 +266,7 @@
         "service": "Adobe Creative Cloud",
         "label": "4 Bulan",
         "regular": 350000,
-        "price": 303000,
+        "price": 350000,
         "note": "All Apps 20+ · Full garansi sesuai durasi",
         "instant": true
       },
@@ -295,7 +295,7 @@
         "service": "Adobe Express",
         "label": "Adobe Express 1 Tahun",
         "regular": 60000,
-        "price": 29000,
+        "price": 60000,
         "note": "",
         "instant": false
       }
@@ -315,7 +315,7 @@
         "service": "Canva Pro / Edu",
         "label": "Pro Head 1 Bulan",
         "regular": 20000,
-        "price": 13000,
+        "price": 20000,
         "note": "Support all device · Full garansi sesuai durasi paket",
         "instant": true
       },
@@ -371,7 +371,7 @@
         "service": "CapCut Pro",
         "label": "Team · 30 Hari",
         "regular": 40000,
-        "price": 33000,
+        "price": 40000,
         "note": "Maksimal login 1–2 device · Full garansi sesuai durasi",
         "instant": true
       }
@@ -451,7 +451,7 @@
         "service": "Netflix",
         "label": "Premium Sharing · 1 Bulan",
         "regular": 35000,
-        "price": 25000,
+        "price": 35000,
         "note": "",
         "instant": false
       },

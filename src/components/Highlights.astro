@@ -1,9 +1,12 @@
 ---
 import {active} from '@/data/catalog';
-import sales from '@/data/offers.json';
+import offers from '@/data/offers.json';
 import {formatRupiah as rp} from '@/utils/format';
 import Icon from './Icon.astro';
 interface Props { sale?:boolean; fresh?:boolean }
+// Empty while NET promos run only on the Telegram bot.
+interface Offer { sku:string; name:string; duration:string; regular:number; net:number }
+const sales=offers as Offer[];
 const {sale,fresh}=Astro.props;
 const lookup=(sku:string)=>active.flatMap(p=>{
   const index=p.plans.findIndex(plan=>plan.sku===sku);

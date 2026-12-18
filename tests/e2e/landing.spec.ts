@@ -61,7 +61,7 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
           await expect(page.locator('a[href="'+url+'"]').first()).toBeAttached();
         }
         await expect(page.locator('.hero a[href="'+bot+'"]')).toBeVisible();
-        await expect(page.locator('.pricelist button')).toHaveCount(8);
+        await expect(page.locator('.pricelist, .discounts, main del')).toHaveCount(0);
         await expect(page.locator('.latest button')).toHaveCount(4);
         await click('#theme');
         const opposite=theme==='dark'?'light':'dark';
@@ -104,14 +104,11 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
           await expect(page.locator('#preview')).toBeVisible();
           await page.keyboard.press('Escape');
         }
-        for(const [sku,value] of [['0258','Rp60.000'],['0257','Rp25.000'],['0259','Rp140.000'],['0018','Rp23.000']]){
+        for(const [sku,value] of [['0258','Rp60.000'],['0257','Rp25.000'],['0259','Rp140.000'],['0018','Rp25.000']]){
           await click('.latest [data-sku="AMC-'+sku+'"]');
           await expect(page.locator('#amount')).toHaveText(value);
           await page.keyboard.press('Escape');
         }
-        await click('.pricelist [data-sku="AMC-0003"]');
-        await expect(page.locator('#amount')).toHaveText('Rp303.000');
-        await click('#preview .close');
         for(const group of ['game','buzzer','apps','all']){
           await click('[data-filter="'+group+'"]');
           await expect(page.locator('.catalog .product:visible').first()).toBeVisible();
@@ -132,7 +129,8 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
       }
       if(path.includes('chatgpt')){
         await click('.offer[data-sku="AMC-0015"] button');
-        await expect(page.locator('#amount')).toHaveText('Rp49.000');
+        await expect(page.locator('#amount')).toHaveText('Rp60.000');
+        await expect(page.locator('#saving')).toHaveText('');
         await expect(page.locator('#package')).toContainText('Sharing');
         await page.keyboard.press('Escape');
       }

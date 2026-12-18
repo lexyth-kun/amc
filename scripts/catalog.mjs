@@ -14,7 +14,6 @@ const rows = parse(readFileSync(source), { bom: true, columns: true, skip_empty_
 const sales = JSON.parse(readFileSync('src/data/offers.json'));
 // AMC web corrections, pending the next shared CSV refresh.
 const revised = {
-  'AMC-0018': ['4 Bulan Invite', '3 Bulan Invite'],
   'AMC-0011': ['Pro Head', 'Pro Head 1 Bulan']
 };
 const seen = new Set();
@@ -35,7 +34,7 @@ for (const row of rows) {
   let label = row.package.trim().replace(/\s+/g, ' ');
   if (revised[sku]) {
     const [from,to] = revised[sku];
-    if (sku === 'AMC-0018' || label === from) label = label.replace(from,to);
+    if (label === from) label = label.replace(from,to);
   }
   const regular = Number(row.amount);
   const promo = sales.find(s=>s.sku===sku);

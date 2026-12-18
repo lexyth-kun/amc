@@ -14,7 +14,7 @@ export function discovery(full:boolean) {
   ].join('\n'));
   return new Response([
     '# Al Muthi Creative (AMC)',
-    'Aplikasi premium dan AI, top up game, dan layanan sosmed. Bayar dengan QRIS 24 jam. Garansi mengikuti varian. Harga coret NET tidak dapat digabung dengan diskon reseller.',
+    'Aplikasi premium dan AI, top up game, dan layanan sosmed. Bayar dengan QRIS 24 jam. Garansi mengikuti varian. Promo berkala dibagikan melalui Bot Telegram @AMC_Bluebot dan Channel @infoamc0.',
     '## Kanal resmi',site+'/',shop,terms,refund,bot,'Bot WhatsApp '+botWA,
     ...contacts.map(([name,tag,url])=>name+' '+tag+' '+url),
     ...['produk/','kategori/','flash-sale/','cara-order/','faq/','about/','kontak/','blogs/','blogs/rss.xml','llms-full.txt'].map(path=>site+'/'+path),

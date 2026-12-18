@@ -1,25 +1,17 @@
 import {test,expect} from '@playwright/test';
-import sales from '../../src/data/offers.json' with {type:'json'};
-import {formatRupiah} from '../../src/utils/format';
 import {botWA,bot,wa,admin,channel,publicGroup} from '../../src/data/site';
 
-test('Promo NET, detail SKU, pencarian artikel dan kanal publik',async({page})=>{
+test('Info promo Telegram, detail SKU, pencarian artikel dan kanal publik',async({page})=>{
   const errors:string[]=[];
   page.on('pageerror',e=>errors.push(e.message));
   page.on('console',msg=>{if(msg.type()==='error')errors.push(msg.text())});
   await page.goto('/flash-sale/');
   await page.locator('#theme').click();
-  await expect(page.locator('.pricelist button')).toHaveCount(8);
-  for(const sale of sales){
-    const button=page.locator('.pricelist [data-sku="'+sale.sku+'"]');
-    await expect(button.locator('del')).toHaveText(formatRupiah(sale.regular));
-    await expect(button.locator('b')).toContainText(formatRupiah(sale.net));
-    await button.click();
-    await expect(page.locator('#amount')).toHaveText(formatRupiah(sale.net));
-    await expect(page.locator('#saving')).toContainText(formatRupiah(sale.regular));
-    await expect(page.locator('#buy')).toHaveAttribute('href',/^https:\/\/order\.amc\.web\.id\//);
-    await page.locator('#preview .close').click();
-  }
+  await expect(page.locator('.pricelist, .discounts, main del')).toHaveCount(0);
+  await expect(page.locator('.intro')).toContainText('@AMC_Bluebot');
+  await expect(page.locator('.intro')).toContainText('@infoamc0');
+  await expect(page.locator('.intro a[href="'+bot+'"]')).toBeVisible();
+  await expect(page.locator('.intro a[href="'+channel+'"]')).toBeVisible();
   await page.goto('/kontak/');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   for(const href of [botWA,bot,wa,admin,channel,publicGroup]){
@@ -31,7 +23,10 @@ test('Promo NET, detail SKU, pencarian artikel dan kanal publik',async({page})=>
   await expect(page.locator('#package')).toContainText('3 Bulan Invite');
   await page.locator('#detail').click();
   await expect(page).toHaveURL(/\/produk\/gemini\/$/);
-  await expect(page.locator('.offer[data-sku=AMC-0019]')).toContainText('1 Tahun Invite');
+  await expect(page.locator('.offer[data-sku=AMC-0019]')).toContainText('10 Bulan Invite');
+  await expect(page.locator('.offer[data-sku=AMC-0020]')).toHaveCount(0);
+  await expect(page.locator('main')).not.toContainText('2 Tahun');
+  await expect(page.locator('main del, main .saving')).toHaveCount(0);
   await expect(page.locator('.offer[data-sku=AMC-0258]')).toContainText('No Garansi');
   await page.keyboard.press('Control+k');
   await page.fill('#query','vibe coding');

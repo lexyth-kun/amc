@@ -41,7 +41,7 @@ export const faq = [
   ['Bagaimana cara mengajukan klaim atau refund?', 'Hubungi CS dengan nomor invoice, kronologi, dan tangkapan layar kendala. CS akan memeriksa cakupan garansi. Kalkulator refund memberi estimasi berdasarkan sisa masa aktif untuk klaim yang memenuhi syarat.'],
   ['Data apa yang diperlukan untuk top up game?', 'Siapkan ID pemain dan server atau zona sesuai game. Periksa nama pemain sebelum membayar. Item yang sudah terkirim ke ID yang salah tidak dapat dipindahkan.'],
   ['Apa arti refill pada layanan sosmed?', 'Refill adalah pengisian ulang jika jumlah turun dalam periode yang tertulis. Pertahankan akun dan konten publik, jangan ganti username atau membuat pesanan ganda. Paket No Refill tidak mencakup pengisian ulang.'],
-  ['Apakah promo NET bisa digabung dengan diskon reseller?', 'Harga coret NET adalah harga akhir. Diskon reseller tidak berlaku lagi untuk paket yang sudah mendapat promo NET.']
+  ['Di mana saya bisa mendapatkan promo AMC?', 'Promo berkala dibagikan langsung melalui Bot Telegram @AMC_Bluebot dan Channel Telegram @infoamc0. Harga promo adalah harga akhir dan tidak dapat digabung dengan diskon reseller. Harga di situs ini adalah harga reguler.']
 ];
 export function faqSchema(items = faq) {
   return { '@type':'FAQPage', mainEntity:items.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}})) };

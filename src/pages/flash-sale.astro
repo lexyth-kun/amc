@@ -1,12 +1,16 @@
 ---
-import Highlights from '@/components/Highlights.astro';
 import Base from '@/layouts/BaseLayout.astro';
 import Intro from '@/components/Intro.astro';
 import Blocks from '@/components/Blocks.astro';
-
+import Icon from '@/components/Icon.astro';
+import {bot,channel} from '@/data/site';
 ---
-<Base title="Promo Harga Coret NET AMC | Al Muthi Creative" description="Bandingkan harga reguler dan harga akhir di Web Shop. Ketersediaan promo mengikuti paket saat checkout. Lihat katalog dan kanal resmi Al Muthi Creative." >
-  <Intro kicker="Promo AMC" title="Promo Harga Coret NET AMC" lead="Bandingkan harga reguler dan harga akhir di Web Shop. Ketersediaan promo mengikuti paket saat checkout."/>
-  <Highlights sale/>
-  <Blocks full blocks={['community', 'trust', 'routes']}/>
+<Base title="Promo AMC via Telegram | Al Muthi Creative" description="Promo berkala Al Muthi Creative dibagikan langsung melalui Bot Telegram @AMC_Bluebot dan Channel @infoamc0. Harga di situs ini adalah harga reguler." >
+  <Intro kicker="Promo AMC" title="Promo berkala lewat Telegram" lead="Promo AMC dibagikan berkala langsung melalui Bot Telegram @AMC_Bluebot dan Channel @infoamc0. Harga di situs ini adalah harga reguler.">
+    <div class="actions">
+      <a class="btn telegram" href={bot}>Buka @AMC_Bluebot <Icon name="ArrowUpRight"/></a>
+      <a class="btn alt" href={channel}>Ikuti @infoamc0</a>
+    </div>
+  </Intro>
+  <Blocks full blocks={['routes', 'trust']}/>
 </Base>

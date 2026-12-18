@@ -24,7 +24,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Tinggalkan software bajakan rawan virus dan error saat render! Aktifkan 20+ aplikasi Adobe Creative Cloud MAX 2026 lengkap dengan Firefly AI & Creative Agent.',
     quickAnswer:
-      'Adobe Creative Cloud All Apps di AMC tersedia mulai Rp125.000 untuk satu bulan. Paket empat bulan mendapat harga NET Rp303.000. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC dan bayar dengan QRIS.',
+      'Adobe Creative Cloud All Apps di AMC tersedia mulai Rp125.000 untuk satu bulan. Paket empat bulan tersedia seharga Rp350.000. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC dan bayar dengan QRIS.',
     quickFacts: [
       { label: 'Cakupan Aplikasi', value: '20+ Aplikasi Desktop & iPad (All Apps)' },
       { label: 'Pembaruan 2026', value: 'Adobe MAX 2026 Creative Agent & Firefly AI' },
@@ -115,12 +115,12 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Adobe Creative Cloud vs Adobe Express 2026: Perbedaan Fitur Firefly AI, Harga & Cara Pilih',
     metaTitle: 'Adobe CC vs Adobe Express 2026: Beda & Harga | AMC',
     metaDescription:
-      'Bingung pilih Adobe CC (Rp125rb/bln) atau Adobe Express (Rp29rb/thn)? Bandingkan fitur Firefly, kebutuhan spek laptop, dan harga di amc.web.id/order.',
+      'Bingung pilih Adobe CC (Rp125rb/bln) atau Adobe Express (Rp60rb/thn)? Bandingkan fitur Firefly, kebutuhan spek laptop, dan harga di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'Adobe Creative Cloud vs Adobe Express 2026',
     secondaryKeywords: [
-      'harga Adobe Express 1 tahun Rp29.000',
+      'harga Adobe Express 1 tahun Rp60.000',
       'perbedaan Adobe Express dan Photoshop',
       'Adobe Express vs Canva Pro',
       'cara beli Adobe Express murah Indonesia',
@@ -131,11 +131,11 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       'Laptop spek ringan lebih cocok Adobe Express atau Adobe CC?',
     ],
     excerpt:
-      'Adobe Express hanya Rp29.000 untuk satu tahun penuh, sementara Adobe CC membuka 20+ aplikasi desktop profesional. Pahami mana yang paling sesuai dengan kebutuhanmu.',
+      'Adobe Express hanya Rp60.000 untuk satu tahun penuh, sementara Adobe CC membuka 20+ aplikasi desktop profesional. Pahami mana yang paling sesuai dengan kebutuhanmu.',
     quickAnswer:
-      'Adobe Creative Cloud (Rp125.000/bulan di AMC) cocok bagi profesional yang butuh 20+ aplikasi desktop berat seperti Photoshop, Premiere Pro, dan After Effects. Sementara Adobe Express (hanya Rp29.000 untuk 1 Tahun penuh di AMC) berjalan ringan di browser dan HP dengan Firefly Quick Actions, template sosmed, dan hapus latar belakang instan. Keduanya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Adobe Creative Cloud (Rp125.000/bulan di AMC) cocok bagi profesional yang butuh 20+ aplikasi desktop berat seperti Photoshop, Premiere Pro, dan After Effects. Sementara Adobe Express (hanya Rp60.000 untuk 1 Tahun penuh di AMC) berjalan ringan di browser dan HP dengan Firefly Quick Actions, template sosmed, dan hapus latar belakang instan. Keduanya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
-      { label: 'Harga Adobe Express AMC', value: 'Rp29.000 / 1 Tahun Penuh (Super Hemat)' },
+      { label: 'Harga Adobe Express AMC', value: 'Rp60.000 / 1 Tahun Penuh (Super Hemat)' },
       { label: 'Harga Adobe CC AMC', value: 'Rp125.000 / 1 Bulan' },
       { label: 'Kebutuhan Perangkat', value: 'Express ringan di browser/HP; CC untuk PC/Mac' },
       { label: 'Teknologi AI', value: 'Keduanya mendukung Adobe Firefly 2026' },
@@ -163,15 +163,15 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
             ['Platform', 'Aplikasi Desktop Windows/Mac + iPad', 'Web Browser, Android & iOS (Ringan)'],
             ['Kurva Belajar', 'Menengah hingga Profesional', 'Pemula, serba drag-and-drop cepat'],
             ['Fitur AI 2026', 'Creative Agent, Firefly Studio lengkap', 'Firefly Quick Actions & Text-to-Image'],
-            ['Harga di AMC', 'Rp125.000 / Bulan', 'Rp29.000 / 1 Tahun Penuh'],
+            ['Harga di AMC', 'Rp125.000 / Bulan', 'Rp60.000 / 1 Tahun Penuh'],
           ],
         },
       },
       {
         id: 'kelebihan-adobe-express-setahun',
-        heading: 'Mengapa Adobe Express 1 Tahun Rp29.000 Sangat Menguntungkan?',
+        heading: 'Mengapa Adobe Express 1 Tahun Rp60.000 Sangat Menguntungkan?',
         paragraphs: [
-          'Jika dihitung per bulan, biaya Adobe Express di Al Muthi Creative hanya sekitar Rp2.417 per bulan! Kamu sudah bisa memakai jutaan aset Adobe Stock, ribuan Adobe Fonts resmi, penjadwal konten media sosial, serta Firefly Quick Actions untuk mengubah gambar dan membuat efek teks 3D dalam hitungan detik.',
+          'Jika dihitung per bulan, biaya Adobe Express di Al Muthi Creative hanya sekitar Rp5.000 per bulan! Kamu sudah bisa memakai jutaan aset Adobe Stock, ribuan Adobe Fonts resmi, penjadwal konten media sosial, serta Firefly Quick Actions untuk mengubah gambar dan membuat efek teks 3D dalam hitungan detik.',
         ],
       },
       {
@@ -192,12 +192,12 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
         a: 'Ya, paket Adobe Express 1 Tahun dilengkapi garansi penuh AMC dengan dukungan CS 24 Jam.',
       },
       {
-        q: 'Bagaimana cara memesan Adobe Express Rp29.000/tahun?',
+        q: 'Bagaimana cara memesan Adobe Express Rp60.000/tahun?',
         a: 'Kunjungi amc.web.id/order lalu pilih Adobe Express atau chat Bot WA AMC untuk checkout QRIS instan.',
       },
     ],
     closingSummary:
-      'Pilih Adobe Express (Rp29.000/tahun) untuk desain sosmed super cepat atau Adobe Creative Cloud untuk produksi kreatif kelas industri. Order keduanya dengan mudah di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Pilih Adobe Express (Rp60.000/tahun) untuk desain sosmed super cepat atau Adobe Creative Cloud untuk produksi kreatif kelas industri. Order keduanya dengan mudah di amc.web.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-adobe-creative-cloud-all-apps-murah-resmi',
       'cara-beli-canva-pro-murah-aman-full-garansi',
@@ -209,7 +209,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Cara Beli Canva Pro Murah & Aman di Indonesia: Canva AI Studio, Brand Kit & Affinity',
     metaTitle: 'Cara Beli Canva Pro Murah & Bergaransi 2026 | AMC',
     metaDescription:
-      'Cara beli Canva Pro murah di Indonesia mulai Rp13rb NET via QRIS. Buka Canva AI Studio, Affinity, Brand Kit, dan Magic Studio di amc.web.id/order.',
+      'Cara beli Canva Pro murah di Indonesia mulai Rp20rb via QRIS. Buka Canva AI Studio, Affinity, Brand Kit, dan Magic Studio di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Canva Pro murah aman',
@@ -227,9 +227,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Sering beli Canva Pro murah lalu baru seminggu sudah keluar dari tim? Ketahui ciri Canva Pro aman bergaransi penuh lengkap dengan Canva AI Studio dan Affinity.',
     quickAnswer:
-      'Paket Canva Pro Head satu bulan tersedia seharga Rp13.000 NET di Al Muthi Creative. Periksa perbedaan peran Head dan Member di katalog dan pastikan email yang digunakan untuk bergabung sudah benar.',
+      'Paket Canva Pro Head satu bulan tersedia seharga Rp20.000 di Al Muthi Creative. Periksa perbedaan peran Head dan Member di katalog dan pastikan email yang digunakan untuk bergabung sudah benar.',
     quickFacts: [
-      { label: 'Canva Pro Head', value: 'Rp13.000 NET / 1 bulan' },
+      { label: 'Canva Pro Head', value: 'Rp20.000 / 1 bulan' },
       { label: 'Fitur Baru 2026', value: 'Canva AI Studio, Affinity Studio & Blend Tool' },
       { label: 'Keamanan Desain', value: 'Aktif di email sendiri, desain aman tersimpan' },
       { label: 'Pilihan Paket', value: 'Pro Member, Pro Head (bisa invite) & Edu Lifetime' },
@@ -400,7 +400,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Cara Beli CapCut Pro Murah & Aman: Ekspor Video 4K 60fps & AI Auto-Caption Tanpa Watermark',
     metaTitle: 'Cara Beli CapCut Pro Murah 4K Tanpa Watermark | AMC',
     metaDescription:
-      'Cara beli CapCut Pro Team murah dan bergaransi penuh mulai Rp10rb (7 hari) dan Rp33rb NET (30 hari), bukan Mod APK! Order di amc.web.id/order.',
+      'Cara beli CapCut Pro Team murah dan bergaransi penuh mulai Rp10rb (7 hari) dan Rp40rb (30 hari), bukan Mod APK! Order di amc.web.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli CapCut Pro murah tanpa watermark',
@@ -418,9 +418,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Fitur Auto-Caption, efek transisi viral, dan ekspor 4K di CapCut kini terkunci label Pro. Aktifkan CapCut Pro Team resmi bergaransi mulai Rp10.000 via QRIS.',
     quickAnswer:
-      'CapCut Pro Team tersedia untuk 7 hari seharga Rp10.000 atau 30 hari dengan harga promo NET Rp33.000. Pilih durasi sesuai jadwal edit, bayar lewat QRIS, dan simpan salinan proyek di perangkatmu.',
+      'CapCut Pro Team tersedia untuk 7 hari seharga Rp10.000 atau 30 hari seharga Rp40.000. Pilih durasi sesuai jadwal edit, bayar lewat QRIS, dan simpan salinan proyek di perangkatmu.',
     quickFacts: [
-      { label: 'Harga di AMC', value: 'Mulai Rp10.000 (7 Hari) / Rp33.000 NET (30 Hari)' },
+      { label: 'Harga di AMC', value: 'Mulai Rp10.000 (7 Hari) / Rp40.000 (30 Hari)' },
       { label: 'Pembaruan 2026', value: 'CapCut World 2026 AI Tools & Multitrack 4K' },
       { label: 'Perangkat', value: 'Android, iOS, Windows & macOS' },
       { label: 'Status Akun', value: 'Resmi Full Garansi (Bukan Mod APK)' },
@@ -798,7 +798,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Menjadi content creator profesional tidak perlu modal jutaan untuk langganan software. Ini racikan 4 aplikasi inti dengan total biaya di bawah Rp100.000 per bulan.',
     quickAnswer:
-      'Contoh kombinasi kreator di AMC mencakup Gemini AI Pro 3 bulan Rp23.000, Canva Pro Head 1 bulan Rp13.000, CapCut Pro Team 30 hari Rp33.000, dan Wink VIP 7 hari Rp7.000. Total awal Rp76.000 dengan harga promo NET dan masa akses berbeda.',
+      'Contoh kombinasi kreator di AMC mencakup Gemini AI Pro 3 bulan Rp25.000, Canva Pro Head 1 bulan Rp20.000, CapCut Pro Team 30 hari Rp40.000, dan Wink VIP 7 hari Rp7.000. Total awal Rp92.000 dengan masa akses berbeda.',
     quickFacts: [
       { label: 'Riset & Skrip Konten', value: 'Gemini AI Pro / ChatGPT Plus' },
       { label: 'Thumbnail & Carousel', value: 'Canva Pro / Adobe Express' },
@@ -825,9 +825,9 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
           caption: 'Simulasi stack hemat kreator di Al Muthi Creative',
           headers: ['Tahap Produksi', 'Aplikasi Rekomendasi', 'Estimasi Biaya Hemat AMC'],
           rows: [
-            ['1. Ide Hook & Skrip', 'Gemini AI Pro (3 Bulan + 2TB Drive)', 'Rp23.000'],
-            ['2. Desain Thumbnail & Slide', 'Canva Pro Head (1 Bulan)', 'Rp13.000'],
-            ['3. Edit Video & AI Caption', 'CapCut Pro Team (30 Hari)', 'Rp33.000'],
+            ['1. Ide Hook & Skrip', 'Gemini AI Pro (3 Bulan + 2TB Drive)', 'Rp25.000'],
+            ['2. Desain Thumbnail & Slide', 'Canva Pro Head (1 Bulan)', 'Rp20.000'],
+            ['3. Edit Video & AI Caption', 'CapCut Pro Team (30 Hari)', 'Rp40.000'],
             ['4. Penjernih Video HD/4K', 'Wink VIP (7 Hari saat upload besar)', 'Rp7.000'],
           ],
         },
@@ -858,7 +858,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah ada promo untuk aplikasi kreator?',
-        a: 'Lihat daftar harga coret NET di amc.web.id/flash-sale/. Harga akhir tidak dapat digabung dengan diskon reseller.',
+        a: 'Promo berkala dibagikan langsung melalui Bot Telegram @AMC_Bluebot dan Channel @infoamc0. Harga promo tidak dapat digabung dengan diskon reseller.',
       },
     ],
     closingSummary:

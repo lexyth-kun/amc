@@ -6,7 +6,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Cara Beli Netflix Premium 4K UHD Murah di Indonesia: Anti On-Hold, Profil Sendiri & Garansi',
     metaTitle: 'Cara Beli Netflix Premium 4K Anti On-Hold 2026 | AMC',
     metaDescription:
-      'Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp25rb Sharing hingga Private di amc.web.id/order.',
+      'Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp35rb Sharing hingga Private di amc.web.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Netflix Premium 4K murah anti on-hold',
@@ -24,7 +24,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Kesal beli akun Netflix murah tapi baru 3 hari langsung on-hold atau kena limit layar? Ini panduan memilih Netflix 4K UHD anti on-hold dengan profil sendiri.',
     quickAnswer:
-      'Netflix Premium tersedia dalam paket Sharing Rp25.000 NET atau Private Rp50.000 untuk satu bulan. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC. Periksa profil dan batas perangkat sebelum membayar.',
+      'Netflix Premium tersedia dalam paket Sharing Rp35.000 atau Private Rp50.000 untuk satu bulan. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC. Periksa profil dan batas perangkat sebelum membayar.',
     quickFacts: [
       { label: 'Kualitas Gambar & Suara', value: '4K Ultra HD, HDR, Dolby Vision & Atmos' },
       { label: 'Pilihan Paket', value: 'Sharing HP, Private Profil (HP & TV) & Full' },
@@ -65,7 +65,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
           caption: 'Panduan memilih varian Netflix di Al Muthi Creative',
           headers: ['Varian Paket', 'Perangkat Cocok', 'Keunggulan Utama'],
           rows: [
-            ['Premium Sharing (Android)', 'Smartphone / Tablet Android', 'Harga paling hemat (mulai Rp25.000/bulan)'],
+            ['Premium Sharing (Android)', 'Smartphone / Tablet Android', 'Harga paling hemat (mulai Rp35.000/bulan)'],
             ['Premium Private Profil', 'HP, Laptop & Smart TV', 'Lebih stabil, profil sendiri, anti tabrakan layar'],
 
           ],
@@ -124,7 +124,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Jangan salah pilih paket Netflix untuk Smart TV! Ketahui bedanya Sharing vs Private serta aturan verifikasi Household agar maraton film tetap mulus.',
     quickAnswer:
-      'Netflix Sharing (mulai Rp25.000/bulan) lebih hemat dan diutamakan untuk perangkat mobile (HP/tablet) karena penggunaan bersama, sedangkan Netflix Private (mulai Rp50.000 untuk profil privat hingga paket penuh) menawarkan kebebasan lebih stabil untuk HP, laptop, dan Smart TV dengan risiko tabrakan layar minimal. Cek stok live keduanya di amc.web.id/order atau Bot WA AMC.',
+      'Netflix Sharing (mulai Rp35.000/bulan) lebih hemat dan diutamakan untuk perangkat mobile (HP/tablet) karena penggunaan bersama, sedangkan Netflix Private (mulai Rp50.000 untuk profil privat hingga paket penuh) menawarkan kebebasan lebih stabil untuk HP, laptop, dan Smart TV dengan risiko tabrakan layar minimal. Cek stok live keduanya di amc.web.id/order atau Bot WA AMC.',
     quickFacts: [
       { label: 'Netflix Sharing', value: 'Paling ekonomis, ideal untuk 1 perangkat HP' },
       { label: 'Netflix Private', value: 'Bebas tabrakan layar, mendukung HP & Smart TV' },
