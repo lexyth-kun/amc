@@ -16,6 +16,7 @@ export const nav = [
   ['Prompt & Skill','/prompts/','Sparkles']
 ];
 export const resources = [
+  ['Paket Tim','/paket-tim/','Users'],
   ['S&K & Cek Garansi',terms,'ShieldCheck'], ['Kalkulator Refund',refund,'RefreshCw'],
   ['Channel Telegram',channel,'Send'], ['Grup WhatsApp',publicGroup,'Users'], ['FAQ','/faq/','CircleHelp'], ['Kontak','/kontak/','Headphones']
 ];

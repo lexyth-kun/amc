@@ -21,6 +21,7 @@ export const GET: APIRoute = () => {
   const staticPages: { loc: string; priority: string; changefreq: string; lastmod: string }[] = [
     { loc: `${AMC_SITE_URL}/`, priority: '1.0', changefreq: 'daily', lastmod: today },
     { loc: `${AMC_SITE_URL}/blogs/`, priority: '0.95', changefreq: 'daily', lastmod: today },
+    { loc: `${AMC_SITE_URL}/paket-tim/`, priority: '0.9', changefreq: 'weekly', lastmod: today },
     { loc: `${AMC_SITE_URL}/prompts/`, priority: '0.9', changefreq: 'weekly', lastmod: today },
     { loc: `${AMC_SITE_URL}/produk/`, priority: '0.95', changefreq: 'daily', lastmod: today },
     { loc: `${AMC_SITE_URL}/flash-sale/`, priority: '0.9', changefreq: 'daily', lastmod: today },

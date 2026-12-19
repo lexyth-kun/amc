@@ -200,6 +200,8 @@ if(pause)pause.onclick=()=>{
 };
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle('idle',!e.isIntersecting)));
 all('.hero,.rails').forEach(node=>observer.observe(node));
+// Keep the calculator on native form cursors and CSS scroll progress without style attributes.
+const nativeControls = !!document.querySelector('.team-builder');
 const progress=el('#progress');
 let frame=0;
 function scrollUpdate(){
@@ -207,7 +209,7 @@ function scrollUpdate(){
   frame=requestAnimationFrame(()=>{
     const max=root.scrollHeight-innerHeight;
     root.classList.toggle('scrolled',scrollY>30);
-    progress.style.transform='scaleX('+(max>0?scrollY/max:0)+')';
+    if(!nativeControls) progress.style.transform='scaleX('+(max>0?scrollY/max:0)+')';
     frame=0;
   });
 }
@@ -234,7 +236,7 @@ reduced.addEventListener('change',()=>{
   floats?.style.removeProperty('transform');
 });
 document.addEventListener('pointermove',e=>{
-  if(reduced.matches||!fine.matches||e.pointerType!=='mouse'||!(e.target instanceof Element)||e.target.closest('dialog,input,select'))return hide();
+  if(nativeControls||reduced.matches||!fine.matches||e.pointerType!=='mouse'||!(e.target instanceof Element)||e.target.closest('dialog,input,select'))return hide();
   x=e.clientX;y=e.clientY;
   if(!root.classList.contains('cursor')){rx=x;ry=y;root.classList.add('cursor');}
   root.classList.toggle('hot',!!e.target.closest('button,a,summary'));

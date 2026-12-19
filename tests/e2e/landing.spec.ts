@@ -125,7 +125,7 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
         await click('[data-topic="topup-game"]');
         await expect(page.locator('.story:visible:not([data-category=topup-game])')).toHaveCount(0);
         await click('[data-topic=all]');
-        await expect(page.locator('.story:visible')).toHaveCount(68);
+        await expect(page.locator('.story:visible')).toHaveCount(72);
       }
       if(path.includes('chatgpt')){
         await click('.offer[data-sku="AMC-0015"] button');

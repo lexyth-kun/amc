@@ -50,6 +50,20 @@ https://amc.web.id/blogs/rss.xml
 
 https://amc.web.id/llms-full.txt
 
+## Paket Tim AI dan Desain
+
+https://amc.web.id/paket-tim/
+
+Kalkulator harga reguler per slot. Konsultasi satu invoice melalui CS WhatsApp https://wa.me/6285117120101
+
+- EO & Panitia Event · Rp52.000 untuk Gemini AI Pro (3 Bulan · Invite), Canva Pro (1 Bulan · Head), Zoom Pro (30 Hari), masing-masing satu slot.
+
+- Tim Konten UMKM · Rp85.000 untuk Gemini AI Pro (3 Bulan · Invite), Canva Pro (1 Bulan · Head), CapCut Pro (30 Hari · Team), masing-masing satu slot.
+
+- Tim Startup/Dev · Rp310.000 untuk ChatGPT Plus (1 Bulan · Private), Claude Pro (1 Bulan · Sharing), masing-masing satu slot.
+
+- Organisasi Kampus · Rp27.000 untuk Canva Pro (1 Bulan · Head), Zoom Pro (30 Hari), masing-masing satu slot.
+
 ## Prompt AI & Agent Skill .md Gratis
 
 https://amc.web.id/prompts/
@@ -441,6 +455,30 @@ Apa arti refill pada layanan sosmed? Refill adalah pengisian ulang jika jumlah t
 Di mana saya bisa mendapatkan promo AMC? Promo berkala dibagikan langsung melalui Bot Telegram @AMC_Bluebot dan Channel Telegram @infoamc0. Harga promo adalah harga akhir dan tidak dapat digabung dengan diskon reseller. Harga di situs ini adalah harga reguler.
 
 ## Artikel
+
+- [Cara Memaksimalkan Gemini AI Pro 3 Bulan untuk Kuliah dan Kerja](https://amc.web.id/blogs/gemini-ai-pro-3-bulan-kuliah-kerja/) Coba Deep Research untuk tugas, rapikan laporan di Google Workspace dan cek kuota Drive 2TB pada akun undangan Gemini AI Pro 3 bulan.
+Gunakan Gemini AI Pro 3 bulan untuk menelusuri sumber lewat Deep Research, memeriksa angka di Sheets dan merangkai laporan di Docs. Harga reguler varian Invite AMC adalah Rp25.000. Cek kapasitas penyimpanan di akun penerima sebelum memindahkan arsip.
+Bisakah hasil Deep Research langsung dijadikan daftar pustaka? Buka dan baca sumber aslinya dulu. Periksa penulis, tahun, halaman dan kecocokan isi dengan klaim. Ikuti pedoman penggunaan AI di kampus.
+Mengapa Gemini belum muncul di Docs? Periksa akun yang sedang masuk, jenis paket dan pengaturan organisasi. Sambil menunggu, kamu bisa memindahkan catatan yang boleh dibagikan ke Docs secara manual.
+Apa yang harus dicek sebelum menyimpan arsip 2 TB? Periksa ruang tersisa pada akun penerima, pemakaian bersama dan masa aksesnya. Pertahankan salinan cadangan di lokasi lain.
+
+- [ChatGPT Plus vs Gemini AI Pro untuk Bisnis, Konten dan Kerja Harian](https://amc.web.id/blogs/chatgpt-plus-vs-gemini-ai-pro-bisnis-konten/) Bandingkan ChatGPT Plus dan Gemini AI Pro lewat contoh caption IG, rekap penjualan dan riset produk. Cek durasi, jenis akses dan harga AMC.
+Coba ChatGPT Plus jika sebagian besar waktumu habis untuk menguji beberapa versi tulisan atau membedah file penjualan. Coba Gemini AI Pro jika bahan kerja sudah tersebar di Gmail, Docs dan Sheets. Ukur waktu sampai hasil siap dipakai, termasuk waktu mengoreksi jawaban.
+Mana yang cocok untuk admin Instagram? Coba brief yang sama untuk caption, respons komentar dan balasan pertanyaan stok. Pilih yang hasilnya paling sedikit memerlukan koreksi fakta dan gaya bahasa.
+Haruskah usaha kecil membeli keduanya? Mulai dengan satu alat untuk tugas yang paling sering muncul. Tambahkan alat kedua jika ada pekerjaan penting yang masih sulit diselesaikan dan anggarannya masuk.
+Bolehkah memakai data pembeli asli untuk tes? Gunakan tabel contoh. Hapus nama, alamat, nomor telepon, nomor pesanan asli dan catatan pembayaran. Ikuti kebijakan pemrosesan data di tempat kerja.
+
+- [Cara Pakai Agent Skill .md Gratis untuk Copywriting UMKM, Riset dan Kerja Harian](https://amc.web.id/blogs/cara-pakai-agent-skill-md-gratis/) Salin atau unduh Agent Skill .md gratis dari AMC. Ikuti contoh menulis caption IG, mengecek sumber riset dan menata pekerjaan mingguan.
+Buka koleksi AMC, pilih Agent Skill, lalu baca pratinjaunya. Salin isi Markdown ke chat baru atau lampirkan file ke agen yang mendukungnya. Tambahkan fakta untuk pekerjaan hari ini dan periksa draf sebelum dipakai. Lima file AMC bisa diunduh gratis.
+Apakah saya harus bisa coding? Tidak. Buka file dengan editor teks, baca instruksinya dan salin bagian yang dibutuhkan ke percakapan.
+Kenapa hasilnya berbeda saat chat baru dibuka? Riwayat, lampiran dan instruksi yang tersedia bisa berbeda. Tempel kembali skill dan berikan contoh keluaran yang sudah disetujui.
+Bisa dipakai bersama admin lain? Simpan satu salinan yang boleh dibaca tim. Beri tanggal perubahan dan keluarkan nomor pribadi, data pelanggan serta catatan internal yang sensitif.
+
+- [Paket Tools AI dan Desain Hemat untuk Tim EO, UMKM dan Startup](https://amc.web.id/blogs/paket-tools-ai-desain-tim-eo-umkm-startup/) Susun anggaran AI, Canva, CapCut dan Zoom per peran. Coba kalkulator Paket Tim AMC untuk EO, UMKM, startup, studio dan panitia kampus.
+Hitung slot per layanan berdasarkan peran aktif. Di AMC, contoh paket EO dengan satu Gemini AI Pro, satu Canva Pro dan satu Zoom Pro berjumlah Rp52.000 pada pembelian awal. Ganti jumlah slot di kalkulator lalu ajukan satu invoice ke CS.
+Apakah tiap anggota perlu semua aplikasi? Hitung sesuai tugas, izin penggunaan dan jumlah orang yang perlu akses. Orang yang hanya membaca PDF hasil ekspor biasanya cukup menerima dokumennya.
+Apakah harga di kalkulator sudah dipotong diskon reseller? Kalkulator menjumlahkan harga reguler tiap varian. Tanyakan persyaratan reseller secara terpisah jika tujuanmu menjual kembali.
+Bagaimana jika masa aktif tiap aplikasi berbeda? Buat kalender perpanjangan per layanan. Sebelum membayar, cocokkan tanggal mulai dan tanggal selesai dengan jadwal kerja masing-masing pengguna.
 
 - [Cara Buat Animasi Video AI Pakai Claude (Remotion, Manim & Motion Graphics 2026)](https://amc.web.id/blogs/cara-buat-animasi-video-ai-pakai-claude-remotion-manim/) Tutorial cara buat animasi video AI 60fps pakai Claude Pro (Opus 5.5 & Sonnet 5.5) dengan Remotion dan Manim. Order Claude Pro di amc.web.id/order.
 Cara membuat animasi video AI pakai Claude di 2026 adalah memanfaatkan Claude Pro (Opus 5.5 atau Sonnet 5.5) untuk menulis kode animasi berbasis Remotion (React/TypeScript) untuk video explainer, UI showcase, dan Reels/TikTok, atau Manim (Python) untuk animasi matematika dan edukasi. Kamu cukup jelaskan alur adegan (storyboard), pratinjau langsung di browser, lalu render ke MP4 60fps. Dapatkan Claude Pro resmi bergaransi mulai Rp120.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.

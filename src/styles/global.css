@@ -273,10 +273,12 @@ dialog[open]{animation:rise .21s var(--ease)}
 .plan select{display:block;width:100%;padding:12px 10px;border-radius:12px;border:1px solid var(--rim);background:var(--card);margin:10px 0 15px;font-size:16px}
 .plan strong{display:block;margin:6px 0;color:var(--blue);font-size:28px;letter-spacing:-.045em}
 #preview .btn{flex:1;padding-inline:10px}
-@media(max-width:1090px){
+@media(max-width:1023px){
   .navbar nav,.shop{display:none}
   .navbar .brand{margin-right:auto}
   .mobile{display:flex}
+}
+@media(max-width:1090px){
   .products{grid-template-columns:repeat(3,minmax(0,1fr))}
   .tile:nth-child(1),.tile:nth-child(4){--y:26%}
   .tile:nth-child(3){--x:14%}.tile:nth-child(6){--x:86%}
@@ -480,8 +482,12 @@ html[data-amc-seasonal-fx="off"] :is(.floats,#founder-hologram-card) { transform
 }
 
 /* Prompt library links */
-@media(min-width:1091px) and (max-width:1240px){
-  .navbar nav{font-size:13px;gap:14px}
+@media(min-width:1024px){
+  .navbar nav>a,.navbar .brand,.navbar .shop{white-space:nowrap}
+  .sheet{max-height:calc(100dvh - 120px);overflow-y:auto}
+}
+@media(min-width:1024px) and (max-width:1240px){
+  .navbar nav{font-size:13px;gap:clamp(10px,5vw - 41px,14px)}
   .navbar .shop{padding-inline:13px}
 }
 .prompt-shortcut{display:flex;gap:20px;align-items:center;padding:clamp(19px,3vw,36px)}

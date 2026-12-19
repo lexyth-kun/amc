@@ -9,20 +9,23 @@ const group='https://chat.whatsapp.com/I9SnGv2ytfgEJFVUPP4hrf';
 const get=(path)=>readFileSync(join('dist',path),'utf8');
 const xml=(path)=>new JSDOM(get(path),{contentType:'application/xml'}).window.document;
 const pages=[...xml('sitemap.xml').querySelectorAll('loc')].map(loc=>loc.textContent);
-assert.equal(pages.length,119);
+assert.equal(pages.length,124);
 assert.equal(new Set(pages).size,pages.length);
 assert(pages.includes(site+'/prompts/'));
+assert(pages.includes(site+'/paket-tim/'));
+for(const file of ['llms.txt','llms-full.txt'])assert(get(file).includes(site+'/paket-tim/'));
 const retired=/27[ -]?74[ -]?830[ -]?4118/;
 const whatsapp='https://wa.me/628197642010';
 const icons=new Set([...get('sky/icons.svg').matchAll(/id="([^"]+)"/g)].map(match=>match[1]));
-assert.equal(get('blogs/rss.xml').split(whatsapp).length-1,68);
-assert.equal(xml('blogs/rss.xml').querySelectorAll('item').length,68);
+assert.equal(get('blogs/rss.xml').split(whatsapp).length-1,72);
+assert.equal(xml('blogs/rss.xml').querySelectorAll('item').length,72);
 const directory=JSON.parse(get('search.json'));
 const products=JSON.parse(readFileSync('src/data/products.json'));
 const active=products.filter(p=>p.plans.length);
 assert.equal(active.length,directory.products.length);
-assert.equal(directory.posts.length,68);
+assert.equal(directory.posts.length,72);
 assert(directory.resources.some(item=>item.href==='/prompts/'));
+assert(directory.resources.some(item=>item.href==='/paket-tim/'));
 for(const file of ['llms.txt','llms-full.txt','blogs/rss.xml','search.json','sitemap.xml']){
   assert.doesNotMatch(get(file),retired);
   assert.doesNotMatch(get(file),/flash sale|\b1[12]\.1[12]\b|MENUNGGU ULASAN|amc-preloader|amc-seasonal|2\.000\+ ulasan|500\.000\+\+/i);
@@ -56,6 +59,33 @@ for(const url of pages){
     const panels=doc.querySelectorAll('article .prompt-retention');
     assert.equal(panels.length,1,path);
     for(const href of ['/prompts/',group,'https://t.me/infoamc0'])assert(panels[0].querySelector('a[href="'+href+'"]'),path);
+  }
+  for(const section of ['.sheet','footer','#drawer']){
+    assert(doc.querySelector(section+' a[href="/paket-tim/"]'),path);
+  }
+  if(path==='/paket-tim/'){
+    for(const type of ['WebPage','FAQPage'])assert(graph.some(item=>item['@type']===type));
+    assert(!doc.querySelector('script:not([src]):not([type="application/ld+json"]), style, [style], [onclick]'));
+    for(const use of doc.querySelectorAll('use'))assert(icons.has(use.getAttribute('href').split('#')[1]));
+    const plans=active.flatMap(p=>p.plans);
+    const rows=[...doc.querySelectorAll('.team-row')];
+    assert(rows.length>=7);
+    for(const row of rows){
+      const plan=plans.find(p=>p.sku===row.dataset.sku);
+      assert.equal(Number(row.dataset.regular),plan.regular);
+      assert.equal(row.querySelector('b').textContent,'Rp'+plan.regular.toLocaleString('id-ID'));
+    }
+    const presets=doc.querySelectorAll('[data-preset]');
+    assert.equal(presets.length,4);
+    for(const button of presets){
+      const skus=button.dataset.preset.split(',');
+      assert(skus.every(sku=>rows.some(row=>row.dataset.sku===sku)));
+      const total=skus.reduce((sum,sku)=>sum+plans.find(p=>p.sku===sku).regular,0);
+      assert.equal(button.querySelector('b').textContent,'Rp'+total.toLocaleString('id-ID'));
+    }
+    const consult=new URL(doc.querySelector('#team-consult').href);
+    assert.equal(consult.origin+consult.pathname,'https://wa.me/6285117120101');
+    assert(consult.searchParams.get('text').includes(doc.querySelector('.team-total strong').textContent));
   }
   if(path==='/prompts/'){
     for(const type of ['CollectionPage','FAQPage'])assert(graph.some(item=>item['@type']===type));
@@ -108,4 +138,4 @@ for(const [src,dest,hash] of fragments)assert(ids.get(dest)?.has(hash),src+' -> 
 for(const [filename,sha] of [['logo-amc.png','b358f7bde052c739ed70469afd8748b68f445dea'],['logo-amc.webp','902f906f571b61fb59f19af74afc8109eeb0cf8a']]){
   assert.equal(createHash('sha1').update(readFileSync('dist/'+filename)).digest('hex'),sha);
 }
-console.log('PASS',pages.length,'URLs, 68 RSS entries, JSON-LD, SEO, internal links, public contacts, product offers and original logos');
+console.log('PASS',pages.length,'URLs, 72 RSS entries, JSON-LD, SEO, internal links, public contacts, product offers and original logos');

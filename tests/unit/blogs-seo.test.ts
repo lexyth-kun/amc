@@ -27,9 +27,9 @@ function collectStrings(value: unknown): string[] {
   return [];
 }
 
-describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
-  it('contains 68+ unique SEO blog articles spanning all 8 topic clusters including trending Claude, Codex & Antigravity guides', () => {
-    expect(ALL_BLOG_POSTS.length).toBeGreaterThanOrEqual(68);
+describe('AMC SEO & AI-Search Blog System (72+ Articles)', () => {
+  it('contains 72+ unique SEO blog articles spanning all 8 topic clusters including trending Claude, Codex & Antigravity guides', () => {
+    expect(ALL_BLOG_POSTS.length).toBeGreaterThanOrEqual(72);
     expect(BLOG_CATEGORIES).toHaveLength(8);
 
     const requiredTrendingSlugs = [
@@ -126,7 +126,7 @@ describe('AMC SEO & AI-Search Blog System (68+ Articles)', () => {
     expect(firstAdj.next).toBeDefined();
   });
 
-  it('enforces zero em dashes (R-02) and zero forbidden portfolio terms across all 56 blog articles', () => {
+  it('enforces zero em dashes (R-02) and zero forbidden portfolio terms across all 72 blog articles', () => {
     const allStrings = collectStrings(ALL_BLOG_POSTS);
     const forbiddenWords = /\b(project|projects|portofolio|klien studio|case study)\b/i;
 

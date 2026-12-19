@@ -27,6 +27,7 @@ export interface BlogSection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  links?: { label: string; href: string }[];
   callout?: {
     title: string;
     body: string;

@@ -4,6 +4,9 @@ import {getAllBlogPosts} from '@/data/blogs';
 
 export const GET: APIRoute = () => Response.json({
   resources:[{
+    name:'Paket Tim AI & Desain',href:'/paket-tim/',logo:'/logo-amc.webp',
+    category:'Kalkulator tim',keywords:'b2b paket tim eo event organizer umkm toko online startup dev studio agency kampus bem hima ukm reseller invoice slot'
+  },{
     name:'Prompt AI & Agent Skill .md Gratis',href:'/prompts/',logo:'/logo-amc.webp',
     category:'Koleksi AMC',keywords:'prompts skills gemini chatgpt claude coding kreator umkm eo'
   }],

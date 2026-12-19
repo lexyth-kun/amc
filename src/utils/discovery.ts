@@ -1,3 +1,4 @@
+import { teamDiscovery } from '@/data/b2b';
 import { prompts, skills } from '@/data/prompts';
 import { active, coverage, detail, label } from '@/data/catalog';
 import { getAllBlogPosts } from '@/data/blogs';
@@ -19,6 +20,7 @@ export function discovery(full:boolean) {
     '## Kanal resmi',site+'/',shop,terms,refund,bot,'Bot WhatsApp '+botWA,
     ...contacts.map(([name,tag,url])=>name+' '+tag+' '+url),
     ...['produk/','kategori/','flash-sale/','cara-order/','faq/','about/','kontak/','blogs/','blogs/rss.xml','llms-full.txt'].map(path=>site+'/'+path),
+    ...teamDiscovery(full),
     '## Prompt AI & Agent Skill .md Gratis',site+'/prompts/',
     ...skills.map(s=>'- ['+s.title+']('+site+s.href+') '+s.summary),
     ...(full?prompts.map(p=>'- ['+p.title+']('+site+'/prompts/#'+p.slug+') '+p.summary):[]),

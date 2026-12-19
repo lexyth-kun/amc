@@ -1,0 +1,115 @@
+---
+import Base from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+import { botWA, faqSchema, terms, wa } from '@/data/site';
+import { packages, services, teamFaq } from '@/data/b2b';
+import { formatRupiah as rp } from '@/utils/format';
+import { estimate } from '@/utils/team-estimate';
+import '@/styles/paket-tim.css';
+
+const initial = packages.eo;
+const items = Object.values(services);
+const first = estimate(initial.items.map(i => ({...i, slots: 1})), wa);
+const steps = [
+  ['Petakan peran', 'Catat siapa yang menulis, mendesain dan memandu rapat. Cek langganan yang masih aktif sebelum menambah slot.'],
+  ['Minta satu invoice', 'Buka ringkasan di WhatsApp. Tambahkan nama tim dan tanggal mulai. Tunggu CS mengonfirmasi stok, garansi dan total akhir.'],
+  ['Bagikan akses', 'Setelah pembayaran, ikuti petunjuk aktivasi tiap layanan. Simpan invoice dan catat tanggal perpanjangan untuk setiap pengguna.'],
+];
+---
+<Base title="Paket Tim AI & Desain | Kalkulator Biaya AMC"
+  description="Hitung biaya AI, desain dan editing per slot untuk EO, UMKM, startup, studio atau organisasi kampus. Pilih paket dan ajukan satu invoice lewat CS AMC."
+  graph={[faqSchema(teamFaq)]}>
+  <div class="team">
+    <div class="sky" aria-hidden="true"><i></i><i></i></div>
+    <header class="wrap team-hero">
+      <h1>Paket tim AI &amp; desain</h1>
+      <p>Gabungkan langganan kreatif tim dalam satu invoice. Pilih layanan dan atur jumlah slot sesuai tugas tiap orang.</p>
+      <a class="more" href={terms}><Icon name="ShieldCheck"/>Cek ketentuan garansi di snk.amc.web.id</a>
+    </header>
+    <div class="wrap team-builder" id="kalkulator">
+      <div class="team-tools">
+        <section aria-labelledby="paket">
+          <div class="team-heading">
+            <h2 id="paket">Pilih paket awal</h2>
+            <a href="#layanan" class="more">Atur sendiri <Icon name="SlidersHorizontal"/></a>
+          </div>
+          <div class="team-options panel">
+            {Object.values(packages).map(p =>
+              <button type="button" data-preset={p.items.map(i=>i.sku).join(',')} aria-pressed={p===initial?'true':'false'}>
+                <span class="team-logos">{p.items.map(i=><img src={i.logo} width="42" height="42" alt={i.name}/>)}</span>
+                <span><strong>{p.name}</strong><small>{p.purpose}</small></span>
+                <b>{rp(p.total)}</b>
+                <Icon name="CircleCheck"/>
+              </button>)}
+          </div>
+          <p class="team-note">Paket awal menghitung satu slot per layanan.</p>
+        </section>
+        <a class="team-jump" href="#ringkasan"><span data-amount>{first.amount}</span> Lihat rincian <Icon name="Receipt"/></a>
+        <section id="layanan" aria-labelledby="team-services">
+          <div class="team-heading">
+            <h2 id="team-services">Layanan &amp; slot</h2>
+            <button type="button" id="team-clear" class="more"><Icon name="RefreshCw"/>Kosongkan</button>
+          </div>
+          <p id="slot-hint" class="team-note">Centang layanan, lalu isi jumlah slot dengan angka bulat mulai dari 1. Harga reguler berlaku per slot untuk durasi yang tertera.</p>
+          <noscript>Aktifkan JavaScript untuk menghitung pilihan sendiri atau konsultasikan kebutuhanmu langsung ke CS.</noscript>
+          <div class="team-list panel">
+            {items.map(item => {
+              const selected = initial.items.includes(item);
+              return <div class="team-row" data-sku={item.sku} data-regular={item.regular}>
+                <label>
+                  <input type="checkbox" value={item.sku} checked={selected}/>
+                  <img src={item.logo} alt="" width="44" height="44"/>
+                  <span><strong>{item.name}</strong><small>{item.variant}</small></span>
+                </label>
+                <b>{rp(item.regular)}</b>
+                <input type="number" min="1" step="1" required inputmode="numeric" value="1" disabled={!selected}
+                  aria-label={'Jumlah slot '+item.name} aria-describedby="slot-hint"/>
+                <span class="team-error" hidden id={'error-'+item.sku}>Isi jumlah slot dengan bilangan bulat mulai dari 1.</span>
+              </div>;
+            })}
+          </div>
+        </section>
+      </div>
+      <aside id="ringkasan" class="team-bill" aria-labelledby="bill-title" tabindex="-1">
+        <div class="team-receipt">
+          <h2 id="bill-title"><Icon name="Receipt"/>Estimasi paket</h2>
+          <ul>
+            {items.map(i=><li data-item={i.sku} hidden={!initial.items.includes(i)}>
+              <span><strong>{i.name}</strong><small>{i.variant}</small></span>
+              <span class="line-qty">× 1</span><b>{rp(i.regular)}</b>
+            </li>)}
+          </ul>
+          <div class="team-total" role="status" aria-atomic="true">
+            <span>Total pembelian awal</span>
+            <strong data-amount>{first.amount}</strong>
+            <p id="team-hint">Masa aktif tiap layanan bisa berbeda. CS akan mengecek stok dan harga akhir.</p>
+          </div>
+          <a id="team-consult" class="btn" href={first.href} data-contact={wa}>
+            <Icon name="MessageCircle"/>Konsultasi Paket via CS WhatsApp
+          </a>
+          <a class="more team-edit" href="#layanan">Ubah layanan &amp; slot <Icon name="SlidersHorizontal"/></a>
+        </div>
+        <div class="team-links">
+          <a class="more" href={botWA}>Order Instan Bot WA 0819-764-2010 <Icon name="ArrowUpRight"/></a>
+          <a class="more" href={terms+'/#reseller'}>Join Reseller <Icon name="ArrowUpRight"/></a>
+        </div>
+      </aside>
+    </div>
+    <section class="wrap section">
+      <h2>Cara pesan untuk tim</h2>
+      <ol class="team-steps">
+        {steps.map(([name, description])=><li><h3>{name}</h3><p>{description}</p></li>)}
+      </ol>
+    </section>
+    <section class="wrap section faq">
+      <div>
+        <h2>Pertanyaan tim dan reseller</h2>
+        <a class="more" href="/prompts/">Coba prompt &amp; skill gratis <Icon name="ArrowRight"/></a>
+      </div>
+      <div>{teamFaq.map(([q,a])=><details class="panel">
+        <summary>{q}<Icon name="ChevronDown"/></summary><p>{a}</p>
+      </details>)}</div>
+    </section>
+  </div>
+  <script src="../scripts/paket-tim.ts"></script>
+</Base>

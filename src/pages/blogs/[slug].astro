@@ -33,6 +33,7 @@ const product=active.find(p=>p.slug===post.relatedProductSlug);
         <tbody>{s.table.rows.map(row=><tr>{row.map(cell=><td>{cell}</td>)}</tr>)}</tbody>
       </table></div>}
       {s.callout && <aside class="panel"><strong>{s.callout.title}</strong><p>{s.callout.body}</p></aside>}
+      {s.links?.map(link=><a class="more" href={link.href}>{link.label}<Icon name="ArrowRight"/></a>)}
     </section>)}
     <section id="faq"><h2>Pertanyaan umum</h2>{post.faqs.map(f=><details class="panel"><summary>{f.q}<Icon name="ChevronDown"/></summary><p>{f.a}</p></details>)}</section>
     <p>{post.closingSummary}</p>

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 const urls = folder => new Set([...readFileSync(join(folder,'sitemap.xml'),'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]));
 const previous=urls('.');
 const next=urls('dist');
-assert(next.size>=119);
+assert(next.size>=124);
 for(const url of previous) assert(next.has(url),'Rute hilang '+url);
 for(const url of next) assert(existsSync(join('dist',new URL(url).pathname,'index.html')),url);
 for(const key of ['_headers','_redirects','robots.txt','llms.txt','llms-full.txt','blogs/rss.xml','order/index.html','search.json','logo-amc.webp','logo-amc.png']){
