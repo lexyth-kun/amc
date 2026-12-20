@@ -96,7 +96,8 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
         await expect(page.locator('.track').first()).toHaveCSS('animation-play-state','paused');
         for(const rail of await page.locator('.rail').all()){
           const index=await rail.evaluate(r=>[...r.querySelectorAll('button')].findIndex(n=>{
-            const b=n.getBoundingClientRect();return b.left>5&&b.right<innerWidth-5;
+            // The marquee stops at a random offset; the click lands on the centre, so that must be on screen.
+            const b=n.getBoundingClientRect(),c=b.left+b.width/2;return c>5&&c<innerWidth-5;
           }));
           expect(index).toBeGreaterThanOrEqual(0);
           const node=rail.locator('button').nth(index);
@@ -104,7 +105,7 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
           await expect(page.locator('#preview')).toBeVisible();
           await page.keyboard.press('Escape');
         }
-        for(const [sku,value] of [['0258','Rp60.000'],['0257','Rp25.000'],['0259','Rp140.000'],['0018','Rp25.000']]){
+        for(const [sku,value] of [['0258','Rp60.000'],['0257','Rp25.000'],['0259','Rp140.000'],['0018','Rp35.000']]){
           await click('.latest [data-sku="AMC-'+sku+'"]');
           await expect(page.locator('#amount')).toHaveText(value);
           await page.keyboard.press('Escape');

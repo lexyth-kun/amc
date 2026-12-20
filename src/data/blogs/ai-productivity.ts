@@ -368,7 +368,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Bingung memilih antara GPT-6.2 Astra, Claude Opus 5.5, atau Gemini 4 Carbon plus Google Drive 2TB? Ini panduan perbandingan objektif berdasarkan kebutuhan dan budget.',
     quickAnswer:
-      'Di tahun 2026, pilih ChatGPT Plus Private (Rp190.000/bulan di AMC) untuk asisten serba bisa dengan privasi total (GPT-6.2 Astra & Sol), pilih Claude Pro (Rp120.000/bulan) untuk kualitas coding dan penulisan panjang paling rapi (Opus 5.5 & Sonnet 5.5), atau pilih Gemini AI Pro (mulai Rp25.000/3 bulan) jika butuh ekosistem Google Docs/Gmail, video AI Veo 3, dan bonus penyimpanan Google Drive 2TB. Ketiganya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Di tahun 2026, pilih ChatGPT Plus Private (Rp190.000/bulan di AMC) untuk asisten serba bisa dengan privasi total (GPT-6.2 Astra & Sol), pilih Claude Pro (Rp120.000/bulan) untuk kualitas coding dan penulisan panjang paling rapi (Opus 5.5 & Sonnet 5.5), atau pilih Gemini AI Pro (mulai Rp35.000/3 bulan) jika butuh ekosistem Google Docs/Gmail, video AI Veo 3, dan bonus penyimpanan Google Drive 2TB. Ketiganya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Terbaik Serba Bisa & Privat', value: 'ChatGPT Plus Private (GPT-6.2 Astra & Sol)' },
       { label: 'Terbaik Coding & Menulis', value: 'Claude Pro (Opus 5.5, Sonnet 5.5, Fable 5.2)' },
@@ -418,7 +418,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
           'Banyak pelanggan Al Muthi Creative menggabungkan dua layanan sekaligus karena biayanya tetap jauh di bawah satu langganan resmi luar negeri. Misalnya: Gemini AI Pro untuk penyimpanan 2TB + riset Google Workspace, dipadukan dengan Claude Pro atau ChatGPT Plus untuk coding dan penulisan mendalam.',
         ],
         bullets: [
-          'Kombinasi Mahasiswa Hemat: Gemini AI Pro (mulai Rp25.000) + Canva Pro (mulai Rp20.000).',
+          'Kombinasi Mahasiswa Hemat: Gemini AI Pro (mulai Rp35.000) + Canva Pro (mulai Rp20.000).',
           'Kombinasi Developer Pro: Claude Pro (Rp120.000) + Gemini AI Pro untuk riset cepat dan penyimpanan cloud.',
           'Kombinasi Bisnis & Privasi Penuh: ChatGPT Plus Private (Rp190.000) + Zoom Pro / Adobe CC.',
         ],
@@ -459,7 +459,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     title: 'Cara Beli Gemini AI Pro Murah dengan Bonus Google Drive 2TB & Veo 3 (Invite Email Pribadi)',
     metaTitle: 'Cara Beli Gemini AI Pro + Google Drive 2TB | AMC',
     metaDescription:
-      'Beli Gemini AI Pro (Gemini 4) invite resmi ke email pribadi plus Google Drive 2TB dan Veo 3 mulai Rp25.000 bayar QRIS di amc.web.id/order.',
+      'Beli Gemini AI Pro (Gemini 4) invite resmi ke email pribadi plus Google Drive 2TB dan Veo 3 mulai Rp35.000 bayar QRIS di amc.web.id/order.',
     category: 'ai-produktivitas',
     categoryLabel: 'AI & Produktivitas',
     primaryKeyword: 'cara beli Gemini AI Pro murah Google Drive 2TB',
@@ -477,12 +477,12 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Aktifkan Gemini 4 Carbon, Neon, Hydrogen, pembuatan video Veo 3, serta ruang penyimpanan Google Drive 2TB langsung ke email pribadimu tanpa berbagi akun.',
     quickAnswer:
-      'Gemini AI Pro tersedia melalui undangan ke email Google kamu. Paket 3 bulan berharga Rp25.000, sementara paket 10 bulan Rp75.000. Gemini AI Ultra 1 bulan adalah paket terpisah dengan harga Rp60.000 dan status No Garansi.',
+      'Gemini AI Pro tersedia melalui undangan ke email Google kamu. Paket 3 bulan berharga Rp35.000, sementara paket 10 bulan Rp75.000. Gemini AI Ultra 1 bulan adalah paket terpisah dengan harga Rp60.000 dan status No Garansi.',
     quickFacts: [
       { label: 'Aktivasi Akun', value: 'Invite resmi langsung ke Gmail pribadimu' },
       { label: 'Model AI 2026', value: 'Gemini 4 Carbon, Neon, Hydrogen & Veo 3' },
       { label: 'Bonus Cloud', value: 'Integrasi Google One / Drive 2TB + Docs & Gmail' },
-      { label: 'Gemini AI Pro', value: 'Rp25.000 (3 bulan) / Rp75.000 (10 bulan)' },
+      { label: 'Gemini AI Pro', value: 'Rp35.000 (3 bulan) / Rp75.000 (10 bulan)' },
     ],
     publishedAt: '2026-12-09T14:00:00+07:00',
     updatedAt: '2026-12-09T14:00:00+07:00',
@@ -716,7 +716,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
           rows: [
             ['Claude Pro', 'Bedah puluhan jurnal PDF, perbaiki struktur paragraf akademik', 'Rp120.000 / bulan'],
             ['ChatGPT Plus Private', 'Bantu olah data statistik/Python, simulasi tanya-jawab dosen penguji', 'Rp190.000 / bulan'],
-            ['Gemini AI Pro', 'Asisten di Google Docs + penyimpanan backup Drive 2TB', 'Mulai Rp25.000 / 3 bln'],
+            ['Gemini AI Pro', 'Asisten di Google Docs + penyimpanan backup Drive 2TB', 'Mulai Rp35.000 / 3 bln'],
             ['Scribd Premium', 'Akses buku referensi, makalah, dan template dokumen akademik', 'Cek live di Web Shop'],
             ['Canva Pro', 'Desain slide seminar proposal & sidang akhir yang bersih', 'Rp20.000 / bln'],
             ['Zoom Pro', 'Wawancara responden penelitian tanpa terputus 40 menit + rekaman', 'Cek live di Web Shop'],
@@ -741,7 +741,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'simulasi-budget-mahasiswa',
         heading: 'Simulasi Budget Hemat: Semua Alat di Bawah Rp100 Ribu',
         paragraphs: [
-          'Dengan memilih paket hemat di Al Muthi Creative, mahasiswa tidak perlu mengeluarkan jutaan rupiah. Kombinasi Gemini AI Pro (mulai Rp25.000) + Canva Pro (mulai Rp20.000) + Scribd Premium sudah cukup kuat untuk mempercepat riset hingga sidang akhir.',
+          'Dengan memilih paket hemat di Al Muthi Creative, mahasiswa tidak perlu mengeluarkan jutaan rupiah. Kombinasi Gemini AI Pro (mulai Rp35.000) + Canva Pro (mulai Rp20.000) + Scribd Premium sudah cukup kuat untuk mempercepat riset hingga sidang akhir.',
         ],
       },
       {
@@ -855,7 +855,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
         id: 'hemat-biaya-tools-dev',
         heading: 'Cara Hemat Berlangganan Tools Developer di Indonesia',
         paragraphs: [
-          'Di Al Muthi Creative, developer tidak perlu menanggung kurs kartu kredit yang mahal. Kamu bisa memesan Claude Pro (Rp120.000/bulan), ChatGPT Plus Private (Rp190.000/bulan), dan Gemini AI Pro (mulai Rp25.000) dengan proses cepat lewat QRIS dan garansi penuh.',
+          'Di Al Muthi Creative, developer tidak perlu menanggung kurs kartu kredit yang mahal. Kamu bisa memesan Claude Pro (Rp120.000/bulan), ChatGPT Plus Private (Rp190.000/bulan), dan Gemini AI Pro (mulai Rp35.000) dengan proses cepat lewat QRIS dan garansi penuh.',
         ],
       },
     ],
@@ -866,7 +866,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah Gemini 4 juga bagus untuk programmer pemula?',
-        a: 'Sangat bagus. Gemini AI Pro mudah dijangkau mulai Rp25.000 dan mampu menjelaskan pesan error, tangkapan layar kode, serta logika algoritma langkah demi langkah.',
+        a: 'Sangat bagus. Gemini AI Pro mudah dijangkau mulai Rp35.000 dan mampu menjelaskan pesan error, tangkapan layar kode, serta logika algoritma langkah demi langkah.',
       },
       {
         q: 'Bagaimana cara order akun AI developer di AMC?',
@@ -1012,7 +1012,7 @@ export const AI_PRODUCTIVITY_POSTS: BlogPost[] = [
     excerpt:
       'Notifikasi penyimpanan Gmail dan Google Photos penuh mengganggu email masuk? Ini solusi upgrade Google One hingga 2TB secara privat dan hemat tanpa kartu kredit.',
     quickAnswer:
-      'Kamu dapat memperluas kapasitas Google Drive, Gmail, dan Google Photos hingga 2TB dengan biaya jauh lebih hemat melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC. Tersedia layanan Google Drive / Google One serta paket bundling Gemini AI Pro + Drive 2TB (mulai Rp25.000) yang diaktifkan via invite ke email pribadimu sehingga seluruh file tetap 100% rahasia.',
+      'Kamu dapat memperluas kapasitas Google Drive, Gmail, dan Google Photos hingga 2TB dengan biaya jauh lebih hemat melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC. Tersedia layanan Google Drive / Google One serta paket bundling Gemini AI Pro + Drive 2TB (mulai Rp35.000) yang diaktifkan via invite ke email pribadimu sehingga seluruh file tetap 100% rahasia.',
     quickFacts: [
       { label: 'Cakupan Kuota', value: 'Google Drive, Google Photos & Gmail terpadu' },
       { label: 'Privasi Berkas', value: '100% Privat milik akun Gmail sendiri' },

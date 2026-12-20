@@ -240,12 +240,12 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Keunggulan unik Google Antigravity (AGY) adalah agen yang bisa menulis kode animasi, membuka pratinjau browser sendiri untuk mengecek visual, lalu memolesnya hingga mulus.',
     quickAnswer:
-      'Cara buat animasi video AI pakai Google Antigravity (AGY) adalah memanfaatkan platform agentic Google Antigravity (IDE, Antigravity 2.0, atau CLI agy) untuk merancang animasi Remotion, Three.js 3D, atau GSAP, lalu membiarkan agen memeriksa sendiri hasil visualnya lewat fitur browser bawaan sebelum merender MP4. Padukan dengan Gemini AI Pro (Gemini 4 & Veo 3 + Google Drive 2TB mulai Rp25.000 di amc.web.id/order atau Bot WhatsApp 24 jam AMC) untuk klip video sinematik AI.',
+      'Cara buat animasi video AI pakai Google Antigravity (AGY) adalah memanfaatkan platform agentic Google Antigravity (IDE, Antigravity 2.0, atau CLI agy) untuk merancang animasi Remotion, Three.js 3D, atau GSAP, lalu membiarkan agen memeriksa sendiri hasil visualnya lewat fitur browser bawaan sebelum merender MP4. Padukan dengan Gemini AI Pro (Gemini 4 & Veo 3 + Google Drive 2TB mulai Rp35.000 di amc.web.id/order atau Bot WhatsApp 24 jam AMC) untuk klip video sinematik AI.',
     quickFacts: [
       { label: 'Platform Agentic', value: 'Google Antigravity (IDE, App 2.0 & CLI agy)' },
       { label: 'Keunggulan Unik', value: 'Verifikasi visual otomatis via built-in browser' },
       { label: 'Sinergi Video AI', value: 'Gemini AI Pro (Gemini 4 + Veo 3 + 2TB Drive)' },
-      { label: 'Harga Gemini Pro AMC', value: 'Mulai Rp25.000 (3 Bulan) via QRIS' },
+      { label: 'Harga Gemini Pro AMC', value: 'Mulai Rp35.000 (3 Bulan) via QRIS' },
     ],
     publishedAt: '2026-12-11T10:30:00+07:00',
     updatedAt: '2026-12-11T10:30:00+07:00',
@@ -289,9 +289,9 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         id: 'hemat-ekosistem-google-ai',
-        heading: 'Aktifkan Ekosistem Gemini AI Pro Mulai Rp25.000 di AMC',
+        heading: 'Aktifkan Ekosistem Gemini AI Pro Mulai Rp35.000 di AMC',
         paragraphs: [
-          'Untuk mendukung penyimpanan file render video besar dan akses penuh lini Gemini 4 (Carbon, Neon, Hydrogen) serta Veo 3, kamu bisa mengaktifkan Gemini AI Pro invite resmi ke email Google pribadimu mulai Rp25.000 di amc.web.id/order atau lewat Bot WhatsApp 24 jam AMC.',
+          'Untuk mendukung penyimpanan file render video besar dan akses penuh lini Gemini 4 (Carbon, Neon, Hydrogen) serta Veo 3, kamu bisa mengaktifkan Gemini AI Pro invite resmi ke email Google pribadimu mulai Rp35.000 di amc.web.id/order atau lewat Bot WhatsApp 24 jam AMC.',
         ],
       },
     ],
@@ -633,7 +633,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       { label: '4 Permukaan AGY', value: 'Antigravity IDE, App 2.0, CLI (agy) & Python SDK' },
       { label: 'Sistem Ekstensi', value: 'Skills, Rules, Hooks, Plugins & MCP Server' },
       { label: 'Verifikasi Visual', value: 'Built-in Browser Automation & Screenshot QA' },
-      { label: 'Sinergi AI Google', value: 'Gemini AI Pro (Gemini 4) mulai Rp25.000 di AMC' },
+      { label: 'Sinergi AI Google', value: 'Gemini AI Pro (Gemini 4) mulai Rp35.000 di AMC' },
     ],
     publishedAt: '2026-12-11T08:30:00+07:00',
     updatedAt: '2026-12-11T08:30:00+07:00',
@@ -679,7 +679,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
         id: 'lengkapi-dengan-gemini-claude-chatgpt',
         heading: 'Kombinasi Terbaik untuk Developer Indonesia',
         paragraphs: [
-          'Banyak developer modern memadukan Google Antigravity bersama langganan Gemini AI Pro (mulai Rp25.000/3 bulan untuk Gemini 4 & penyimpanan Google Drive 2TB), Claude Pro (Rp120.000/bulan), atau ChatGPT Plus Private (Rp190.000/bulan) yang semuanya tersedia bergaransi lewat QRIS di Al Muthi Creative.',
+          'Banyak developer modern memadukan Google Antigravity bersama langganan Gemini AI Pro (mulai Rp35.000/3 bulan untuk Gemini 4 & penyimpanan Google Drive 2TB), Claude Pro (Rp120.000/bulan), atau ChatGPT Plus Private (Rp190.000/bulan) yang semuanya tersedia bergaransi lewat QRIS di Al Muthi Creative.',
         ],
       },
     ],
@@ -758,7 +758,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
             ['Kekuatan Paling Menonjol', 'Desain UI rapi, kode modular, konteks 1M token', 'Tugas paralel cloud sandbox, Python & FFmpeg', 'Multi-agent, Artifacts, Browser QA otomatis'],
             ['Pengalaman Pemula', 'Sangat ramah lewat Artifacts & bahasa natural', 'Sangat cepat dengan mode Instant hingga Extra High', 'Terstruktur dengan langkah checklist & preview visual'],
             ['Cocok untuk Proyek', 'Landing page premium, SaaS, animasi Remotion', 'Otomasi backend, bot, skrip batch & riset', 'Aplikasi web end-to-end, otomasi lintas layanan'],
-            ['Akses Hemat di AMC', 'Claude Pro Rp120.000/bln', 'ChatGPT Plus Private Rp190.000/bln', 'Gemini AI Pro mulai Rp25.000/3 bln'],
+            ['Akses Hemat di AMC', 'Claude Pro Rp120.000/bln', 'ChatGPT Plus Private Rp190.000/bln', 'Gemini AI Pro mulai Rp35.000/3 bln'],
           ],
         },
       },
@@ -783,7 +783,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Jika hanya memilih satu langganan AI dulu untuk vibe coding, mana yang paling pas?',
-        a: 'Untuk budget paling hemat mulai dari Gemini AI Pro (mulai Rp25.000), atau langsung ambil Claude Pro (Rp120.000/bulan) untuk kualitas antarmuka dan penulisan kode paling rapi.',
+        a: 'Untuk budget paling hemat mulai dari Gemini AI Pro (mulai Rp35.000), atau langsung ambil Claude Pro (Rp120.000/bulan) untuk kualitas antarmuka dan penulisan kode paling rapi.',
       },
       {
         q: 'Bisakah membeli Claude Pro, ChatGPT Plus, dan Gemini AI Pro sekaligus di AMC?',

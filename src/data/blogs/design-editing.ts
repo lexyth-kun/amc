@@ -798,7 +798,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Menjadi content creator profesional tidak perlu modal jutaan untuk langganan software. Ini racikan 4 aplikasi inti dengan total biaya di bawah Rp100.000 per bulan.',
     quickAnswer:
-      'Contoh kombinasi kreator di AMC mencakup Gemini AI Pro 3 bulan Rp25.000, Canva Pro Head 1 bulan Rp20.000, CapCut Pro Team 30 hari Rp40.000, dan Wink VIP 7 hari Rp7.000. Total awal Rp92.000 dengan masa akses berbeda.',
+      'Contoh kombinasi kreator di AMC mencakup Gemini AI Pro 3 bulan Rp35.000, Canva Pro Head 1 bulan Rp20.000, CapCut Pro Team 30 hari Rp40.000, dan Wink VIP 7 hari Rp7.000. Total awal Rp92.000 dengan masa akses berbeda.',
     quickFacts: [
       { label: 'Riset & Skrip Konten', value: 'Gemini AI Pro / ChatGPT Plus' },
       { label: 'Thumbnail & Carousel', value: 'Canva Pro / Adobe Express' },
@@ -825,7 +825,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
           caption: 'Simulasi stack hemat kreator di Al Muthi Creative',
           headers: ['Tahap Produksi', 'Aplikasi Rekomendasi', 'Estimasi Biaya Hemat AMC'],
           rows: [
-            ['1. Ide Hook & Skrip', 'Gemini AI Pro (3 Bulan + 2TB Drive)', 'Rp25.000'],
+            ['1. Ide Hook & Skrip', 'Gemini AI Pro (3 Bulan + 2TB Drive)', 'Rp35.000'],
             ['2. Desain Thumbnail & Slide', 'Canva Pro Head (1 Bulan)', 'Rp20.000'],
             ['3. Edit Video & AI Caption', 'CapCut Pro Team (30 Hari)', 'Rp40.000'],
             ['4. Penjernih Video HD/4K', 'Wink VIP (7 Hari saat upload besar)', 'Rp7.000'],
