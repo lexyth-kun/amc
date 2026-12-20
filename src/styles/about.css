@@ -7,14 +7,21 @@
 #about-hero .wrap{max-width:54%}
 #about-hero #pause{margin-top:16px}
 #about-hero #pause svg{background:var(--card)}
-#founder-hologram-card{
-  position:relative;flex:none;width:min(34%,300px);aspect-ratio:1/1.1;
-  border-radius:18px;overflow:clip;transition:transform .4s var(--ease);
+#founder-slideshow{
+  position:relative;isolation:isolate;flex:none;width:min(34%,300px);aspect-ratio:1;
+  border-radius:18px;overflow:clip;
 }
-#founder-hologram-card img,#founder-hologram-canvas{position:absolute;inset:0;width:100%;height:100%;max-height:none}
-#founder-hologram-canvas{background:radial-gradient(at 55% 64%,#0f4972,#08182d);opacity:0}
+#founder-slideshow img{
+  position:absolute;inset:0;width:100%;height:100%;max-height:none;
+  border-radius:0;object-fit:cover;object-position:center;opacity:0;
+}
+#founder-slideshow img[aria-hidden=false]{opacity:1;z-index:1}
+#founder-slideshow button{position:absolute;bottom:12px;right:12px;z-index:2;width:44px;height:44px}
+#founder-slideshow button:focus-visible{outline-color:white;box-shadow:0 0 0 7px #0a2344}
 @media(prefers-reduced-motion:no-preference){
-  :root:not(.paused) #founder-hologram-canvas[data-hologram-photo-loaded]{opacity:1}
+  /* Keep the outgoing photo opaque underneath until the new one covers it. */
+  #founder-slideshow img{transition:opacity 0s 600ms}
+  #founder-slideshow img[aria-hidden=false]{transition:opacity 600ms ease-in-out}
 }
 #ulasan-layanan{margin-top:68px;position:relative;overflow:clip}
 #review-deck-stage{display:flex;align-items:center;justify-content:center;flex-direction:column;padding:38px 0}
@@ -45,12 +52,11 @@
   #review-deck-stage .more{margin-top:15px}
 }
 @media(max-width:700px){
-  #founder-hologram-card{width:100%;max-width:280px;align-self:center}
+  #founder-slideshow{width:100%;max-width:280px;align-self:center}
   #about-hero{padding-top:176px}
   #about-order-cta .actions{flex-direction:column}
   #about-order-cta [data-about-spheres]{mask-image:radial-gradient(ellipse 72% 54%,transparent 58%,black)}
 }
 @media(prefers-reduced-motion:reduce){
   [data-about-spheres]{display:none}
-  #founder-hologram-card{transform:none!important}
 }

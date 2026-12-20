@@ -19,9 +19,15 @@ import Blocks from '@/components/Blocks.astro';
     </div>
   </header>
   <section class="wrap section founder panel">
-    <div id="founder-hologram-card">
-      <img src="/adrian-founder.webp" alt="Adrian Ali Muthi" width="260" height="280"/>
-      <canvas id="founder-hologram-canvas" data-photo-src="/adrian-founder.webp" aria-hidden="true"></canvas>
+    <div id="founder-slideshow">
+      {[1,2,3,4].map(n=>(
+        <img src={`/about/founder-${n}.webp`} alt="Adrian Ali Muthi, pendiri AMC"
+          width="900" height="900" decoding="async" fetchpriority={n===1?'auto':'low'}
+          aria-hidden={n!==1}/>
+      ))}
+      <button type="button" class="round" hidden aria-label="Jeda pergantian foto pendiri">
+        <Icon name="Pause"/>
+      </button>
     </div>
     <div><div class="eyebrow">Pendiri AMC</div><h2>Adrian Ali Muthi</h2>
     <p>Adrian merancang dan mengelola situs AMC, Web Shop, dan jalur pemesanan lewat bot. Tujuannya sederhana. Kamu bisa melihat biaya dan batas penggunaan setiap paket sebelum membayar.</p>

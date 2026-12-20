@@ -66,7 +66,7 @@ for(const [width,height] of [[1440,900],[390,844]])for(const theme of ['light','
       }else await page.mouse.wheel(0,520);
       await expect(page).toHaveURL(/\/about\/$/);
       await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
-      await expect(page.locator('#founder-hologram-canvas')).toHaveAttribute('data-hologram-photo-loaded','true');
+      await expect(page.locator('#founder-slideshow img[aria-hidden=false]')).toHaveAttribute('src','/about/founder-1.webp');
       await expect(page.locator('#about-particles-canvas')).toHaveAttribute('data-sphere-count',/\d+/);
       await expect(page.locator('#ulasan-layanan')).toHaveClass(/pinned/);
       for(const [i,p] of [.04,.55,.96].entries()){
@@ -87,6 +87,33 @@ for(const [width,height] of [[1440,900],[390,844]])for(const theme of ['light','
     });
   });
 }
+
+test('About founder photos loop, pause by keyboard and respect reduced motion',async({page})=>{
+  await page.clock.install();
+  await page.goto('/about/');
+  const card=page.locator('#founder-slideshow');
+  const current=card.locator('img[aria-hidden=false]');
+  const control=card.getByRole('button');
+  await card.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+  await expect(card).toBeInViewport();
+  await card.evaluate(el=>Promise.all(Array.from(el.querySelectorAll('img'),photo=>photo.decode())));
+  await expect(current).toHaveCSS('transition-duration','0.6s');
+  await control.press('Space');
+  await expect(control).toHaveAccessibleName('Lanjutkan pergantian foto pendiri');
+  await page.clock.fastForward(11_000);
+  await expect(current).toHaveAttribute('src','/about/founder-1.webp');
+  await control.press('Enter');
+  await expect(control).toHaveAccessibleName('Jeda pergantian foto pendiri');
+  for(const n of [2,3,4,1]){
+    await page.clock.fastForward(10_000);
+    await expect(current).toHaveAttribute('src',`/about/founder-${n}.webp`);
+  }
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await expect(control).toHaveAccessibleName('Lanjutkan pergantian foto pendiri');
+  await page.clock.fastForward(11_000);
+  await expect(current).toHaveAttribute('src','/about/founder-1.webp');
+  await expect(current).toHaveCSS('transition-duration','0s');
+});
 
 test('CSS clouds keep moving when WebGL cannot start',async({page})=>{
   const errors=monitor(page);
