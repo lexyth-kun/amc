@@ -66,3 +66,20 @@ builder.querySelector('#team-clear')!.addEventListener('click', () => select([])
 builder.addEventListener('input', update);
 window.addEventListener('pageshow', update);
 update();
+
+const request = document.querySelector<HTMLFormElement>('#team-request')!;
+request.addEventListener('submit', event => {
+  event.preventDefault();
+  const data = new FormData(request);
+  const message = [
+    'Halo CS AMC, saya ingin minta penawaran Paket Tim.',
+    'Aplikasi: ' + String(data.get('apps')).trim(),
+    'Durasi: ' + data.get('months') + ' bulan',
+    'Jumlah pengguna: ' + data.get('users') + ' orang',
+    'Bisa bantu cek stok, total biaya dan garansi untuk satu invoice?',
+  ].join('\n');
+  const url = new URL(request.dataset.contact!);
+  url.searchParams.set('text', message);
+  window.location.assign(url.href);
+});
+request.hidden = false;

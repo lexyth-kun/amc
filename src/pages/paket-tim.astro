@@ -1,7 +1,7 @@
 ---
 import Base from '@/layouts/BaseLayout.astro';
 import Icon from '@/components/Icon.astro';
-import { botWA, faqSchema, terms, wa } from '@/data/site';
+import { botWA, faqSchema, shop, terms, wa } from '@/data/site';
 import { packages, services, teamFaq } from '@/data/b2b';
 import { formatRupiah as rp } from '@/utils/format';
 import { estimate } from '@/utils/team-estimate';
@@ -23,7 +23,11 @@ const steps = [
     <div class="sky" aria-hidden="true"><i></i><i></i></div>
     <header class="wrap team-hero">
       <h1>Paket tim AI &amp; desain</h1>
-      <p>Gabungkan langganan kreatif tim dalam satu invoice. Pilih layanan dan atur jumlah slot sesuai tugas tiap orang.</p>
+      <p>Pilih aplikasi untuk tiap peran dan ajukan satu invoice untuk seluruh tim. Sudah punya langganan? Hapus aplikasi itu dari paket awal.</p>
+      <div class="team-actions">
+        <a class="btn" href="#konsultasi">Minta penawaran tim</a>
+        <a class="more" href={shop}>Beli langsung di AMC Order <Icon name="ArrowUpRight"/></a>
+      </div>
       <a class="more" href={terms}><Icon name="ShieldCheck"/>Cek ketentuan garansi di snk.amc.web.id</a>
     </header>
     <div class="wrap team-builder" id="kalkulator">
@@ -36,13 +40,13 @@ const steps = [
           <div class="team-options panel">
             {Object.values(packages).map(p =>
               <button type="button" data-preset={p.items.map(i=>i.sku).join(',')} aria-pressed={p===initial?'true':'false'}>
-                <span class="team-logos">{p.items.map(i=><img src={i.logo} width="42" height="42" alt={i.name}/>)}</span>
-                <span><strong>{p.name}</strong><small>{p.purpose}</small></span>
+                <span class="team-logos" aria-hidden="true">{p.items.map(i=><img src={i.logo} width="42" height="42" alt={i.name}/>)}</span>
+                <span><strong>{p.name}</strong><small>{p.purpose}</small><small>{p.items.map(i=>i.name).join(" · ")}</small></span>
                 <b>{rp(p.total)}</b>
                 <Icon name="CircleCheck"/>
               </button>)}
           </div>
-          <p class="team-note">Paket awal menghitung satu slot per layanan.</p>
+          <p class="team-note">Harga awal mencakup satu slot per aplikasi. Ubah jumlahnya sesuai kebutuhan, misalnya dua desainer Canva dan satu host Zoom.</p>
         </section>
         <a class="team-jump" href="#ringkasan"><span data-amount>{first.amount}</span> Lihat rincian <Icon name="Receipt"/></a>
         <section id="layanan" aria-labelledby="team-services">
@@ -85,8 +89,9 @@ const steps = [
             <p id="team-hint">Masa aktif tiap layanan bisa berbeda. CS akan mengecek stok dan harga akhir.</p>
           </div>
           <a id="team-consult" class="btn" href={first.href} data-contact={wa}>
-            <Icon name="MessageCircle"/>Konsultasi Paket via CS WhatsApp
+            <Icon name="MessageCircle"/>Kirim rincian ke WhatsApp
           </a>
+          <a class="more team-shop" href={shop}>Pilih dan beli per aplikasi di AMC Order <Icon name="ArrowUpRight"/></a>
           <a class="more team-edit" href="#layanan">Ubah layanan &amp; slot <Icon name="SlidersHorizontal"/></a>
         </div>
         <div class="team-links">
@@ -95,6 +100,26 @@ const steps = [
         </div>
       </aside>
     </div>
+    <section id="konsultasi" class="wrap panel team-custom" aria-labelledby="custom-title" tabindex="-1">
+      <div>
+        <h2 id="custom-title">Minta penawaran tim</h2>
+        <p>Butuh aplikasi atau durasi lain? Tulis kebutuhan tim di sini. CS akan mengecek pilihan paket, stok dan biaya untuk seluruh pengguna.</p>
+        <p>Form ini terpisah dari kalkulator. Kamu bisa meninjau pesan di WhatsApp sebelum mengirimnya.</p>
+      </div>
+      <noscript><a class="btn" href={wa}>Hubungi CS WhatsApp</a></noscript>
+      <form id="team-request" data-contact={wa} hidden>
+        <label class="team-wide">Aplikasi yang dibutuhkan
+          <input name="apps" required maxlength="180" pattern={".*\\S.*"} title="Isi nama aplikasi" placeholder="Misalnya Canva Pro dan Zoom Pro"/>
+        </label>
+        <label>Durasi (bulan)
+          <input name="months" type="number" min="1" max={Number.MAX_SAFE_INTEGER} step="1" required inputmode="numeric" placeholder="3"/>
+        </label>
+        <label>Jumlah pengguna
+          <input name="users" type="number" min="1" max={Number.MAX_SAFE_INTEGER} step="1" required inputmode="numeric" placeholder="5"/>
+        </label>
+        <button class="btn team-wide" type="submit"><Icon name="MessageCircle"/>Lanjut ke WhatsApp</button>
+      </form>
+    </section>
     <section class="wrap section">
       <h2>Cara pesan untuk tim</h2>
       <ol class="team-steps">

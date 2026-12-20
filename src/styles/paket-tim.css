@@ -111,3 +111,24 @@
   .team-bill li{gap:8px}
   .team-receipt .btn{font-size:13px}
 }
+
+.team-actions{display:flex;justify-content:center;align-items:center;gap:6px 24px;flex-wrap:wrap;margin-top:20px}
+.team-actions .more{margin:0}
+.team-shop{display:flex;justify-content:center;text-align:center;margin-top:8px;font-size:14px}
+.team-custom{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,76px);padding:var(--gutter);margin-top:48px}
+.team-custom h2{font-size:clamp(24px,3vw,36px)}
+.team-custom p{font-size:15px;margin-top:12px}
+.team-custom form:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}
+.team-wide{grid-column:1/-1}
+.team-custom label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:14px;font-weight:700}
+.team-custom input{width:100%;min-width:0;padding:10px 12px;min-height:48px;border:1px solid var(--muted);border-radius:12px;font:inherit;font-weight:400;font-size:16px;background:var(--card);color:var(--ink)}
+.team-custom input::placeholder{color:var(--body)}
+.team-custom input:user-invalid{border:2px dashed var(--ink)}
+.team-custom input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media(max-width:960px){
+  .team-custom{grid-template-columns:minmax(0,1fr);max-width:680px;margin-top:32px}
+}
+@media(max-width:480px){
+  .team-actions{flex-direction:column}
+  .team-custom form:not([hidden]){grid-template-columns:minmax(0,1fr)}
+}

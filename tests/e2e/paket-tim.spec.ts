@@ -142,3 +142,29 @@ test('navbar dalam satu baris pada layar desktop',async({page})=>{
     expect.soft(fits,String(width)).toBe(true);
   }
 });
+
+test('permintaan khusus dan pembelian langsung', async ({page}) => {
+  await page.setViewportSize({width:360,height:800});
+  await page.goto('/paket-tim/');
+  for (const link of ['.team-actions .more', '.team-shop']) {
+    await expect(page.locator(link)).toHaveAttribute('href', 'https://order.amc.web.id');
+  }
+  await page.locator('.team-actions .btn').click();
+  const form = page.locator('#team-request');
+  await expect(form).toBeInViewport();
+  if (capture) await form.screenshot({caret:'initial',path:'.qa/b2b/form-360.png'});
+  await form.locator('[name=apps]').fill('   ');
+  await form.locator('[name=months]').fill('0');
+  await form.locator('[name=users]').fill('1.5');
+  await expect(form.locator('input:invalid')).toHaveCount(3);
+  await form.locator('[name=apps]').fill(' Canva & Zoom + AI ');
+  await form.locator('[name=months]').fill('6');
+  await form.locator('[name=users]').fill('12');
+  await page.route(wa+'**', route => route.fulfill({body:'OK'}));
+  await form.locator('button').press('Enter');
+  await page.waitForURL(wa+'**');
+  const message = new URL(page.url()).searchParams.get('text');
+  expect(message).toContain('Canva & Zoom + AI');
+  expect(message).toContain('6 bulan');
+  expect(message).toContain('12 orang');
+});
