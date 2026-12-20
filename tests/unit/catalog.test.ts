@@ -22,13 +22,19 @@ describe('Katalog AMC',()=>{
       for(const v of p.plans)expect(coverage(p,v)).toBeTruthy();
     }
   });
-  it.runIf(existsSync(source))('matches every active web row in the private master CSV, including regular prices',()=>{
+  it('validates the regular snapshot independently of bot or partner prices',()=>{
+    // Independent check also runs in CI without a local CSV. Never write catalog data.
+    const gemini=plans.find(v=>v.sku==='AMC-0018');
+    expect(gemini?.regular,'AMC-0018 · harga publik harus mengikuti reguler Order dan D1').toBe(35000);
+    expect(gemini?.price).toBe(gemini?.regular);
+    if(!existsSync(source))return;
     const rows:Record<string,string>[]=parse(readFileSync(source),{bom:true,columns:true,skip_empty_lines:true});
     const expected=rows.filter(r=>r.status==='ACTIVE'&&r.show_web==='TRUE');
     expect(plans).toHaveLength(expected.length);
     for(const r of expected){
       const plan=plans.find(v=>v.sku===r.sku);
-      expect(plan).toMatchObject({service:r.service,regular:Number(r.amount),note:r.warranty_note.trim(),instant:r.fulfillment==='INSTANT'});
+      expect(plan, r.sku).toMatchObject({service:r.service,note:r.warranty_note.trim(),instant:r.fulfillment==='INSTANT'});
+      expect(plan?.regular, r.sku+' · harga reguler berbeda dari sumber pembanding').toBe(Number(r.amount));
       if(r.sku!=='AMC-0011')expect(plan?.label).toBe(r.package.trim().replace(/\s+/g,' '));
     }
   });
@@ -45,7 +51,7 @@ describe('Katalog AMC',()=>{
   });
   it('publishes the corrected Gemini invite and new plans without overstating coverage',()=>{
     const find=(sku:string)=>plans.find(v=>v.sku==='AMC-'+sku)!;
-    expect(find('0018')).toMatchObject({label:'3 Bulan Invite · Full Garansi (Email Kamu)',regular:25000,price:25000});
+    expect(find('0018')).toMatchObject({label:'3 Bulan Invite · Full Garansi (Email Kamu)',service:'Gemini AI Pro'});
     expect(find('0019')).toMatchObject({label:'10 Bulan Invite - Email Kamu',regular:75000,price:75000});
     expect(plans.some(v=>v.sku==='AMC-0020')).toBe(false);
     expect(plans.filter(v=>v.service==='Gemini AI Pro').map(v=>v.sku)).toEqual(['AMC-0018','AMC-0019']);
