@@ -54,6 +54,16 @@ for(const url of pages){
     assert(doc.querySelector('a[href="'+link+'"]'),link);
   }
   assert.equal(points.find(item=>item.url===whatsapp)?.telephone,'+62 819-764-2010');
+  if(/^\/produk\/.+/.test(path)){
+    for(const offer of graph.find(item=>item['@type']==='Product').offers||[]){
+      assert.match(offer.validFrom,/^\d{4}-\d{2}-\d{2}$/,path);
+      assert.match(offer.priceValidUntil,/^\d{4}-\d{2}-\d{2}$/,path);
+      assert(offer.validFrom<offer.priceValidUntil&&offer.priceValidUntil>new Date().toISOString().slice(0,10),path);
+      assert.equal(offer.itemCondition,'https://schema.org/NewCondition');
+      assert.equal(offer.hasMerchantReturnPolicy.applicableCountry,'ID');
+      assert.equal(offer.shippingDetails.shippingDestination.addressCountry,'ID');
+    }
+  }
   if(/^\/blogs\/.+/.test(path)){
     assert(graph.some(item=>item['@type']==='BlogPosting'));
     const panels=doc.querySelectorAll('article .prompt-retention');

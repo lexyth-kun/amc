@@ -2,6 +2,9 @@ export const site = 'https://amc.web.id';
 export const shop = 'https://order.amc.web.id';
 export const terms = 'https://snk.amc.web.id';
 export const refund = 'https://refund.amc.web.id';
+// Merchant listing: tanggal katalog berlaku. Majukan priceValidUntil sebelum lewat.
+export const offerValidFrom = '2026-12-21';
+export const priceValidUntil = '2027-12-31';
 export const channel = 'https://t.me/infoamc0';
 export const wa = 'https://wa.me/6285117120101';
 export const phone = '+62 851-1712-0101';

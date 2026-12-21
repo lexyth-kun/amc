@@ -8,7 +8,7 @@ import {getAllBlogPosts} from '@/data/blogs';
 import products from '@/data/products.json';
 import {label,coverage,tip,order,detail} from '@/data/catalog';
 import {formatRupiah as rp} from '@/utils/format';
-import {site,terms,channel,wa} from '@/data/site';
+import {site,terms,channel,wa,offerValidFrom,priceValidUntil} from '@/data/site';
 export function getStaticPaths(){
   return products.filter(p=>!p.inline).map(p=>({params:{slug:p.slug},props:{p}}));
 }
@@ -18,7 +18,14 @@ const plans=p.plans;
 const url=site+detail(p);
 const description=plans.length?'Cek '+plans.length+' paket '+p.name+' mulai '+rp(plans[0].price)+' di Al Muthi Creative. Bandingkan pilihan, cara aktivasi, dan garansi lalu pesan dengan QRIS.':p.name+' belum tersedia di AMC. Lihat katalog dan ikuti Channel Telegram untuk informasi ketersediaan.';
 const product={'@type':'Product',name:p.name,url,image:site+p.logo,description,category:p.category,
-  ...(plans.length?{offers:plans.map(v=>({'@type':'Offer',sku:v.sku,name:label(p,v),price:v.price,priceCurrency:'IDR',availability:'https://schema.org/InStock',url:order(p),seller:{'@id':site+'/#organization'}}))}:{})};
+  ...(plans.length?{offers:plans.map(v=>({'@type':'Offer',sku:v.sku,name:label(p,v),price:v.price,priceCurrency:'IDR',
+    validFrom:offerValidFrom,priceValidUntil,itemCondition:'https://schema.org/NewCondition',
+    availability:'https://schema.org/InStock',url:order(p),seller:{'@id':site+'/#organization'},
+    // Produk digital: dikirim online tanpa ongkir; tidak ada retur, klaim garansi mengikuti S&K.
+    shippingDetails:{'@type':'OfferShippingDetails',shippingRate:{'@type':'MonetaryAmount',value:0,currency:'IDR'},
+      shippingDestination:{'@type':'DefinedRegion',addressCountry:'ID'},
+      deliveryTime:{'@type':'ShippingDeliveryTime',handlingTime:{'@type':'QuantitativeValue',minValue:0,maxValue:1,unitCode:'DAY'},transitTime:{'@type':'QuantitativeValue',minValue:0,maxValue:0,unitCode:'DAY'}}},
+    hasMerchantReturnPolicy:{'@type':'MerchantReturnPolicy',applicableCountry:'ID',returnPolicyCategory:'https://schema.org/MerchantReturnNotPermitted',merchantReturnLink:terms}}))}:{})};
 const crumb={'@type':'BreadcrumbList',itemListElement:[['Beranda','/'],['Produk','/produk/'],[p.name,detail(p)]].map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:site+path}))};
 ---
 <Base title={p.name+' | Paket, Harga & Garansi di Al Muthi Creative'} description={description} graph={[product,crumb]}>
