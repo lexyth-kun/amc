@@ -60,15 +60,15 @@ describe('AMC SEO & AI-Search Blog System (72+ Articles)', () => {
     }
   });
 
-  it('directs every single blog article closing CTA to amc.web.id/order and Bot WhatsApp without exposing raw wa.me text', () => {
-    expect(AMC_ORDER_URL).toBe('https://order.amc.web.id');
+  it('directs every single blog article closing CTA to almuthi.id/order and Bot WhatsApp without exposing raw wa.me text', () => {
+    expect(AMC_ORDER_URL).toBe('https://order.almuthi.id');
     expect(AMC_WA_BOT_BASE).toBe('https://wa.me/628197642010');
 
     for (const post of ALL_BLOG_POSTS) {
       expect(
         post.closingSummary,
-        `Missing amc.web.id/order in closingSummary of ${post.slug}`
-      ).toContain('amc.web.id/order');
+        `Missing almuthi.id/order in closingSummary of ${post.slug}`
+      ).toContain('almuthi.id/order');
       expect(
         post.closingSummary,
         `Missing Bot WhatsApp / Bot WA reference in closingSummary of ${post.slug}`

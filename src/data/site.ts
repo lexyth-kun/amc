@@ -1,9 +1,12 @@
-export const site = 'https://amc.web.id';
-export const shop = 'https://order.amc.web.id';
-export const terms = 'https://snk.amc.web.id';
-export const refund = 'https://refund.amc.web.id';
+export const site = 'https://almuthi.id';
+export const shop = 'https://order.almuthi.id';
+export const terms = 'https://snk.almuthi.id';
+export const refund = 'https://refund.almuthi.id';
 // Merchant listing: tanggal katalog berlaku. Majukan priceValidUntil sebelum lewat.
-export const offerValidFrom = '2026-12-21';
+export const offerValidFrom = '2026-12-25';
+// Tanggal katalog terakhir disegarkan dengan `npm run catalog:live`.
+export const catalogUpdated = '2026-12-25';
+export const founder = 'https://adrianmuthi.my.id';
 export const priceValidUntil = '2027-12-31';
 export const channel = 'https://t.me/infoamc0';
 export const wa = 'https://wa.me/6285117120101';
@@ -19,7 +22,7 @@ export const nav = [
   ['Prompt & Skill','/prompts/','Sparkles']
 ];
 export const resources = [
-  ['Paket Tim','/paket-tim/','Users'],
+  ['Daftar Harga','/harga/','BadgePercent'],['Paket Tim','/paket-tim/','Users'],
   ['S&K & Cek Garansi',terms,'ShieldCheck'], ['Kalkulator Refund',refund,'RefreshCw'],
   ['Channel Telegram',channel,'Send'], ['Grup WhatsApp',publicGroup,'Users'], ['FAQ','/faq/','CircleHelp'], ['Kontak','/kontak/','Headphones']
 ];
@@ -39,6 +42,7 @@ export const steps = [
   ['Terima pesanan','Ikuti petunjuk aktivasi di riwayat pesanan atau chat bot. Simpan invoice untuk bantuan dan klaim.','Receipt']
 ];
 export const faq = [
+  ['Apakah amc.web.id dan almuthi.id toko yang sama?', 'Ya. Sejak 25 Desember 2026 alamat utama Al Muthi Creative pindah dari amc.web.id ke almuthi.id. Web Shop ada di order.almuthi.id. Pemilik, nomor CS, dan bot tetap sama.'],
   ['Apa bedanya akun sharing, private, dan invite?', 'Sharing dipakai bersama sesuai batas perangkat. Private khusus satu pembeli. Untuk invite, undangan dikirim ke email kamu. Pastikan akun tujuan memenuhi syarat sebelum membayar.'],
   ['Apakah semua paket punya garansi?', 'Cakupan berbeda tiap varian. Pilih paket di katalog untuk melihat catatannya. Pada paket No Garansi, hilangnya akses setelah aktivasi berhasil tidak mendapat penggantian atau refund.'],
   ['Bisa bayar dengan QRIS kapan saja?', 'Ya. QRIS AMC Pay memeriksa pembayaran otomatis selama 24 jam. Waktu pengiriman mengikuti jenis paket dan ketersediaan stok. Pesanan manual menunggu proses admin.'],

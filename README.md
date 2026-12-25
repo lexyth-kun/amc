@@ -1,6 +1,6 @@
 # Al Muthi Creative
 
-Situs statis di [amc.web.id](https://amc.web.id) menggunakan Astro 5, Plus Jakarta Sans lokal, dan JavaScript tanpa framework antarmuka. Tema terang menjadi pilihan awal. Preferensi tema tersimpan di browser.
+Situs statis di [almuthi.id](https://almuthi.id) menggunakan Astro 5, Plus Jakarta Sans lokal, dan JavaScript tanpa framework antarmuka. Tema terang menjadi pilihan awal. Preferensi tema tersimpan di browser.
 
 ## Katalog dan kanal resmi
 

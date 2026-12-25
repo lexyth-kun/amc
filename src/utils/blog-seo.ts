@@ -86,7 +86,7 @@ export function buildBlogIndexJsonLd(posts: BlogPost[]): Record<string, unknown>
       url: blogUrl,
       name: 'Blog Al Muthi Creative (AMC): Panduan Tren AI, Vibe Coding, Akun Premium & Top Up Game 2026',
       description:
-        `Kumpulan ${posts.length}+ artikel tren AI 2026 (animasi video AI, website & aplikasi pakai Claude, Codex, Google Antigravity) serta panduan lengkap akun premium AI, desain, streaming, VPN, buzzer sosmed, dan top up game murah di Al Muthi Creative (amc.web.id).`,
+        `Kumpulan ${posts.length}+ artikel tren AI 2026 (animasi video AI, website & aplikasi pakai Claude, Codex, Google Antigravity) serta panduan lengkap akun premium AI, desain, streaming, VPN, buzzer sosmed, dan top up game murah di Al Muthi Creative (almuthi.id).`,
       inLanguage: 'id-ID',
       isPartOf: {
         '@type': 'WebSite',
@@ -166,6 +166,7 @@ export function buildBlogPostJsonLd(post: BlogPost): Record<string, unknown>[] {
       dateModified: post.updatedAt,
       author: {
         '@type': 'Person',
+        '@id': `${AMC_SITE_URL}/about/#adrian`,
         name: 'Adrian Ali Muthi',
         url: `${AMC_SITE_URL}/about/`,
       },

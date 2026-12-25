@@ -2,8 +2,9 @@ import products from './products.json';
 import {shop} from './site';
 export const pillars = {apps:'Apps Premium & AI', game:'Top Up Game', buzzer:'Buzzer & SMM'};
 export type Product = typeof products[number];
-export type Plan = Product['plans'][number];
-export const active = products.filter(p=>p.plans.length);
+export type Plan = Product['plans'][number] & {soldOut?:boolean};
+export const ready = (p:Product):Plan[] => (p.plans as Plan[]).filter(v=>!v.soldOut);
+export const active = products.filter(p=>ready(p).length);
 export const pillarName = (p:Product) => pillars[p.pillar as keyof typeof pillars];
 export function detail(p:Product) {
   return p.inline ? '/produk/#'+p.slug : '/produk/'+p.slug+'/';
@@ -44,7 +45,7 @@ const tips: Record<string,string> = {
   'game-valorant':'Salin Riot ID beserta tag dengan tepat. Periksa akun tujuan sebelum membeli Valorant Points.',
 };
 export function tip(p:Product) {
-  if (!p.plans.length) return 'Saat ini belum ada paket aktif. Ikuti Channel Telegram untuk kabar ketersediaan atau lihat produk lain di katalog.';
+  if (!ready(p).length) return 'Saat ini belum ada paket aktif. Ikuti Channel Telegram untuk kabar ketersediaan atau lihat produk lain di katalog.';
   if (tips[p.slug]) return tips[p.slug];
   if (p.pillar==='game') return 'Cocokkan ID pemain dan server '+p.name+' sebelum membayar. Simpan invoice dan riwayat game jika item belum diterima.';
   if (p.pillar==='buzzer') return 'Gunakan tautan publik '+p.service+' sesuai paket. Jangan mengubah username, menghapus konten, atau memesan dua kali selama proses berlangsung.';

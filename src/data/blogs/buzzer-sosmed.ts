@@ -6,7 +6,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     title: 'Jasa Buzzer Instagram Aman Tanpa Password: Tambah Followers, Likes & Views Reels Terpercaya',
     metaTitle: 'Jasa Buzzer Instagram Aman Tanpa Password 2026 | AMC',
     metaDescription:
-      'Tingkatkan kredibilitas akun bisnis dengan jasa buzzer Instagram aman tanpa password. Tambah followers, likes, dan views Reels di amc.web.id/order.',
+      'Tingkatkan kredibilitas akun bisnis dengan jasa buzzer Instagram aman tanpa password. Tambah followers, likes, dan views Reels di almuthi.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'jasa buzzer Instagram aman tanpa password',
@@ -24,7 +24,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     excerpt:
       'Membangun kepercayaan calon pembeli di Instagram jauh lebih cepat saat akun terlihat aktif. Gunakan layanan Buzzer Instagram AMC yang 100% aman tanpa meminta password.',
     quickAnswer:
-      'Al Muthi Creative menyediakan layanan Buzzer Instagram (followers, likes, dan views Feed/Reels/Story) yang 100% aman tanpa pernah meminta kata sandi akunmu. Kamu cukup mengirimkan username atau tautan postingan publik (akun tidak diprivat), pilih paket transparan di amc.web.id/order atau Bot WhatsApp AMC, bayar via QRIS, dan pengerjaan langsung diproses dengan dukungan Admin 24 Jam.',
+      'Al Muthi Creative menyediakan layanan Buzzer Instagram (followers, likes, dan views Feed/Reels/Story) yang 100% aman tanpa pernah meminta kata sandi akunmu. Kamu cukup mengirimkan username atau tautan postingan publik (akun tidak diprivat), pilih paket transparan di almuthi.id/order atau Bot WhatsApp AMC, bayar via QRIS, dan pengerjaan langsung diproses dengan dukungan Admin 24 Jam.',
     quickFacts: [
       { label: 'Keamanan Akun', value: '100% Tanpa Password & Tanpa Akses Login' },
       { label: 'Data yang Diminta', value: 'Hanya Username / Link Postingan Publik' },
@@ -70,7 +70,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
         id: 'cara-order-buzzer-instagram',
         heading: 'Cara Pesan Buzzer Instagram via Web Shop atau Bot WA',
         paragraphs: [
-          'Kunjungi amc.web.id/order lalu buka tab Buzzer Sosmed untuk melihat paket lengkap Instagram, atau chat Bot WhatsApp AMC. Masukkan username/tautan publik, bayar lewat QRIS, dan pesanan langsung masuk antrean proses.',
+          'Kunjungi almuthi.id/order lalu buka tab Buzzer Sosmed untuk melihat paket lengkap Instagram, atau chat Bot WhatsApp AMC. Masukkan username/tautan publik, bayar lewat QRIS, dan pesanan langsung masuk antrean proses.',
         ],
       },
     ],
@@ -85,11 +85,11 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
       },
       {
         q: 'Bisa konsultasi paket yang cocok untuk peluncuran produk baru?',
-        a: 'Bisa! Kamu bisa melihat katalog paket langsung di amc.web.id/order atau bertanya ke CS 24 Jam AMC.',
+        a: 'Bisa! Kamu bisa melihat katalog paket langsung di almuthi.id/order atau bertanya ke CS 24 Jam AMC.',
       },
     ],
     closingSummary:
-      'Bangun citra profesional dan dongkrak kepercayaan akun Instagram bisnismu secara aman tanpa password. Pilih paket Buzzer Instagram sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Bangun citra profesional dan dongkrak kepercayaan akun Instagram bisnismu secara aman tanpa password. Pilih paket Buzzer Instagram sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'jasa-buzzer-tiktok-naikkan-views-fyp-tanpa-login',
       'cara-aman-menggunakan-jasa-buzzer-sosmed-anti-banned',
@@ -101,7 +101,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     title: 'Jasa Buzzer TikTok Aman Tanpa Login: Dorong Views, Likes & Followers Agar Masuk FYP',
     metaTitle: 'Jasa Buzzer TikTok Aman Tanpa Login 2026 | AMC',
     metaDescription:
-      'Dorong jangkauan video TikTok dan kredibilitas TikTok Shop tanpa login akun! Jasa views, likes, dan followers TikTok aman QRIS di amc.web.id/order.',
+      'Dorong jangkauan video TikTok dan kredibilitas TikTok Shop tanpa login akun! Jasa views, likes, dan followers TikTok aman QRIS di almuthi.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'jasa buzzer TikTok aman tanpa login',
@@ -119,12 +119,12 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     excerpt:
       'Video TikTok sering mentok di 200 views atau butuh mencapai syarat followers untuk fitur Live & keranjang kuning? Pelajari cara aman pakai Buzzer TikTok AMC.',
     quickAnswer:
-      'Layanan Buzzer TikTok di Al Muthi Creative (amc.web.id/order atau Bot WhatsApp AMC) membantu menambah views, likes, dan followers TikTok hanya bermodalkan tautan video atau username publik, 100% tanpa password maupun kode OTP. Cocok untuk mendongkrak interaksi awal video promosi dan membangun kredibilitas akun kreator maupun TikTok Shop.',
+      'Layanan Buzzer TikTok di Al Muthi Creative (almuthi.id/order atau Bot WhatsApp AMC) membantu menambah views, likes, dan followers TikTok hanya bermodalkan tautan video atau username publik, 100% tanpa password maupun kode OTP. Cocok untuk mendongkrak interaksi awal video promosi dan membangun kredibilitas akun kreator maupun TikTok Shop.',
     quickFacts: [
       { label: 'Tanpa Login Akun', value: 'Cukup kirim link video atau username publik' },
       { label: 'Pilihan Paket', value: 'Views Video, Likes & Followers Profil' },
       { label: 'Target Utama', value: 'Kreator, Affiliator, UMKM & TikTok Shop' },
-      { label: 'Pembayaran', value: 'QRIS 24 Jam via amc.web.id/order & Bot WA' },
+      { label: 'Pembayaran', value: 'QRIS 24 Jam via almuthi.id/order & Bot WA' },
     ],
     publishedAt: '2026-12-08T16:00:00+07:00',
     updatedAt: '2026-12-08T16:00:00+07:00',
@@ -159,7 +159,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
         id: 'cara-order-buzzer-tiktok',
         heading: 'Cara Pesan Buzzer TikTok di Al Muthi Creative',
         paragraphs: [
-          'Buka amc.web.id/order lalu pilih menu Buzzer Sosmed untuk melihat paket TikTok yang tersedia, atau konsultasi lewat Bot WA AMC. Pastikan akun tidak dikunci (publik) hingga seluruh pesanan selesai diproses.',
+          'Buka almuthi.id/order lalu pilih menu Buzzer Sosmed untuk melihat paket TikTok yang tersedia, atau konsultasi lewat Bot WA AMC. Pastikan akun tidak dikunci (publik) hingga seluruh pesanan selesai diproses.',
         ],
       },
     ],
@@ -178,7 +178,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Dorong daya tarik video TikTok dan kepercayaan akun kreator atau tokomu dengan cara yang aman tanpa password. Order paket Buzzer TikTok sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Dorong daya tarik video TikTok dan kepercayaan akun kreator atau tokomu dengan cara yang aman tanpa password. Order paket Buzzer TikTok sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'jasa-buzzer-instagram-aman-tanpa-password-followers-likes',
       'strategi-naikkan-engagement-sosmed-kombinasi-konten-buzzer',
@@ -190,7 +190,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     title: 'Jasa Buzzer Shopee untuk UMKM: Tambah Followers & Favorit Toko Aman Tanpa Seller Centre',
     metaTitle: 'Jasa Buzzer Shopee UMKM Aman Tanpa Login 2026 | AMC',
     metaDescription:
-      'Bantu toko Shopee barumu tampil lebih meyakinkan! Jasa followers dan favorit produk Shopee 100% aman tanpa akses Seller Centre di amc.web.id/order.',
+      'Bantu toko Shopee barumu tampil lebih meyakinkan! Jasa followers dan favorit produk Shopee 100% aman tanpa akses Seller Centre di almuthi.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'jasa buzzer Shopee followers favorit toko UMKM',
@@ -208,7 +208,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     excerpt:
       'Toko Shopee baru sering kalah bersaing karena jumlah pengikut masih sedikit. Bangun kesan toko tepercaya tanpa pernah membuka akses Seller Centre.',
     quickAnswer:
-      'Layanan Buzzer Shopee di Al Muthi Creative (amc.web.id/order atau Bot WhatsApp AMC) membantu menambah followers toko dan favorit produk untuk memperkuat kepercayaan pengunjung marketplace. Prosesnya 100% aman tanpa memerlukan akses login maupun kata sandi Seller Centre, cukup kirim tautan toko atau produk publik dan bayar via QRIS.',
+      'Layanan Buzzer Shopee di Al Muthi Creative (almuthi.id/order atau Bot WhatsApp AMC) membantu menambah followers toko dan favorit produk untuk memperkuat kepercayaan pengunjung marketplace. Prosesnya 100% aman tanpa memerlukan akses login maupun kata sandi Seller Centre, cukup kirim tautan toko atau produk publik dan bayar via QRIS.',
     quickFacts: [
       { label: 'Keamanan Toko', value: 'Tanpa Password & Tanpa Akses Seller Centre' },
       { label: 'Layanan Shopee', value: 'Followers Toko & Favorit / Like Produk' },
@@ -241,7 +241,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
         id: 'cara-order-buzzer-shopee',
         heading: 'Cara Order Layanan Buzzer Shopee di AMC',
         paragraphs: [
-          'Buka amc.web.id/order pada kategori Buzzer Sosmed lalu pilih Shopee, atau hubungi Bot WA AMC. Kirimkan tautan toko atau produk Shopee milikmu, selesaikan pembayaran QRIS, dan tim langsung memproses pesanan secara bertahap.',
+          'Buka almuthi.id/order pada kategori Buzzer Sosmed lalu pilih Shopee, atau hubungi Bot WA AMC. Kirimkan tautan toko atau produk Shopee milikmu, selesaikan pembayaran QRIS, dan tim langsung memproses pesanan secara bertahap.',
         ],
       },
     ],
@@ -252,7 +252,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bisa memilih layanan khusus Followers Toko atau Favorit Produk saja?',
-        a: 'Ya, kamu bebas memilih paket sesuai kebutuhan kampanye tokomu pada daftar layanan di amc.web.id/order.',
+        a: 'Ya, kamu bebas memilih paket sesuai kebutuhan kampanye tokomu pada daftar layanan di almuthi.id/order.',
       },
       {
         q: 'Bagaimana jika saya juga ingin mempromosikan toko di Instagram dan TikTok?',
@@ -260,7 +260,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Jadikan toko Shopee-mu tampil jauh lebih profesional dan meyakinkan di mata pembeli sejak hari pertama. Pesan layanan Buzzer Shopee aman tanpa login di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Jadikan toko Shopee-mu tampil jauh lebih profesional dan meyakinkan di mata pembeli sejak hari pertama. Pesan layanan Buzzer Shopee aman tanpa login di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'jasa-buzzer-instagram-aman-tanpa-password-followers-likes',
       'jasa-buzzer-tiktok-naikkan-views-fyp-tanpa-login',
@@ -272,7 +272,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     title: 'Jasa Buzzer Telegram (Channel & Grup) dan Facebook Fanpage Aman Tanpa OTP atau Akses Admin',
     metaTitle: 'Jasa Buzzer Telegram & Facebook Tanpa OTP 2026 | AMC',
     metaDescription:
-      'Bangun komunitas Channel/Grup Telegram dan Facebook Fanpage atau Mode Profesional tanpa kode OTP dan akses admin via QRIS di amc.web.id/order.',
+      'Bangun komunitas Channel/Grup Telegram dan Facebook Fanpage atau Mode Profesional tanpa kode OTP dan akses admin via QRIS di almuthi.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'jasa buzzer Telegram dan Facebook aman tanpa OTP',
@@ -290,7 +290,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     excerpt:
       'Kelola komunitas kripto, edukasi, toko, atau kreator Facebook Mode Profesional? Percepat pertumbuhan member Telegram & followers FB aman tanpa OTP.',
     quickAnswer:
-      'Al Muthi Creative melayani penambahan member/views Channel & Grup Telegram serta followers/likes Facebook Fanpage dan FB Mode Profesional 100% aman tanpa kode OTP, tanpa password, dan tanpa menjadikan siapa pun admin. Cukup kirim tautan publik di amc.web.id/order atau Bot WhatsApp AMC dan bayar lewat QRIS.',
+      'Al Muthi Creative melayani penambahan member/views Channel & Grup Telegram serta followers/likes Facebook Fanpage dan FB Mode Profesional 100% aman tanpa kode OTP, tanpa password, dan tanpa menjadikan siapa pun admin. Cukup kirim tautan publik di almuthi.id/order atau Bot WhatsApp AMC dan bayar lewat QRIS.',
     quickFacts: [
       { label: 'Telegram', value: 'Member Channel, Grup Publik & Views Postingan' },
       { label: 'Facebook', value: 'Followers Fanpage, FB Pro & Likes Postingan' },
@@ -323,7 +323,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
         id: 'cara-order-telegram-fb',
         heading: 'Cara Pesan Cepat Buzzer Telegram & Facebook di AMC',
         paragraphs: [
-          'Kunjungi amc.web.id/order lalu buka kategori Buzzer Sosmed untuk memilih layanan Telegram atau Facebook, atau chat Bot WA AMC. Setelah pembayaran QRIS terverifikasi, pesanan langsung diproses dengan aman.',
+          'Kunjungi almuthi.id/order lalu buka kategori Buzzer Sosmed untuk memilih layanan Telegram atau Facebook, atau chat Bot WA AMC. Setelah pembayaran QRIS terverifikasi, pesanan langsung diproses dengan aman.',
         ],
       },
     ],
@@ -338,11 +338,11 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bisa pesan untuk lebih dari satu platform sekaligus?',
-        a: 'Bisa! Kamu dapat memesan Telegram, Facebook, Instagram, TikTok, dan Shopee dalam satu kali sesi belanja di amc.web.id/order.',
+        a: 'Bisa! Kamu dapat memesan Telegram, Facebook, Instagram, TikTok, dan Shopee dalam satu kali sesi belanja di almuthi.id/order.',
       },
     ],
     closingSummary:
-      'Bangun daya tarik komunitas Telegram dan halaman Facebook-mu dengan aman tanpa kode OTP atau akses admin. Pesan sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Bangun daya tarik komunitas Telegram dan halaman Facebook-mu dengan aman tanpa kode OTP atau akses admin. Pesan sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'jasa-buzzer-instagram-aman-tanpa-password-followers-likes',
       'cara-aman-menggunakan-jasa-buzzer-sosmed-anti-banned',
@@ -372,7 +372,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     excerpt:
       'Jasa buzzer bisa jadi akselerator bisnis jika dipakai secara cerdas dan terukur. Simak 5 aturan emas agar akun sosial mediamu tetap sehat dan kredibel.',
     quickAnswer:
-      'Lima aturan aman memakai jasa buzzer sosial media adalah: (1) jangan pernah memberi password atau kode OTP, (2) tingkatkan jumlah interaksi secara proporsional mengikuti rasio postingan, (3) jaga akun tetap publik dan jangan ubah username selama pengerjaan, (4) padukan dengan jadwal unggah konten organik konsisten, dan (5) pesan di penyedia transparan dengan CS aktif seperti Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Lima aturan aman memakai jasa buzzer sosial media adalah: (1) jangan pernah memberi password atau kode OTP, (2) tingkatkan jumlah interaksi secara proporsional mengikuti rasio postingan, (3) jaga akun tetap publik dan jangan ubah username selama pengerjaan, (4) padukan dengan jadwal unggah konten organik konsisten, dan (5) pesan di penyedia transparan dengan CS aktif seperti Al Muthi Creative di almuthi.id/order atau Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Aturan #1', value: 'Nol Password, Nol OTP, Nol Akses Admin' },
       { label: 'Aturan #2', value: 'Rasio seimbang antara Followers, Likes & Views' },
@@ -422,11 +422,11 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana saya bisa melihat daftar paket buzzer aman AMC?',
-        a: 'Seluruh paket Instagram, TikTok, Facebook, Telegram, dan Shopee tersedia transparan di amc.web.id/order atau Bot WA AMC.',
+        a: 'Seluruh paket Instagram, TikTok, Facebook, Telegram, dan Shopee tersedia transparan di almuthi.id/order atau Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Terapkan strategi pertumbuhan sosial media yang aman, terukur, dan bebas risiko kebocoran akun. Cek paket Buzzer Sosmed resmi AMC sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Terapkan strategi pertumbuhan sosial media yang aman, terukur, dan bebas risiko kebocoran akun. Cek paket Buzzer Sosmed resmi AMC sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'strategi-naikkan-engagement-sosmed-kombinasi-konten-buzzer',
       'jasa-buzzer-instagram-aman-tanpa-password-followers-likes',
@@ -438,7 +438,7 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     title: 'Strategi Naikkan Engagement Instagram, TikTok & Shopee: Kombinasi Konten Pro + Buzzer Aman',
     metaTitle: 'Strategi Naikkan Engagement Sosmed 2026 | AMC',
     metaDescription:
-      'Blueprint naikkan engagement Instagram, TikTok, dan Shopee 2026: padukan Canva/CapCut Pro, riset hook AI, dan Buzzer aman di amc.web.id/order.',
+      'Blueprint naikkan engagement Instagram, TikTok, dan Shopee 2026: padukan Canva/CapCut Pro, riset hook AI, dan Buzzer aman di almuthi.id/order.',
     category: 'buzzer-sosmed',
     categoryLabel: 'Buzzer Sosmed',
     primaryKeyword: 'strategi naikkan engagement Instagram TikTok Shopee',
@@ -456,12 +456,12 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
     excerpt:
       'Konten bagus tanpa dorongan awal sering tenggelam, sedangkan dorongan tanpa konten bagus tidak menghasilkan penjualan. Ini cara menggabungkan keduanya.',
     quickAnswer:
-      'Strategi paling efektif menaikkan engagement sosial media di 2026 adalah rumus 3 pilar: (1) Riset ide & hook memakai ChatGPT Plus / Claude Pro / Gemini AI Pro, (2) Produksi visual 4K rapi dengan Canva Pro & CapCut Pro, dan (3) Memicu social proof awal dengan Buzzer Instagram, TikTok, atau Shopee tanpa password. Seluruh ekosistem alat ini tersedia terpadu di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Strategi paling efektif menaikkan engagement sosial media di 2026 adalah rumus 3 pilar: (1) Riset ide & hook memakai ChatGPT Plus / Claude Pro / Gemini AI Pro, (2) Produksi visual 4K rapi dengan Canva Pro & CapCut Pro, dan (3) Memicu social proof awal dengan Buzzer Instagram, TikTok, atau Shopee tanpa password. Seluruh ekosistem alat ini tersedia terpadu di almuthi.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Pilar 1 (Riset)', value: 'ChatGPT / Claude / Gemini AI Pro' },
       { label: 'Pilar 2 (Visual)', value: 'Canva Pro, Adobe Express & CapCut Pro' },
       { label: 'Pilar 3 (Social Proof)', value: 'Buzzer IG, TikTok, Shopee, FB & Telegram' },
-      { label: 'Satu Ekosistem', value: 'Semua tersedia hemat di amc.web.id/order' },
+      { label: 'Satu Ekosistem', value: 'Semua tersedia hemat di almuthi.id/order' },
     ],
     publishedAt: '2026-12-04T16:00:00+07:00',
     updatedAt: '2026-12-04T16:00:00+07:00',
@@ -508,11 +508,11 @@ export const BUZZER_SOSMED_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara mulai memesan paket ekosistem kreator di AMC?',
-        a: 'Buka amc.web.id/order atau langsung chat Bot WhatsApp 24 jam AMC.',
+        a: 'Buka almuthi.id/order atau langsung chat Bot WhatsApp 24 jam AMC.',
       },
     ],
     closingSummary:
-      'Saatnya bawa pertumbuhan Instagram, TikTok, dan Shopee-mu ke level berikutnya lewat kombinasi alat produksi pro dan layanan buzzer aman. Pesan semuanya di website amc.web.id/order atau Bot WhatsApp AMC.',
+      'Saatnya bawa pertumbuhan Instagram, TikTok, dan Shopee-mu ke level berikutnya lewat kombinasi alat produksi pro dan layanan buzzer aman. Pesan semuanya di website almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'paket-aplikasi-wajib-content-creator-tiktok-reels-hemat',
       'jasa-buzzer-instagram-aman-tanpa-password-followers-likes',

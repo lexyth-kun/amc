@@ -147,7 +147,7 @@ test('permintaan khusus dan pembelian langsung', async ({page}) => {
   await page.setViewportSize({width:360,height:800});
   await page.goto('/paket-tim/');
   for (const link of ['.team-actions .more', '.team-shop']) {
-    await expect(page.locator(link)).toHaveAttribute('href', 'https://order.amc.web.id');
+    await expect(page.locator(link)).toHaveAttribute('href', 'https://order.almuthi.id');
   }
   await page.locator('.team-actions .btn').click();
   const form = page.locator('#team-request');

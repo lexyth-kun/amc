@@ -6,7 +6,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
     title: 'Cara Beli ExpressVPN Murah di Indonesia: Protokol Lightway Cepat, Aman Wi-Fi Publik & No-Logs',
     metaTitle: 'Cara Beli ExpressVPN Murah Lightway 2026 | AMC',
     metaDescription:
-      'Cara beli ExpressVPN murah dan bergaransi di Indonesia bayar QRIS tanpa kartu kredit. Protokol Lightway cepat dan No-Logs resmi di amc.web.id/order.',
+      'Cara beli ExpressVPN murah dan bergaransi di Indonesia bayar QRIS tanpa kartu kredit. Protokol Lightway cepat dan No-Logs resmi di almuthi.id/order.',
     category: 'vpn-keamanan',
     categoryLabel: 'VPN & Keamanan',
     primaryKeyword: 'cara beli ExpressVPN murah Indonesia',
@@ -24,7 +24,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
     excerpt:
       'Sering bekerja dari Wi-Fi kafe, bandara, atau butuh koneksi VPN stabil berlatensi rendah? Aktifkan ExpressVPN dengan protokol Lightway hemat lewat QRIS.',
     quickAnswer:
-      'ExpressVPN dapat dibeli jauh lebih hemat tanpa kartu kredit di Al Muthi Creative melalui amc.web.id/order atau Bot WhatsApp AMC menggunakan QRIS. Kamu memperoleh enkripsi tingkat tinggi, protokol Lightway berkecepatan stabil, kebijakan privasi ketat No-Logs, serta aplikasi resmi untuk Windows, Mac, Android, dan iOS dengan garansi penuh.',
+      'ExpressVPN dapat dibeli jauh lebih hemat tanpa kartu kredit di Al Muthi Creative melalui almuthi.id/order atau Bot WhatsApp AMC menggunakan QRIS. Kamu memperoleh enkripsi tingkat tinggi, protokol Lightway berkecepatan stabil, kebijakan privasi ketat No-Logs, serta aplikasi resmi untuk Windows, Mac, Android, dan iOS dengan garansi penuh.',
     quickFacts: [
       { label: 'Protokol Kecepatan', value: 'Lightway (latensi rendah & hemat baterai)' },
       { label: 'Privasi Data', value: 'TrustedServer RAM-only & kebijakan No-Logs' },
@@ -58,7 +58,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
         id: 'cara-order-expressvpn-amc',
         heading: 'Cara Beli ExpressVPN Hemat Tanpa Kartu Kredit di AMC',
         paragraphs: [
-          'Langganan langsung ExpressVPN umumnya mematok tarif tahunan di muka dalam USD yang sangat tinggi. Di Al Muthi Creative, kamu bisa mengecek varian durasi terjangkau secara live di amc.web.id/order atau chat Bot WA AMC lalu bayar menggunakan QRIS.',
+          'Langganan langsung ExpressVPN umumnya mematok tarif tahunan di muka dalam USD yang sangat tinggi. Di Al Muthi Creative, kamu bisa mengecek varian durasi terjangkau secara live di almuthi.id/order atau chat Bot WA AMC lalu bayar menggunakan QRIS.',
         ],
       },
     ],
@@ -77,7 +77,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Amankan privasi koneksi internetmu di mana saja dengan kecepatan kelas atas ExpressVPN tanpa kartu kredit. Pesan sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Amankan privasi koneksi internetmu di mana saja dengan kecepatan kelas atas ExpressVPN tanpa kartu kredit. Pesan sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'expressvpn-vs-surfshark-vpn-mana-terbaik-indonesia',
       'cara-beli-surfshark-vpn-murah-multi-device',
@@ -89,7 +89,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
     title: 'Cara Beli Surfshark VPN Murah di Indonesia: WireGuard, CleanWeb Anti-Iklan & Multi Perangkat',
     metaTitle: 'Cara Beli Surfshark VPN Murah WireGuard 2026 | AMC',
     metaDescription:
-      'Beli Surfshark VPN murah bergaransi di Indonesia bayar QRIS. Nikmati kecepatan WireGuard, blokir iklan CleanWeb, dan akses global di amc.web.id/order.',
+      'Beli Surfshark VPN murah bergaransi di Indonesia bayar QRIS. Nikmati kecepatan WireGuard, blokir iklan CleanWeb, dan akses global di almuthi.id/order.',
     category: 'vpn-keamanan',
     categoryLabel: 'VPN & Keamanan',
     primaryKeyword: 'cara beli Surfshark VPN murah Indonesia',
@@ -107,7 +107,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
     excerpt:
       'Surfshark VPN menggabungkan kecepatan protokol WireGuard, fitur pemblokir iklan & pelacak CleanWeb, serta harga yang sangat bersahabat di Al Muthi Creative.',
     quickAnswer:
-      'Surfshark VPN bisa kamu beli secara hemat dan bergaransi penuh di Al Muthi Creative melalui amc.web.id/order atau Bot WhatsApp AMC menggunakan QRIS. Layanan ini menghadirkan protokol WireGuard berkecepatan tinggi, fitur CleanWeb untuk memblokir iklan/malware, dan jaringan server global yang stabil.',
+      'Surfshark VPN bisa kamu beli secara hemat dan bergaransi penuh di Al Muthi Creative melalui almuthi.id/order atau Bot WhatsApp AMC menggunakan QRIS. Layanan ini menghadirkan protokol WireGuard berkecepatan tinggi, fitur CleanWeb untuk memblokir iklan/malware, dan jaringan server global yang stabil.',
     quickFacts: [
       { label: 'Protokol Utama', value: 'WireGuard super cepat & ringan' },
       { label: 'Proteksi Tambahan', value: 'CleanWeb (Blokir Iklan, Tracker & Malware)' },
@@ -141,7 +141,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
         id: 'cara-beli-surfshark-amc',
         heading: 'Cara Mudah Order Surfshark VPN via QRIS di AMC',
         paragraphs: [
-          'Langsung cek varian aktif Surfshark VPN di amc.web.id/order atau hubungi Bot WhatsApp AMC. Setelah pembayaran QRIS terkonfirmasi, detail login dikirim cepat lengkap dengan panduan penggunaan dan garansi penuh AMC.',
+          'Langsung cek varian aktif Surfshark VPN di almuthi.id/order atau hubungi Bot WhatsApp AMC. Setelah pembayaran QRIS terkonfirmasi, detail login dikirim cepat lengkap dengan panduan penggunaan dan garansi penuh AMC.',
         ],
       },
     ],
@@ -160,7 +160,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Dapatkan perlindungan privasi menyeluruh, blokir pelacak CleanWeb, dan koneksi WireGuard cepat dengan harga super ekonomis. Pesan Surfshark VPN sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Dapatkan perlindungan privasi menyeluruh, blokir pelacak CleanWeb, dan koneksi WireGuard cepat dengan harga super ekonomis. Pesan Surfshark VPN sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'expressvpn-vs-surfshark-vpn-mana-terbaik-indonesia',
       'cara-beli-expressvpn-murah-indonesia-protokol-lightway',
@@ -172,7 +172,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
     title: 'ExpressVPN vs Surfshark VPN 2026: Perbandingan Kecepatan, Privasi & Harga Terbaik di Indonesia',
     metaTitle: 'ExpressVPN vs Surfshark VPN 2026 Indonesia | AMC',
     metaDescription:
-      'Bandingkan ExpressVPN (Lightway) vs Surfshark VPN (WireGuard & CleanWeb) dari kecepatan server Singapura/US, privasi, dan harga di amc.web.id/order.',
+      'Bandingkan ExpressVPN (Lightway) vs Surfshark VPN (WireGuard & CleanWeb) dari kecepatan server Singapura/US, privasi, dan harga di almuthi.id/order.',
     category: 'vpn-keamanan',
     categoryLabel: 'VPN & Keamanan',
     primaryKeyword: 'ExpressVPN vs Surfshark VPN 2026 Indonesia',
@@ -190,12 +190,12 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
     excerpt:
       'Dua VPN premium paling tepercaya di dunia dibandingkan secara objektif: ExpressVPN dengan Lightway vs Surfshark dengan WireGuard & CleanWeb.',
     quickAnswer:
-      'Pilih ExpressVPN jika kamu memprioritaskan konsistensi koneksi super stabil lewat protokol Lightway dan antarmuka paling simpel untuk kerja harian. Pilih Surfshark VPN jika kamu menginginkan harga lebih ekonomis dengan protokol WireGuard cepat plus fitur pemblokir iklan & pelacak CleanWeb. Keduanya tersedia resmi dan bergaransi di amc.web.id/order serta Bot WA AMC.',
+      'Pilih ExpressVPN jika kamu memprioritaskan konsistensi koneksi super stabil lewat protokol Lightway dan antarmuka paling simpel untuk kerja harian. Pilih Surfshark VPN jika kamu menginginkan harga lebih ekonomis dengan protokol WireGuard cepat plus fitur pemblokir iklan & pelacak CleanWeb. Keduanya tersedia resmi dan bergaransi di almuthi.id/order serta Bot WA AMC.',
     quickFacts: [
       { label: 'Keunggulan ExpressVPN', value: 'Protokol Lightway ultra stabil & simpel' },
       { label: 'Keunggulan Surfshark', value: 'Harga lebih hemat + CleanWeb anti iklan' },
       { label: 'Standar Keamanan', value: 'Keduanya No-Logs & server RAM-only' },
-      { label: 'Tempat Beli Hemat', value: 'amc.web.id/order & Bot WhatsApp AMC' },
+      { label: 'Tempat Beli Hemat', value: 'almuthi.id/order & Bot WhatsApp AMC' },
     ],
     publishedAt: '2026-12-06T12:00:00+07:00',
     updatedAt: '2026-12-06T12:00:00+07:00',
@@ -239,7 +239,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah keduanya tersedia di Al Muthi Creative?',
-        a: 'Ya, ExpressVPN dan Surfshark VPN keduanya terdaftar resmi dalam 41+ layanan aktif di amc.web.id/order dan Bot WA AMC.',
+        a: 'Ya, ExpressVPN dan Surfshark VPN keduanya terdaftar resmi dalam 41+ layanan aktif di almuthi.id/order dan Bot WA AMC.',
       },
       {
         q: 'Mana yang lebih ramah baterai di smartphone?',
@@ -247,7 +247,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Tingkatkan keamanan jaringan dan kebebasan akses digitalmu hari ini. Bandingkan dan pesan ExpressVPN atau Surfshark VPN bergaransi langsung di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Tingkatkan keamanan jaringan dan kebebasan akses digitalmu hari ini. Bandingkan dan pesan ExpressVPN atau Surfshark VPN bergaransi langsung di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-expressvpn-murah-indonesia-protokol-lightway',
       'cara-beli-surfshark-vpn-murah-multi-device',
@@ -259,7 +259,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
     title: 'Bahaya VPN Gratisan vs VPN Premium Murah: Cara Jaga Privasi Data & Akses Stabil 2026',
     metaTitle: 'Bahaya VPN Gratisan vs VPN Premium Murah 2026 | AMC',
     metaDescription:
-      'Kenapa VPN gratisan berbahaya bagi data pribadimu? Pelajari risiko log, kebocoran IP, dan jual data dibanding VPN premium murah di amc.web.id/order.',
+      'Kenapa VPN gratisan berbahaya bagi data pribadimu? Pelajari risiko log, kebocoran IP, dan jual data dibanding VPN premium murah di almuthi.id/order.',
     category: 'vpn-keamanan',
     categoryLabel: 'VPN & Keamanan',
     primaryKeyword: 'bahaya VPN gratisan vs VPN premium murah',
@@ -277,12 +277,12 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
     excerpt:
       'Jika sebuah VPN gratis tidak memungut biaya sepeser pun, bagaimana mereka membiayai ribuan server? Ketahui bahaya tersembunyi VPN gratisan dan solusi hematnya.',
     quickAnswer:
-      'Banyak VPN gratisan membiayai server dengan mencatat riwayat situs yang kamu kunjungi, menyuntikkan iklan pelacak, membatasi bandwidth sehingga lemot, bahkan menggunakan koneksi perangkatmu sebagai node proxy bagi pihak asing. Dengan beralih ke VPN premium teraudit No-Logs seperti ExpressVPN atau Surfshark VPN murah bergaransi di amc.web.id/order atau Bot WhatsApp AMC, privasimu terjaga tanpa mengorbankan kecepatan.',
+      'Banyak VPN gratisan membiayai server dengan mencatat riwayat situs yang kamu kunjungi, menyuntikkan iklan pelacak, membatasi bandwidth sehingga lemot, bahkan menggunakan koneksi perangkatmu sebagai node proxy bagi pihak asing. Dengan beralih ke VPN premium teraudit No-Logs seperti ExpressVPN atau Surfshark VPN murah bergaransi di almuthi.id/order atau Bot WhatsApp AMC, privasimu terjaga tanpa mengorbankan kecepatan.',
     quickFacts: [
       { label: 'Risiko VPN Gratis', value: 'Pencatatan riwayat, jual data & speed lemot' },
       { label: 'Keunggulan VPN Premium', value: 'Enkripsi AES-256, RAM-only & audit No-Logs' },
       { label: 'Situasi Wajib VPN', value: 'Wi-Fi kafe, hotel, bandara & kerja remote' },
-      { label: 'Solusi Ekonomis', value: 'ExpressVPN & Surfshark di amc.web.id/order' },
+      { label: 'Solusi Ekonomis', value: 'ExpressVPN & Surfshark di almuthi.id/order' },
     ],
     publishedAt: '2026-12-05T11:00:00+07:00',
     updatedAt: '2026-12-05T11:00:00+07:00',
@@ -318,7 +318,7 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
         id: 'beralih-ke-vpn-premium-hemat',
         heading: 'Cara Hemat Pakai VPN Premium Kelas Dunia',
         paragraphs: [
-          'Kamu tidak perlu membayar jutaan rupiah untuk langganan 2 tahun di muka. Di Al Muthi Creative (amc.web.id/order atau Bot WA AMC), ExpressVPN dan Surfshark VPN tersedia dengan harga terjangkau, bayar QRIS, dan garansi penuh.',
+          'Kamu tidak perlu membayar jutaan rupiah untuk langganan 2 tahun di muka. Di Al Muthi Creative (almuthi.id/order atau Bot WA AMC), ExpressVPN dan Surfshark VPN tersedia dengan harga terjangkau, bayar QRIS, dan garansi penuh.',
         ],
       },
     ],
@@ -333,11 +333,11 @@ export const VPN_SECURITY_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara order ExpressVPN atau Surfshark di AMC?',
-        a: 'Buka amc.web.id/order pada kategori VPN & Keamanan atau chat Bot WA AMC.',
+        a: 'Buka almuthi.id/order pada kategori VPN & Keamanan atau chat Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Jangan pertaruhkan keamanan data pribadimu demi VPN gratisan yang berisiko. Beralih ke ExpressVPN atau Surfshark VPN bergaransi sekarang lewat amc.web.id/order atau Bot WhatsApp AMC.',
+      'Jangan pertaruhkan keamanan data pribadimu demi VPN gratisan yang berisiko. Beralih ke ExpressVPN atau Surfshark VPN bergaransi sekarang lewat almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'expressvpn-vs-surfshark-vpn-mana-terbaik-indonesia',
       'cara-beli-expressvpn-murah-indonesia-protokol-lightway',

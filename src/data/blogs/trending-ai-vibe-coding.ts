@@ -6,7 +6,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     title: 'Cara Buat Animasi Video AI Pakai Claude (Remotion, Manim & Motion Graphics 2026)',
     metaTitle: 'Cara Buat Animasi Video AI Pakai Claude 2026 | AMC',
     metaDescription:
-      'Tutorial cara buat animasi video AI 60fps pakai Claude Pro (Opus 5.5 & Sonnet 5.5) dengan Remotion dan Manim. Order Claude Pro di amc.web.id/order.',
+      'Tutorial cara buat animasi video AI 60fps pakai Claude Pro (Opus 5.5 & Sonnet 5.5) dengan Remotion dan Manim. Order Claude Pro di almuthi.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat animasi video AI pakai Claude',
@@ -24,12 +24,12 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Tren kreator 2026: ubah naskah teks menjadi video animasi explainer 1080p/4K 60fps tanpa After Effects manual menggunakan Claude Pro + Remotion atau Manim.',
     quickAnswer:
-      'Cara membuat animasi video AI pakai Claude di 2026 adalah memanfaatkan Claude Pro (Opus 5.5 atau Sonnet 5.5) untuk menulis kode animasi berbasis Remotion (React/TypeScript) untuk video explainer, UI showcase, dan Reels/TikTok, atau Manim (Python) untuk animasi matematika dan edukasi. Kamu cukup jelaskan alur adegan (storyboard), pratinjau langsung di browser, lalu render ke MP4 60fps. Dapatkan Claude Pro resmi bergaransi mulai Rp120.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Cara membuat animasi video AI pakai Claude di 2026 adalah memanfaatkan Claude Pro (Opus 5.5 atau Sonnet 5.5) untuk menulis kode animasi berbasis Remotion (React/TypeScript) untuk video explainer, UI showcase, dan Reels/TikTok, atau Manim (Python) untuk animasi matematika dan edukasi. Kamu cukup jelaskan alur adegan (storyboard), pratinjau langsung di browser, lalu render ke MP4 60fps. Dapatkan Claude Pro resmi bergaransi mulai Rp120.000/bulan di almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Mesin AI Ideal', value: 'Claude Opus 5.5 & Sonnet 5.5 (1M Konteks)' },
       { label: 'Framework Video', value: 'Remotion (React 60fps) & Manim (Python)' },
       { label: 'Kualitas Ekspor', value: '1080p hingga 4K 60fps MP4 bebas watermark' },
-      { label: 'Akses Claude Pro', value: 'Rp120.000/bln via QRIS di amc.web.id/order' },
+      { label: 'Akses Claude Pro', value: 'Rp120.000/bln via QRIS di almuthi.id/order' },
     ],
     publishedAt: '2026-12-11T11:30:00+07:00',
     updatedAt: '2026-12-11T11:30:00+07:00',
@@ -108,11 +108,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana bisa berlangganan Claude Pro murah tanpa kartu kredit di Indonesia?',
-        a: 'Kamu bisa membeli Claude Pro resmi bergaransi penuh mulai Rp120.000/bulan bayar QRIS di amc.web.id/order atau melalui tombol Order Via Bot WA AMC.',
+        a: 'Kamu bisa membeli Claude Pro resmi bergaransi penuh mulai Rp120.000/bulan bayar QRIS di almuthi.id/order atau melalui tombol Order Via Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Siap memproduksi video animasi explainer dan motion graphics 60fps tanpa ribet keyframe manual? Aktifkan Claude Pro (serta CapCut Pro atau Adobe CC untuk finishing) dengan harga hemat bergaransi penuh melalui website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Siap memproduksi video animasi explainer dan motion graphics 60fps tanpa ribet keyframe manual? Aktifkan Claude Pro (serta CapCut Pro atau Adobe CC untuk finishing) dengan harga hemat bergaransi penuh melalui website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-buat-animasi-video-ai-pakai-codex-dan-chatgpt-plus',
       'cara-buat-animasi-video-ai-pakai-google-antigravity-gemini',
@@ -125,7 +125,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     title: 'Cara Buat Animasi Video AI & Motion Graphics Pakai OpenAI Codex dan ChatGPT Plus (GPT-6.2)',
     metaTitle: 'Cara Buat Animasi Video AI Pakai Codex & GPT 2026 | AMC',
     metaDescription:
-      'Panduan membuat animasi video AI dan visualisasi data otomatis pakai OpenAI Codex dan ChatGPT Plus GPT-6.2. Beli akun hemat di amc.web.id/order.',
+      'Panduan membuat animasi video AI dan visualisasi data otomatis pakai OpenAI Codex dan ChatGPT Plus GPT-6.2. Beli akun hemat di almuthi.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat animasi video AI pakai Codex',
@@ -143,7 +143,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'OpenAI Codex yang terintegrasi di ChatGPT Plus (GPT-6.2 Astra & Sol) mampu membuat, menguji, hingga merender video animasi Remotion, Manim, dan pipeline FFmpeg otomatis.',
     quickAnswer:
-      'Untuk membuat animasi video AI memakai OpenAI Codex di ChatGPT Plus (GPT-6.2 Astra & Sol), kamu dapat menugaskan Codex membangun kode animasi Remotion, skrip Python Manim/MoviePy, sekaligus pipeline FFmpeg otomatis untuk memotong klip, memasang subtitle dinamis, dan merender banyak variasi video iklan sekaligus. Akses ChatGPT Plus Private bergaransi penuh tanpa kartu kredit tersedia di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Untuk membuat animasi video AI memakai OpenAI Codex di ChatGPT Plus (GPT-6.2 Astra & Sol), kamu dapat menugaskan Codex membangun kode animasi Remotion, skrip Python Manim/MoviePy, sekaligus pipeline FFmpeg otomatis untuk memotong klip, memasang subtitle dinamis, dan merender banyak variasi video iklan sekaligus. Akses ChatGPT Plus Private bergaransi penuh tanpa kartu kredit tersedia di almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Mesin AI 2026', value: 'ChatGPT Plus (GPT-6.2 Astra, Sol & Codex)' },
       { label: 'Kekuatan Utama', value: 'Eksekusi skrip Python, FFmpeg, Remotion & Batch Video' },
@@ -205,11 +205,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara beli ChatGPT Plus tanpa kartu kredit?',
-        a: 'Cukup pesan melalui amc.web.id/order atau klik tombol Order Via Bot WA AMC lalu bayar menggunakan QRIS lokal.',
+        a: 'Cukup pesan melalui almuthi.id/order atau klik tombol Order Via Bot WA AMC lalu bayar menggunakan QRIS lokal.',
       },
     ],
     closingSummary:
-      'Otomatiskan produksi animasi video, grafik data bergerak, dan konten iklan bisnismu memakai kekuatan OpenAI Codex dan GPT-6.2. Dapatkan ChatGPT Plus Private bergaransi penuh sekarang di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Otomatiskan produksi animasi video, grafik data bergerak, dan konten iklan bisnismu memakai kekuatan OpenAI Codex dan GPT-6.2. Dapatkan ChatGPT Plus Private bergaransi penuh sekarang di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-buat-animasi-video-ai-pakai-claude-remotion-manim',
       'cara-buat-aplikasi-dan-website-pakai-openai-codex-agent',
@@ -222,7 +222,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     title: 'Cara Buat Animasi Video AI, Motion Web & Veo 3 Pakai Google Antigravity + Gemini AI Pro',
     metaTitle: 'Animasi Video AI Pakai Google Antigravity 2026 | AMC',
     metaDescription:
-      'Tutorial buat animasi video AI dan video sinematik Veo 3 dengan Google Antigravity (AGY) dan Gemini 4. Beli Gemini AI Pro di amc.web.id/order.',
+      'Tutorial buat animasi video AI dan video sinematik Veo 3 dengan Google Antigravity (AGY) dan Gemini 4. Beli Gemini AI Pro di almuthi.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat animasi video AI pakai Google Antigravity',
@@ -240,7 +240,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Keunggulan unik Google Antigravity (AGY) adalah agen yang bisa menulis kode animasi, membuka pratinjau browser sendiri untuk mengecek visual, lalu memolesnya hingga mulus.',
     quickAnswer:
-      'Cara buat animasi video AI pakai Google Antigravity (AGY) adalah memanfaatkan platform agentic Google Antigravity (IDE, Antigravity 2.0, atau CLI agy) untuk merancang animasi Remotion, Three.js 3D, atau GSAP, lalu membiarkan agen memeriksa sendiri hasil visualnya lewat fitur browser bawaan sebelum merender MP4. Padukan dengan Gemini AI Pro (Gemini 4 & Veo 3 + Google Drive 2TB mulai Rp35.000 di amc.web.id/order atau Bot WhatsApp 24 jam AMC) untuk klip video sinematik AI.',
+      'Cara buat animasi video AI pakai Google Antigravity (AGY) adalah memanfaatkan platform agentic Google Antigravity (IDE, Antigravity 2.0, atau CLI agy) untuk merancang animasi Remotion, Three.js 3D, atau GSAP, lalu membiarkan agen memeriksa sendiri hasil visualnya lewat fitur browser bawaan sebelum merender MP4. Padukan dengan Gemini AI Pro (Gemini 4 & Veo 3 + Google Drive 2TB mulai Rp35.000 di almuthi.id/order atau Bot WhatsApp 24 jam AMC) untuk klip video sinematik AI.',
     quickFacts: [
       { label: 'Platform Agentic', value: 'Google Antigravity (IDE, App 2.0 & CLI agy)' },
       { label: 'Keunggulan Unik', value: 'Verifikasi visual otomatis via built-in browser' },
@@ -291,7 +291,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
         id: 'hemat-ekosistem-google-ai',
         heading: 'Aktifkan Ekosistem Gemini AI Pro Mulai Rp35.000 di AMC',
         paragraphs: [
-          'Untuk mendukung penyimpanan file render video besar dan akses penuh lini Gemini 4 (Carbon, Neon, Hydrogen) serta Veo 3, kamu bisa mengaktifkan Gemini AI Pro invite resmi ke email Google pribadimu mulai Rp35.000 di amc.web.id/order atau lewat Bot WhatsApp 24 jam AMC.',
+          'Untuk mendukung penyimpanan file render video besar dan akses penuh lini Gemini 4 (Carbon, Neon, Hydrogen) serta Veo 3, kamu bisa mengaktifkan Gemini AI Pro invite resmi ke email Google pribadimu mulai Rp35.000 di almuthi.id/order atau lewat Bot WhatsApp 24 jam AMC.',
         ],
       },
     ],
@@ -306,11 +306,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara memesan Gemini AI Pro di Al Muthi Creative?',
-        a: 'Buka amc.web.id/order lalu pilih Gemini AI Pro, atau klik tombol Order Via Bot WA AMC dan ketik "gemini".',
+        a: 'Buka almuthi.id/order lalu pilih Gemini AI Pro, atau klik tombol Order Via Bot WA AMC dan ketik "gemini".',
       },
     ],
     closingSummary:
-      'Gabungkan kecerdasan Google Antigravity, klip sinematik Gemini Veo 3, dan ruang simpan Google Drive 2TB untuk level produksi video AI masa depan. Pesan Gemini AI Pro bergaransi penuh sekarang di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Gabungkan kecerdasan Google Antigravity, klip sinematik Gemini Veo 3, dan ruang simpan Google Drive 2TB untuk level produksi video AI masa depan. Pesan Gemini AI Pro bergaransi penuh sekarang di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-pakai-google-antigravity-ide-agent-coding-2026',
       'vibe-coding-2026-claude-vs-codex-vs-google-antigravity',
@@ -323,7 +323,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     title: 'Cara Buat Website Pakai Claude AI dari Nol Sampai Online Gratis (HTML, Astro & Cloudflare Pages)',
     metaTitle: 'Cara Buat Website Pakai Claude dari Nol 2026 | AMC',
     metaDescription:
-      'Panduan cara buat website profesional, landing page UMKM, dan toko online pakai Claude Pro sampai live di Cloudflare Pages. Order di amc.web.id/order.',
+      'Panduan cara buat website profesional, landing page UMKM, dan toko online pakai Claude Pro sampai live di Cloudflare Pages. Order di almuthi.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat website pakai Claude',
@@ -341,12 +341,12 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Tidak perlu bayar jasa pembuatan web jutaan rupiah! Pelajari alur nyata membuat website kencang ber-SEO 100/100 memakai Claude Pro hingga live di domain sendiri.',
     quickAnswer:
-      'Cara buat website pakai Claude AI dari nol sampai online di 2026 terdiri dari 5 tahap: (1) rancang struktur halaman, palet warna, dan teks copywriting di Claude Pro (Opus 5.5 / Sonnet 5.5), (2) minta Claude membangun kode HTML/CSS/JS atau Astro + Tailwind CSS yang responsif mobile, (3) uji tampilan langsung lewat Claude Artifacts atau server lokal, (4) unggah kode ke GitHub, dan (5) hubungkan ke Cloudflare Pages agar website online gratis berkecepatan tinggi. Dapatkan Claude Pro resmi mulai Rp120.000/bulan di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Cara buat website pakai Claude AI dari nol sampai online di 2026 terdiri dari 5 tahap: (1) rancang struktur halaman, palet warna, dan teks copywriting di Claude Pro (Opus 5.5 / Sonnet 5.5), (2) minta Claude membangun kode HTML/CSS/JS atau Astro + Tailwind CSS yang responsif mobile, (3) uji tampilan langsung lewat Claude Artifacts atau server lokal, (4) unggah kode ke GitHub, dan (5) hubungkan ke Cloudflare Pages agar website online gratis berkecepatan tinggi. Dapatkan Claude Pro resmi mulai Rp120.000/bulan di almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Model Terbaik', value: 'Claude Opus 5.5 & Sonnet 5.5 (Kode UI Terbersih)' },
       { label: 'Hosting Gratis Cepat', value: 'Cloudflare Pages / Vercel via GitHub' },
       { label: 'Waktu Pembuatan', value: '30 Menit hingga 1 Hari untuk Website Lengkap' },
-      { label: 'Akses Claude Pro', value: 'Rp120.000/bln via QRIS di amc.web.id/order' },
+      { label: 'Akses Claude Pro', value: 'Rp120.000/bln via QRIS di almuthi.id/order' },
     ],
     publishedAt: '2026-12-11T10:00:00+07:00',
     updatedAt: '2026-12-11T10:00:00+07:00',
@@ -379,7 +379,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
         ],
         bullets: [
           'Langkah 1 - Beri Identitas Merek Jelas: Sebutkan jenis usaha, target pembeli, 2 warna utama (misal Putih bersih + Sky Blue), pasangan font Google Fonts, serta bagian halaman yang diinginkan (Hero, Layanan, Harga, Testimoni, FAQ, CTA WhatsApp).',
-          'Langkah 2 - Pilih Format Kode Sesuai Skala: Untuk 1 halaman cepat pakai HTML + CSS + JS murni; untuk web multi-halaman plus blog SEO seperti amc.web.id gunakan Astro + Tailwind CSS.',
+          'Langkah 2 - Pilih Format Kode Sesuai Skala: Untuk 1 halaman cepat pakai HTML + CSS + JS murni; untuk web multi-halaman plus blog SEO seperti almuthi.id gunakan Astro + Tailwind CSS.',
           'Langkah 3 - Iterasi Visual Bertahap: Setelah draf awal tampil di Artifacts atau localhost, minta Claude memperbaiki detail spesifik seperti ukuran tombol mobile minimal 44px, kontras teks, dan animasi scroll halus.',
           'Langkah 4 - Simpan ke GitHub: Buat repositori baru di GitHub lalu push seluruh file hasil kerja Claude.',
           'Langkah 5 - Deploy Gratis ke Cloudflare Pages: Hubungkan akun GitHub ke Cloudflare Pages, pilih repositori, lalu tautkan domain .id atau .web.id milikmu dengan SSL HTTPS otomatis gratis.',
@@ -408,7 +408,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Bangun website bisnis, katalog produk, atau landing page impianmu hari ini juga dengan kecerdasan Claude Opus 5.5 dan Sonnet 5.5. Dapatkan akun Claude Pro bergaransi penuh sekarang di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Bangun website bisnis, katalog produk, atau landing page impianmu hari ini juga dengan kecerdasan Claude Opus 5.5 dan Sonnet 5.5. Dapatkan akun Claude Pro bergaransi penuh sekarang di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-buat-aplikasi-android-ios-web-pakai-claude-code',
       'cara-buat-landing-page-3d-interaktif-pakai-claude-threejs',
@@ -421,7 +421,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     title: 'Cara Buat Aplikasi Web, Android & iOS Pakai Claude Pro & Claude Code Tanpa Pusing Coding Manual',
     metaTitle: 'Cara Buat Aplikasi Android & Web Pakai Claude | AMC',
     metaDescription:
-      'Tutorial cara buat aplikasi kasir UMKM, aplikasi Android/iOS, dan web app SaaS pakai Claude Pro dan Claude Code. Beli Claude Pro di amc.web.id/order.',
+      'Tutorial cara buat aplikasi kasir UMKM, aplikasi Android/iOS, dan web app SaaS pakai Claude Pro dan Claude Code. Beli Claude Pro di almuthi.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat aplikasi pakai Claude',
@@ -439,7 +439,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Dari aplikasi kasir UMKM, pencatat keuangan, hingga aplikasi mobile Android & iOS: pelajari blueprint membangun aplikasi nyata pakai Claude Opus 5.5 dan Claude Code.',
     quickAnswer:
-      'Kamu bisa membuat aplikasi web, Android, hingga iOS memakai Claude Pro dan Claude Code dengan cara: (1) tulis dokumen spesifikasi fitur singkat (PRD), (2) pilih stack ramah AI seperti Next.js + Supabase untuk Web App/PWA atau Expo (React Native) / Flutter untuk Android & iOS, (3) minta Claude menyusun arsitektur database, backend, serta layar UI per fitur secara bertahap sambil menulis tes otomatis. Aktifkan Claude Pro hemat bergaransi di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Kamu bisa membuat aplikasi web, Android, hingga iOS memakai Claude Pro dan Claude Code dengan cara: (1) tulis dokumen spesifikasi fitur singkat (PRD), (2) pilih stack ramah AI seperti Next.js + Supabase untuk Web App/PWA atau Expo (React Native) / Flutter untuk Android & iOS, (3) minta Claude menyusun arsitektur database, backend, serta layar UI per fitur secara bertahap sambil menulis tes otomatis. Aktifkan Claude Pro hemat bergaransi di almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Otak Utama', value: 'Claude Opus 5.5 (Agentic Coding) & Sonnet 5.5' },
       { label: 'Stack Web App / PWA', value: 'Next.js / Vite React + Supabase / Firebase' },
@@ -504,11 +504,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara mendapatkan Claude Pro murah bergaransi di Indonesia?',
-        a: 'Kamu bisa langsung order Claude Pro di amc.web.id/order atau melalui tombol Order Via Bot WA AMC dengan pembayaran QRIS.',
+        a: 'Kamu bisa langsung order Claude Pro di almuthi.id/order atau melalui tombol Order Via Bot WA AMC dengan pembayaran QRIS.',
       },
     ],
     closingSummary:
-      'Ubah ide aplikasimu menjadi produk digital nyata tanpa harus menunggu berbulan-bulan. Aktifkan Claude Pro bergaransi penuh sekarang di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Ubah ide aplikasimu menjadi produk digital nyata tanpa harus menunggu berbulan-bulan. Aktifkan Claude Pro bergaransi penuh sekarang di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-buat-website-pakai-claude-dari-nol-sampai-online',
       'cara-buat-bot-whatsapp-toko-online-pakai-claude-dan-codex',
@@ -539,7 +539,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Bukan lagi sekadar copy-paste kode dari chat! OpenAI Codex Agent bisa membaca seluruh repositori, menulis kode fitur baru, menjalankan tes, dan menyiapkan pull request otomatis.',
     quickAnswer:
-      'OpenAI Codex Agent (tersedia di ChatGPT Plus dengan mesin GPT-6.2 Astra & Sol) memungkinkan kamu membangun website dan aplikasi secara paralel: hubungkan repositori GitHub atau jalankan di terminal lokal, beri deskripsi tugas jelas, lalu Codex akan mengedit banyak file sekaligus, menjalankan pengujian otomatis, dan melaporkan diff perubahan siap review. Pesan ChatGPT Plus Private bergaransi penuh di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'OpenAI Codex Agent (tersedia di ChatGPT Plus dengan mesin GPT-6.2 Astra & Sol) memungkinkan kamu membangun website dan aplikasi secara paralel: hubungkan repositori GitHub atau jalankan di terminal lokal, beri deskripsi tugas jelas, lalu Codex akan mengedit banyak file sekaligus, menjalankan pengujian otomatis, dan melaporkan diff perubahan siap review. Pesan ChatGPT Plus Private bergaransi penuh di almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Mesin Penggerak', value: 'GPT-6.2 Sol (Coding Cepat) & GPT-6.2 Astra' },
       { label: 'Mode Kerja', value: 'Cloud Sandbox GitHub & Terminal Lokal' },
@@ -594,11 +594,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara order ChatGPT Plus Private di AMC?',
-        a: 'Kunjungi amc.web.id/order atau klik tombol Order Via Bot WA AMC lalu ketik "chatgpt" untuk pembayaran QRIS instan.',
+        a: 'Kunjungi almuthi.id/order atau klik tombol Order Via Bot WA AMC lalu ketik "chatgpt" untuk pembayaran QRIS instan.',
       },
     ],
     closingSummary:
-      'Lipat gandakan kecepatan rilis website dan aplikasimu dengan kekuatan OpenAI Codex Agent dan GPT-6.2 di akun pribadi penuh. Pesan ChatGPT Plus Private bergaransi di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Lipat gandakan kecepatan rilis website dan aplikasimu dengan kekuatan OpenAI Codex Agent dan GPT-6.2 di akun pribadi penuh. Pesan ChatGPT Plus Private bergaransi di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'vibe-coding-2026-claude-vs-codex-vs-google-antigravity',
       'cara-buat-animasi-video-ai-pakai-codex-dan-chatgpt-plus',
@@ -628,7 +628,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Google Antigravity (AGY) menjadi sorotan besar developer di 2026 sebagai platform pengembangan AI-first dengan multi-agent, browser testing bawaan, dan sistem Skills.',
     quickAnswer:
-      'Google Antigravity (AGY) adalah platform pengembangan perangkat lunak AI-first dari Google yang hadir dalam empat permukaan: Antigravity IDE, Antigravity 2.0 (aplikasi desktop paralel dengan panel Artifacts, Subagents, dan Tasks), Antigravity CLI (agy), serta Python SDK. Keunggulan utamanya meliputi orkestrasi banyak agen sekaligus, kustomisasi Skills/Rules/MCP, serta pengujian visual langsung lewat browser bawaan. Lengkapi ekosistem AI Google-mu dengan Gemini AI Pro (+ Drive 2TB) hemat bergaransi di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Google Antigravity (AGY) adalah platform pengembangan perangkat lunak AI-first dari Google yang hadir dalam empat permukaan: Antigravity IDE, Antigravity 2.0 (aplikasi desktop paralel dengan panel Artifacts, Subagents, dan Tasks), Antigravity CLI (agy), serta Python SDK. Keunggulan utamanya meliputi orkestrasi banyak agen sekaligus, kustomisasi Skills/Rules/MCP, serta pengujian visual langsung lewat browser bawaan. Lengkapi ekosistem AI Google-mu dengan Gemini AI Pro (+ Drive 2TB) hemat bergaransi di almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: '4 Permukaan AGY', value: 'Antigravity IDE, App 2.0, CLI (agy) & Python SDK' },
       { label: 'Sistem Ekstensi', value: 'Skills, Rules, Hooks, Plugins & MCP Server' },
@@ -694,11 +694,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana tempat beli Gemini AI Pro, Claude Pro, dan ChatGPT Plus hemat di Indonesia?',
-        a: 'Semuanya tersedia dalam satu toko resmi bergaransi penuh di amc.web.id/order atau melalui Bot WhatsApp 24 jam AMC.',
+        a: 'Semuanya tersedia dalam satu toko resmi bergaransi penuh di almuthi.id/order atau melalui Bot WhatsApp 24 jam AMC.',
       },
     ],
     closingSummary:
-      'Siapkan ekosistem AI terbaikmu untuk menguasai era pengembangan agentic bersama Google Antigravity dan Gemini 4. Dapatkan Gemini AI Pro, Claude Pro, dan ChatGPT Plus bergaransi penuh di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Siapkan ekosistem AI terbaikmu untuk menguasai era pengembangan agentic bersama Google Antigravity dan Gemini 4. Dapatkan Gemini AI Pro, Claude Pro, dan ChatGPT Plus bergaransi penuh di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'vibe-coding-2026-claude-vs-codex-vs-google-antigravity',
       'cara-buat-animasi-video-ai-pakai-google-antigravity-gemini',
@@ -728,12 +728,12 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Vibe coding menjadi fenomena teknologi terbesar 2026: membangun produk digital utuh lewat instruksi bahasa alami. Bandingkan tiga platform agentic terkuat saat ini.',
     quickAnswer:
-      'Tiga pilar utama tren Vibe Coding 2026 adalah: (1) Claude Code / Claude Pro (Opus 5.5 & Sonnet 5.5) sebagai juara kualitas kode bersih, estetika UI web, dan refactoring besar; (2) OpenAI Codex / ChatGPT Plus (GPT-6.2 Astra & Sol) sebagai juara delegasi tugas paralel berbasis cloud GitHub dan skrip otomasi; serta (3) Google Antigravity (AGY) sebagai juara orkestrasi multi-agent lengkap dengan browser visual QA otomatis dan integrasi Gemini 4. Semua langganan AI pendukungnya tersedia hemat di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Tiga pilar utama tren Vibe Coding 2026 adalah: (1) Claude Code / Claude Pro (Opus 5.5 & Sonnet 5.5) sebagai juara kualitas kode bersih, estetika UI web, dan refactoring besar; (2) OpenAI Codex / ChatGPT Plus (GPT-6.2 Astra & Sol) sebagai juara delegasi tugas paralel berbasis cloud GitHub dan skrip otomasi; serta (3) Google Antigravity (AGY) sebagai juara orkestrasi multi-agent lengkap dengan browser visual QA otomatis dan integrasi Gemini 4. Semua langganan AI pendukungnya tersedia hemat di almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Juara Estetika UI & Refactoring', value: 'Claude Pro / Claude Code (Opus 5.5)' },
       { label: 'Juara Cloud Agent & Otomasi', value: 'OpenAI Codex / ChatGPT Plus (GPT-6.2)' },
       { label: 'Juara Multi-Agent & Visual QA', value: 'Google Antigravity (AGY) + Gemini 4' },
-      { label: 'Akses Semua AI di 1 Toko', value: 'amc.web.id/order (QRIS, Full Garansi)' },
+      { label: 'Akses Semua AI di 1 Toko', value: 'almuthi.id/order (QRIS, Full Garansi)' },
     ],
     publishedAt: '2026-12-11T08:00:00+07:00',
     updatedAt: '2026-12-11T08:00:00+07:00',
@@ -787,11 +787,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Bisakah membeli Claude Pro, ChatGPT Plus, dan Gemini AI Pro sekaligus di AMC?',
-        a: 'Bisa! Seluruh layanan AI flagship tersedia dalam satu katalog resmi di amc.web.id/order dan Bot WhatsApp 24 jam AMC.',
+        a: 'Bisa! Seluruh layanan AI flagship tersedia dalam satu katalog resmi di almuthi.id/order dan Bot WhatsApp 24 jam AMC.',
       },
     ],
     closingSummary:
-      'Jangan hanya jadi penonton tren Vibe Coding 2026! Mulai bangun website, aplikasi, dan animasi videomu sendiri dengan dukungan Claude Pro, ChatGPT Plus, dan Gemini AI Pro bergaransi penuh di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Jangan hanya jadi penonton tren Vibe Coding 2026! Mulai bangun website, aplikasi, dan animasi videomu sendiri dengan dukungan Claude Pro, ChatGPT Plus, dan Gemini AI Pro bergaransi penuh di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-buat-website-pakai-claude-dari-nol-sampai-online',
       'cara-buat-aplikasi-android-ios-web-pakai-claude-code',
@@ -804,7 +804,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     title: 'Cara Buat Video AI Sinematik & Iklan Produk Pakai Gemini Veo 3, Grok Imagine 1.5 & CapCut Pro',
     metaTitle: 'Buat Video AI Sinematik: Veo 3, Grok & CapCut | AMC',
     metaDescription:
-      'Tutorial buat video AI sinematik realistis dan iklan UMKM pakai Gemini Veo 3, Grok Imagine 1.5, plus finishing 4K CapCut Pro di amc.web.id/order.',
+      'Tutorial buat video AI sinematik realistis dan iklan UMKM pakai Gemini Veo 3, Grok Imagine 1.5, plus finishing 4K CapCut Pro di almuthi.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat video AI sinematik Veo 3 Grok Imagine',
@@ -822,7 +822,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Produksi video iklan sekelas syuting kamera cinema tanpa sewa studio mahal! Gabungkan Gemini Veo 3, Grok Imagine Video 1.5, dan finishing 4K di CapCut Pro.',
     quickAnswer:
-      'Untuk membuat video AI sinematik di 2026, gunakan Gemini AI Pro (Veo 3) untuk menghasilkan klip gerak kamera realistis beresolusi tinggi dan pencahayaan konsisten, atau Grok AI (Imagine Video 1.5) untuk pembuatan klip kreatif super cepat, lalu rangkai potongan klip tersebut di CapCut Pro dengan AI Auto-Caption, sound effects, dan ekspor 4K 60fps. Ketiga layanannya tersedia hemat bayar QRIS di amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Untuk membuat video AI sinematik di 2026, gunakan Gemini AI Pro (Veo 3) untuk menghasilkan klip gerak kamera realistis beresolusi tinggi dan pencahayaan konsisten, atau Grok AI (Imagine Video 1.5) untuk pembuatan klip kreatif super cepat, lalu rangkai potongan klip tersebut di CapCut Pro dengan AI Auto-Caption, sound effects, dan ekspor 4K 60fps. Ketiga layanannya tersedia hemat bayar QRIS di almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Video Sinematik Realistis', value: 'Gemini AI Pro (Veo 3 + Google Drive 2TB)' },
       { label: 'Generasi Klip Cepat', value: 'Grok AI (Grok 4.7 + Imagine Video 1.5)' },
@@ -872,11 +872,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana beli semua tools video AI tersebut dalam satu tempat?',
-        a: 'Cek ketersediaan masing-masing aplikasi di amc.web.id/order sebelum memesan. Grok AI belum tersedia.',
+        a: 'Cek ketersediaan masing-masing aplikasi di almuthi.id/order sebelum memesan. Grok AI belum tersedia.',
       },
     ],
     closingSummary:
-      'Untuk mulai membuat klip dan merangkainya, cek pilihan Gemini AI Pro dan CapCut Pro melalui amc.web.id/order atau Bot WhatsApp AMC.',
+      'Untuk mulai membuat klip dan merangkainya, cek pilihan Gemini AI Pro dan CapCut Pro melalui almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-buat-animasi-video-ai-pakai-google-antigravity-gemini',
       'cara-beli-gemini-ai-pro-murah-google-one-2tb-veo-3',
@@ -906,7 +906,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Ingin punya website dengan objek 3D yang bereaksi terhadap kursor dan transisi scroll sinematik tetapi tetap ngebut di HP? Ini resep teknisnya dengan Claude Pro.',
     quickAnswer:
-      'Cara membuat landing page 3D interaktif yang tetap ringan dan berperingkat SEO tinggi adalah menggabungkan Astro (HTML statis super cepat), GSAP ScrollTrigger + Lenis untuk animasi scroll sinematik, serta Three.js yang di-lazy-load dengan fallback Canvas 2D untuk perangkat mobile. Dengan Claude Pro (Opus 5.5 & Sonnet 5.5, Rp120.000/bln di amc.web.id/order atau Bot WhatsApp 24 jam AMC), kamu dapat merancang arsitektur ini secara bersih bahkan tanpa menguasai matematika WebGL dari nol.',
+      'Cara membuat landing page 3D interaktif yang tetap ringan dan berperingkat SEO tinggi adalah menggabungkan Astro (HTML statis super cepat), GSAP ScrollTrigger + Lenis untuk animasi scroll sinematik, serta Three.js yang di-lazy-load dengan fallback Canvas 2D untuk perangkat mobile. Dengan Claude Pro (Opus 5.5 & Sonnet 5.5, Rp120.000/bln di almuthi.id/order atau Bot WhatsApp 24 jam AMC), kamu dapat merancang arsitektur ini secara bersih bahkan tanpa menguasai matematika WebGL dari nol.',
     quickFacts: [
       { label: 'Core Engine', value: 'Astro 5 (Static) + Tailwind CSS + GSAP 3' },
       { label: 'Lapisan 3D Ringan', value: 'Three.js Lazy-Loaded + Canvas 2D Fallback' },
@@ -928,7 +928,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
         heading: 'Rahasia Membuat Website 3D Mewah yang Tidak Lemot di Smartphone',
         paragraphs: [
           'Kesalahan klasik pembuat web 3D adalah memuat seluruh pustaka Three.js dan model 3D raksasa sejak detik pertama halaman dibuka. Akibatnya skor performa Google melorot tajam dan pengunjung HP langsung menutup halaman.',
-          'Pendekatan yang diterapkan pada situs modern seperti amc.web.id adalah merender HTML statis dan teks Hero terlebih dahulu (sehingga LCP di bawah 2 detik), lalu memuat modul Three.js secara asinkron (dynamic import) hanya saat kanvas masuk area pandang, serta menyediakan fallback Canvas 2D dan dukungan prefers-reduced-motion.',
+          'Pendekatan yang diterapkan pada situs modern seperti almuthi.id adalah merender HTML statis dan teks Hero terlebih dahulu (sehingga LCP di bawah 2 detik), lalu memuat modul Three.js secara asinkron (dynamic import) hanya saat kanvas masuk area pandang, serta menyediakan fallback Canvas 2D dan dukungan prefers-reduced-motion.',
         ],
         bullets: [
           'Pisahkan bundel Three.js ke chunk tersendiri lewat manualChunks di Vite/Astro.',
@@ -955,11 +955,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana saya bisa berlangganan Claude Pro hemat untuk belajar bikin web 3D?',
-        a: 'Pesan langsung di amc.web.id/order atau melalui tombol Order Via Bot WA AMC dengan pembayaran QRIS.',
+        a: 'Pesan langsung di almuthi.id/order atau melalui tombol Order Via Bot WA AMC dengan pembayaran QRIS.',
       },
     ],
     closingSummary:
-      'Hadirkan website berkelas studio kreatif dengan animasi 3D responsif dan skor SEO sempurna memakai Claude Pro. Aktifkan Claude Pro bergaransi penuh sekarang di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Hadirkan website berkelas studio kreatif dengan animasi 3D responsif dan skor SEO sempurna memakai Claude Pro. Aktifkan Claude Pro bergaransi penuh sekarang di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-buat-website-pakai-claude-dari-nol-sampai-online',
       'cara-buat-animasi-video-ai-pakai-claude-remotion-manim',
@@ -971,7 +971,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     title: 'Cara Buat Bot WhatsApp Toko Online Otomatis & Pembayaran QRIS Pakai Claude Pro dan Codex',
     metaTitle: 'Buat Bot WhatsApp Toko Online Pakai Claude AI | AMC',
     metaDescription:
-      'Panduan bikin Bot WhatsApp toko online otomatis 24 jam dengan katalog, stok SQLite, dan QRIS pakai Claude Pro dan Codex. Cek di amc.web.id/order.',
+      'Panduan bikin Bot WhatsApp toko online otomatis 24 jam dengan katalog, stok SQLite, dan QRIS pakai Claude Pro dan Codex. Cek di almuthi.id/order.',
     category: 'tren-ai-vibe-coding',
     categoryLabel: 'Tren AI & Vibe Coding',
     primaryKeyword: 'cara buat bot WhatsApp toko online pakai Claude dan Codex',
@@ -989,7 +989,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Ingin tokomu tetap melayani pembeli, mengirim daftar harga, dan memproses transaksi otomatis jam 2 pagi? Pelajari arsitektur Bot WhatsApp buatan Claude & Codex.',
     quickAnswer:
-      'Kamu bisa membangun Bot WhatsApp toko online otomatis 24 jam menggunakan Node.js + database ringan SQLite dengan bantuan Claude Pro (untuk merancang alur percakapan & struktur kode bersih) dan OpenAI Codex (untuk otomasi pengujian serta skrip perintah admin stok). Lengkapi kebutuhan langganan Claude Pro & ChatGPT Plus Private bergaransi di amc.web.id/order, atau rasakan sendiri contoh nyatanya lewat Bot WhatsApp 24 jam AMC.',
+      'Kamu bisa membangun Bot WhatsApp toko online otomatis 24 jam menggunakan Node.js + database ringan SQLite dengan bantuan Claude Pro (untuk merancang alur percakapan & struktur kode bersih) dan OpenAI Codex (untuk otomasi pengujian serta skrip perintah admin stok). Lengkapi kebutuhan langganan Claude Pro & ChatGPT Plus Private bergaransi di almuthi.id/order, atau rasakan sendiri contoh nyatanya lewat Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Runtime Ringan', value: 'Node.js 22 + SQLite (Bisa jalan di VPS murah)' },
       { label: 'Fitur Inti Bot', value: 'Menu katalog, cek stok live, invoice & QRIS' },
@@ -1043,7 +1043,7 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Siap membangun bot otomatis untuk tokomu atau langsung belanja aplikasi AI terbaik secara instan? Dapatkan Claude Pro dan ChatGPT Plus Private bergaransi penuh melalui website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Siap membangun bot otomatis untuk tokomu atau langsung belanja aplikasi AI terbaik secara instan? Dapatkan Claude Pro dan ChatGPT Plus Private bergaransi penuh melalui website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
       'cara-buat-aplikasi-android-ios-web-pakai-claude-code',
@@ -1073,12 +1073,12 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
     excerpt:
       'Hasil AI 10x lebih tajam ketika prompt-nya terstruktur! Simpan dan langsung praktikkan template prompt siap pakai untuk animasi video, website, dan aplikasi.',
     quickAnswer:
-      'Kunci prompt terbaik untuk Claude, OpenAI Codex, dan Google Antigravity di 2026 adalah menyertakan 4 elemen: peran & stack teknis, spesifikasi desain/durasi terukur, larangan pola klise, serta syarat verifikasi otomatis (build, unit test, dan cek visual). Gunakan template prompt siap pakai di bawah ini bersama Claude Pro, ChatGPT Plus Private, atau Gemini AI Pro bergaransi penuh dari amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Kunci prompt terbaik untuk Claude, OpenAI Codex, dan Google Antigravity di 2026 adalah menyertakan 4 elemen: peran & stack teknis, spesifikasi desain/durasi terukur, larangan pola klise, serta syarat verifikasi otomatis (build, unit test, dan cek visual). Gunakan template prompt siap pakai di bawah ini bersama Claude Pro, ChatGPT Plus Private, atau Gemini AI Pro bergaransi penuh dari almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     quickFacts: [
       { label: 'Kategori Prompt', value: 'Animasi Video, Website, Aplikasi & Bot WA' },
       { label: 'Kompatibel Dengan', value: 'Claude Pro, OpenAI Codex & Google Antigravity' },
       { label: 'Format Hasil', value: 'Siap produksi, teruji build & responsif HP' },
-      { label: 'Akun AI Pendukung', value: 'Tersedia hemat di amc.web.id/order' },
+      { label: 'Akun AI Pendukung', value: 'Tersedia hemat di almuthi.id/order' },
     ],
     publishedAt: '2026-12-11T06:00:00+07:00',
     updatedAt: '2026-12-11T06:00:00+07:00',
@@ -1139,11 +1139,11 @@ export const TRENDING_AI_VIBE_CODING_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana saya bisa langsung beli akun Claude Pro, ChatGPT Plus, dan Gemini AI Pro untuk mencoba prompt ini?',
-        a: 'Pesan cepat lewat QRIS tanpa kartu kredit di amc.web.id/order atau melalui tombol Order Via Bot WA AMC.',
+        a: 'Pesan cepat lewat QRIS tanpa kartu kredit di almuthi.id/order atau melalui tombol Order Via Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Langsung praktikkan 20+ pola prompt di atas hari ini untuk membangun animasi video, website, dan aplikasimu sendiri! Dapatkan akses Claude Pro, ChatGPT Plus Private, dan Gemini AI Pro bergaransi penuh di website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Langsung praktikkan 20+ pola prompt di atas hari ini untuk membangun animasi video, website, dan aplikasimu sendiri! Dapatkan akses Claude Pro, ChatGPT Plus Private, dan Gemini AI Pro bergaransi penuh di website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'vibe-coding-2026-claude-vs-codex-vs-google-antigravity',
       'cara-buat-animasi-video-ai-pakai-claude-remotion-manim',

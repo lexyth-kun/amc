@@ -1,14 +1,14 @@
 import {describe,it,expect} from 'vitest';
 import {existsSync,readFileSync} from 'node:fs';
 import {parse} from 'csv-parse/sync';
-import {active,coverage,detail,order} from '@/data/catalog';
+import {active,ready,coverage,detail,order,type Plan} from '@/data/catalog';
 import {wa,botWA,admin,bot,channel,publicGroup,terms,refund,shop} from '@/data/site';
 import all from '@/data/products.json';
 import sales from '@/data/offers.json';
 import {formatRupiah} from '@/utils/format';
 
-const plans=active.flatMap(p=>p.plans);
-const source=process.env.AMC_CSV || '../payment gateway amcpay/AMC-Master-Database.csv';
+const plans=active.flatMap(p=>p.plans as Plan[]);
+const source=process.env.AMC_CSV || '';
 describe('Katalog AMC',()=>{
   it('keeps unique public SKU IDs and original product routes',()=>{
     expect(new Set(plans.map(v=>v.sku)).size).toBe(plans.length);
@@ -18,7 +18,7 @@ describe('Katalog AMC',()=>{
       expect(existsSync('public'+p.logo)).toBe(true);
       expect(detail(p)).toMatch(/^\/produk\//);
       expect(new URL(order(p)).origin).toBe(shop);
-      expect(p.plans[0].price).toBe(Math.min(...p.plans.map(v=>v.price)));
+      expect(p.plans[0].price).toBe(Math.min(...ready(p).map(v=>v.price)));
       for(const v of p.plans)expect(coverage(p,v)).toBeTruthy();
     }
   });
@@ -44,10 +44,11 @@ describe('Katalog AMC',()=>{
     expect(formatRupiah(1050000)).toBe('Rp1.050.000');
   });
   it('keeps unavailable services out of offers and search',()=>{
+    expect(active.some(p=>!ready(p).length)).toBe(false);
     for(const name of ['Grok AI','Leonardo AI','Kiro AI','Linear App','Moclaw AI','Replit Core']){
       expect(plans.some(v=>v.service===name)).toBe(false);
     }
-    expect(all.find(p=>p.slug==='supergrok')?.plans).toHaveLength(0);
+    expect(ready(all.find(p=>p.slug==='supergrok')!)).toHaveLength(0);
   });
   it('publishes the corrected Gemini invite and new plans without overstating coverage',()=>{
     const find=(sku:string)=>plans.find(v=>v.sku==='AMC-'+sku)!;
@@ -63,7 +64,7 @@ describe('Katalog AMC',()=>{
   it('distinguishes bot, support and public groups',()=>{
     expect([botWA,wa,bot,admin,channel,publicGroup,terms,refund]).toEqual([
       'https://wa.me/628197642010','https://wa.me/6285117120101','https://t.me/AMC_Bluebot','https://t.me/almuthi_creative',
-      'https://t.me/infoamc0','https://chat.whatsapp.com/I9SnGv2ytfgEJFVUPP4hrf','https://snk.amc.web.id','https://refund.amc.web.id'
+      'https://t.me/infoamc0','https://chat.whatsapp.com/I9SnGv2ytfgEJFVUPP4hrf','https://snk.almuthi.id','https://refund.almuthi.id'
     ]);
   });
 });

@@ -6,7 +6,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Cara Beli Adobe Creative Cloud All Apps Murah & Bergaransi (Photoshop, Premiere, After Effects)',
     metaTitle: 'Cara Beli Adobe Creative Cloud All Apps 2026 | AMC',
     metaDescription:
-      'Beli Adobe Creative Cloud All Apps 20+ (Photoshop, Premiere, After Effects, Firefly AI 2026) mulai Rp125rb/bulan bayar QRIS di amc.web.id/order.',
+      'Beli Adobe Creative Cloud All Apps 20+ (Photoshop, Premiere, After Effects, Firefly AI 2026) mulai Rp125rb/bulan bayar QRIS di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Adobe Creative Cloud All Apps murah',
@@ -24,7 +24,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Tinggalkan software bajakan rawan virus dan error saat render! Aktifkan 20+ aplikasi Adobe Creative Cloud MAX 2026 lengkap dengan Firefly AI & Creative Agent.',
     quickAnswer:
-      'Adobe Creative Cloud All Apps di AMC tersedia mulai Rp125.000 untuk satu bulan. Paket empat bulan tersedia seharga Rp350.000. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC dan bayar dengan QRIS.',
+      'Adobe Creative Cloud All Apps di AMC tersedia mulai Rp125.000 untuk satu bulan. Paket empat bulan tersedia seharga Rp350.000. Pilih paket di almuthi.id/order atau Bot WhatsApp AMC dan bayar dengan QRIS.',
     quickFacts: [
       { label: 'Cakupan Aplikasi', value: '20+ Aplikasi Desktop & iPad (All Apps)' },
       { label: 'Pembaruan 2026', value: 'Adobe MAX 2026 Creative Agent & Firefly AI' },
@@ -77,14 +77,14 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
         id: 'testimoni-nyata-adobe-amc',
         heading: 'Dipercaya Ratusan Kreator & Desainer Indonesia',
         paragraphs: [
-          'Adobe Creative Cloud adalah salah satu produk dengan ulasan bintang 5 terbanyak di Web Shop resmi order.amc.web.id/#ulasan. Banyak pembeli melaporkan akses aktif hanya dalam 5 menit setelah transfer dan langsung bisa memakai Photoshop, Premiere, serta After Effects versi penuh.',
+          'Adobe Creative Cloud adalah salah satu produk dengan ulasan bintang 5 terbanyak di Web Shop resmi order.almuthi.id/#ulasan. Banyak pembeli melaporkan akses aktif hanya dalam 5 menit setelah transfer dan langsung bisa memakai Photoshop, Premiere, serta After Effects versi penuh.',
         ],
       },
       {
         id: 'cara-order-adobe-cc',
         heading: 'Cara Beli Adobe Creative Cloud via QRIS di AMC',
         paragraphs: [
-          'Kamu bisa memilih durasi 1 bulan hingga paket multi-bulan yang lebih hemat. Buka amc.web.id/order dan pilih Adobe Creative Cloud, atau ketik "adobe" di Bot WA AMC. Setelah membayar dengan QRIS, detail aktivasi langsung dikirim lengkap dengan garansi penuh selama masa langganan.',
+          'Kamu bisa memilih durasi 1 bulan hingga paket multi-bulan yang lebih hemat. Buka almuthi.id/order dan pilih Adobe Creative Cloud, atau ketik "adobe" di Bot WA AMC. Setelah membayar dengan QRIS, detail aktivasi langsung dikirim lengkap dengan garansi penuh selama masa langganan.',
         ],
       },
     ],
@@ -103,7 +103,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Kerja desain dan editing video jauh lebih tenang, cepat, dan profesional dengan Adobe Creative Cloud resmi plus Firefly AI. Pesan sekarang melalui website amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+      'Kerja desain dan editing video jauh lebih tenang, cepat, dan profesional dengan Adobe Creative Cloud resmi plus Firefly AI. Pesan sekarang melalui website almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'adobe-cc-vs-adobe-express-perbedaan-dan-harga-2026',
       'cara-beli-canva-pro-murah-aman-full-garansi',
@@ -115,7 +115,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Adobe Creative Cloud vs Adobe Express 2026: Perbedaan Fitur Firefly AI, Harga & Cara Pilih',
     metaTitle: 'Adobe CC vs Adobe Express 2026: Beda & Harga | AMC',
     metaDescription:
-      'Bingung pilih Adobe CC (Rp125rb/bln) atau Adobe Express (Rp60rb/thn)? Bandingkan fitur Firefly, kebutuhan spek laptop, dan harga di amc.web.id/order.',
+      'Bingung pilih Adobe CC (Rp125rb/bln) atau Adobe Express (Rp60rb/thn)? Bandingkan fitur Firefly, kebutuhan spek laptop, dan harga di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'Adobe Creative Cloud vs Adobe Express 2026',
@@ -133,7 +133,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Adobe Express hanya Rp60.000 untuk satu tahun penuh, sementara Adobe CC membuka 20+ aplikasi desktop profesional. Pahami mana yang paling sesuai dengan kebutuhanmu.',
     quickAnswer:
-      'Adobe Creative Cloud (Rp125.000/bulan di AMC) cocok bagi profesional yang butuh 20+ aplikasi desktop berat seperti Photoshop, Premiere Pro, dan After Effects. Sementara Adobe Express (hanya Rp60.000 untuk 1 Tahun penuh di AMC) berjalan ringan di browser dan HP dengan Firefly Quick Actions, template sosmed, dan hapus latar belakang instan. Keduanya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Adobe Creative Cloud (Rp125.000/bulan di AMC) cocok bagi profesional yang butuh 20+ aplikasi desktop berat seperti Photoshop, Premiere Pro, dan After Effects. Sementara Adobe Express (hanya Rp60.000 untuk 1 Tahun penuh di AMC) berjalan ringan di browser dan HP dengan Firefly Quick Actions, template sosmed, dan hapus latar belakang instan. Keduanya tersedia bergaransi di almuthi.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Harga Adobe Express AMC', value: 'Rp60.000 / 1 Tahun Penuh (Super Hemat)' },
       { label: 'Harga Adobe CC AMC', value: 'Rp125.000 / 1 Bulan' },
@@ -193,11 +193,11 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara memesan Adobe Express Rp60.000/tahun?',
-        a: 'Kunjungi amc.web.id/order lalu pilih Adobe Express atau chat Bot WA AMC untuk checkout QRIS instan.',
+        a: 'Kunjungi almuthi.id/order lalu pilih Adobe Express atau chat Bot WA AMC untuk checkout QRIS instan.',
       },
     ],
     closingSummary:
-      'Pilih Adobe Express (Rp60.000/tahun) untuk desain sosmed super cepat atau Adobe Creative Cloud untuk produksi kreatif kelas industri. Order keduanya dengan mudah di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Pilih Adobe Express (Rp60.000/tahun) untuk desain sosmed super cepat atau Adobe Creative Cloud untuk produksi kreatif kelas industri. Order keduanya dengan mudah di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-adobe-creative-cloud-all-apps-murah-resmi',
       'cara-beli-canva-pro-murah-aman-full-garansi',
@@ -209,7 +209,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Cara Beli Canva Pro Murah & Aman di Indonesia: Canva AI Studio, Brand Kit & Affinity',
     metaTitle: 'Cara Beli Canva Pro Murah & Bergaransi 2026 | AMC',
     metaDescription:
-      'Cara beli Canva Pro murah di Indonesia mulai Rp20rb via QRIS. Buka Canva AI Studio, Affinity, Brand Kit, dan Magic Studio di amc.web.id/order.',
+      'Cara beli Canva Pro murah di Indonesia mulai Rp20rb via QRIS. Buka Canva AI Studio, Affinity, Brand Kit, dan Magic Studio di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Canva Pro murah aman',
@@ -272,7 +272,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
           'Pastikan kamu menyiapkan alamat email Canva yang aktif sebelum melakukan pembayaran agar undangan tim langsung terkirim.',
         ],
         bullets: [
-          'Buka amc.web.id/order lalu pilih Canva Pro, atau ketik "canva" di Bot WhatsApp AMC.',
+          'Buka almuthi.id/order lalu pilih Canva Pro, atau ketik "canva" di Bot WhatsApp AMC.',
           'Pilih Pro Head 1 bulan atau 3 bulan, Edu Member, atau Edu Head.',
           'Masukkan alamat email akun Canva-mu pada catatan pesanan dan bayar lewat QRIS.',
           'Klik tautan undangan di email, dan seluruh fitur Pro langsung terbuka di akun pribadimu.',
@@ -286,7 +286,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bisa perpanjang di email Canva yang sama bulan berikutnya?',
-        a: 'Bisa! Kamu cukup order ulang di amc.web.id/order atau Bot WA AMC menggunakan email yang sama.',
+        a: 'Bisa! Kamu cukup order ulang di almuthi.id/order atau Bot WA AMC menggunakan email yang sama.',
       },
       {
         q: 'Apa bedanya Canva Pro Member dan Canva Pro Head?',
@@ -294,7 +294,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Buat materi promosi, presentasi kampus, dan konten media sosial kelas pro tanpa watermark dengan harga ramah di kantong. Pesan Canva Pro bergaransi penuh sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Buat materi promosi, presentasi kampus, dan konten media sosial kelas pro tanpa watermark dengan harga ramah di kantong. Pesan Canva Pro bergaransi penuh sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'perbedaan-canva-pro-head-vs-canva-edu-lifetime',
       'adobe-cc-vs-adobe-express-perbedaan-dan-harga-2026',
@@ -306,7 +306,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Perbedaan Canva Pro Head vs Canva Edu Lifetime: Mana yang Paling Menguntungkan?',
     metaTitle: 'Canva Pro Head vs Canva Edu Lifetime 2026 | AMC',
     metaDescription:
-      'Bandingkan Canva Pro Head (bisa invite tim dan jual lagi) vs Canva Edu Lifetime (sekali bayar). Cek fitur, batasan, dan harganya di amc.web.id/order.',
+      'Bandingkan Canva Pro Head (bisa invite tim dan jual lagi) vs Canva Edu Lifetime (sekali bayar). Cek fitur, batasan, dan harganya di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'perbedaan Canva Pro Head vs Canva Edu Lifetime',
@@ -324,12 +324,12 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Sama-sama membuka fitur premium Canva, tetapi Canva Pro Head dan Canva Edu punya skema fitur, hak invite anggota, dan umur pakai yang berbeda. Cek perbandingannya.',
     quickAnswer:
-      'Canva Pro Head (mulai Rp20.000/bln atau Rp55.000/3 bln di katalog bot AMC) memberi akses 100% fitur Canva Pro komersial (termasuk Magic Switch, Brand Kit penuh, dan hak mengundang anggota tim), sedangkan Canva Edu Lifetime cocok untuk pemakaian jangka panjang sekali bayar dengan aset pendidikan melimpah. Keduanya tersedia dan bisa dicek stoknya di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Canva Pro Head (mulai Rp20.000/bln atau Rp55.000/3 bln di katalog bot AMC) memberi akses 100% fitur Canva Pro komersial (termasuk Magic Switch, Brand Kit penuh, dan hak mengundang anggota tim), sedangkan Canva Edu Lifetime cocok untuk pemakaian jangka panjang sekali bayar dengan aset pendidikan melimpah. Keduanya tersedia dan bisa dicek stoknya di almuthi.id/order atau Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Canva Pro Head', value: 'Fitur Pro 100% lengkap + bisa invite anggota tim' },
       { label: 'Canva Edu Member', value: 'Sekali bayar untuk pemakaian jangka panjang' },
       { label: 'Cocok untuk Reseller/Tim', value: 'Canva Pro Head (kontrol penuh admin tim)' },
-      { label: 'Cek Stok Live', value: 'amc.web.id/order & Bot WA AMC' },
+      { label: 'Cek Stok Live', value: 'almuthi.id/order & Bot WA AMC' },
     ],
     publishedAt: '2026-12-08T15:00:00+07:00',
     updatedAt: '2026-12-08T15:00:00+07:00',
@@ -384,11 +384,11 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana saya bisa cek stok terbaru Canva Pro Head dan Edu?',
-        a: 'Cek stok live di amc.web.id/order atau ketik "canva" ke Bot WA AMC.',
+        a: 'Cek stok live di almuthi.id/order atau ketik "canva" ke Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Baik memilih Canva Pro Head untuk kendali tim maupun Canva Edu untuk kemudahan jangka panjang, pastikan kamu membelinya di tempat bergaransi. Order sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Baik memilih Canva Pro Head untuk kendali tim maupun Canva Edu untuk kemudahan jangka panjang, pastikan kamu membelinya di tempat bergaransi. Order sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-canva-pro-murah-aman-full-garansi',
       'peluang-reseller-aplikasi-premium-dan-top-up-game-saldo-amc',
@@ -400,7 +400,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Cara Beli CapCut Pro Murah & Aman: Ekspor Video 4K 60fps & AI Auto-Caption Tanpa Watermark',
     metaTitle: 'Cara Beli CapCut Pro Murah 4K Tanpa Watermark | AMC',
     metaDescription:
-      'Cara beli CapCut Pro Team murah dan bergaransi penuh mulai Rp10rb (7 hari) dan Rp40rb (30 hari), bukan Mod APK! Order di amc.web.id/order.',
+      'Cara beli CapCut Pro Team murah dan bergaransi penuh mulai Rp10rb (7 hari) dan Rp40rb (30 hari), bukan Mod APK! Order di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli CapCut Pro murah tanpa watermark',
@@ -462,7 +462,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
           'Proses pemesanan dirancang super cepat agar kamu bisa langsung lanjut mengedit video tanpa menunggu lama.',
         ],
         bullets: [
-          'Buka amc.web.id/order lalu pilih CapCut Pro, atau ketik "capcut" di Bot WA AMC.',
+          'Buka almuthi.id/order lalu pilih CapCut Pro, atau ketik "capcut" di Bot WA AMC.',
           'Pilih paket 7 Hari (cocok untuk tugas singkat) atau 30 Hari (lebih hemat untuk kreator rutin).',
           'Scan QRIS sesuai nominal dan terima detail login resmi beserta panduan singkat.',
           'Login di aplikasi CapCut resmi di HP atau PC dan langsung ekspor video 4K tanpa batas.',
@@ -484,7 +484,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Hasilkan konten TikTok, Reels, dan YouTube yang jauh lebih rapi tanpa watermark dengan CapCut Pro resmi bergaransi. Order instan sekarang melalui amc.web.id/order atau Bot WhatsApp AMC.',
+      'Hasilkan konten TikTok, Reels, dan YouTube yang jauh lebih rapi tanpa watermark dengan CapCut Pro resmi bergaransi. Order instan sekarang melalui almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'bahaya-aplikasi-mod-apk-vs-akun-premium-resmi',
       'cara-beli-wink-vip-meitu-vip-picsart-gold-murah',
@@ -496,7 +496,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Bahaya Aplikasi Mod APK (CapCut, Spotify, Netflix Mod) vs Akun Premium Resmi Murah',
     metaTitle: 'Bahaya Mod APK vs Akun Premium Resmi 2026 | AMC',
     metaDescription:
-      'Ketahui 5 bahaya nyata Mod APK (malware m-banking, gagal update, banned akun) dibanding akun premium resmi bergaransi mulai Rp7rb di amc.web.id/order.',
+      'Ketahui 5 bahaya nyata Mod APK (malware m-banking, gagal update, banned akun) dibanding akun premium resmi bergaransi mulai Rp7rb di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'bahaya aplikasi Mod APK vs akun premium resmi',
@@ -514,7 +514,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Aplikasi Mod APK yang kelihatannya gratis sering menyimpan ancaman mahal berupa pencurian data m-banking dan akun terblokir. Bandingkan dengan akun resmi murah.',
     quickAnswer:
-      'Aplikasi Mod APK berisiko tinggi membawa malware pencuri OTP/m-banking, gagal menjalankan fitur AI berbasis cloud, tidak kompatibel di iOS, dan rawan pemblokiran akun. Solusi paling aman dan hemat adalah menggunakan akun premium resmi dari aplikasi asli Play Store/App Store yang bisa dibeli mulai Rp7.000 sampai Rp30.000 di Al Muthi Creative (amc.web.id/order) atau Bot WA AMC.',
+      'Aplikasi Mod APK berisiko tinggi membawa malware pencuri OTP/m-banking, gagal menjalankan fitur AI berbasis cloud, tidak kompatibel di iOS, dan rawan pemblokiran akun. Solusi paling aman dan hemat adalah menggunakan akun premium resmi dari aplikasi asli Play Store/App Store yang bisa dibeli mulai Rp7.000 sampai Rp30.000 di Al Muthi Creative (almuthi.id/order) atau Bot WA AMC.',
     quickFacts: [
       { label: 'Risiko Mod APK', value: 'Spyware, pencurian OTP, fitur cloud AI mati' },
       { label: 'Keunggulan Akun Resmi', value: 'Unduh dari Play Store/App Store asli, 100% aman' },
@@ -581,11 +581,11 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana saya bisa melihat daftar harga semua akun resmi AMC?',
-        a: 'Semua 41+ layanan beserta harga live tersedia di amc.web.id/order atau ketik "menu" di Bot WA AMC.',
+        a: 'Semua 41+ layanan beserta harga live tersedia di almuthi.id/order atau ketik "menu" di Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Jaga keamanan HP dan privasi datamu dengan beralih ke akun premium resmi yang murah, legal, dan bergaransi penuh. Beli langsung di website amc.web.id/order atau melalui Bot WhatsApp 24 jam AMC.',
+      'Jaga keamanan HP dan privasi datamu dengan beralih ke akun premium resmi yang murah, legal, dan bergaransi penuh. Beli langsung di website almuthi.id/order atau melalui Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-beli-capcut-pro-murah-tanpa-watermark-4k',
       'cara-beli-spotify-premium-murah-lossless-tanpa-iklan',
@@ -597,7 +597,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Cara Beli Alight Motion Pro 1 Tahun Murah (Rp10.000): Bebas Watermark & Support XML Preset',
     metaTitle: 'Cara Beli Alight Motion Pro 1 Tahun Rp10rb | AMC',
     metaDescription:
-      'Beli Alight Motion Pro 1 Tahun cuma Rp10.000 full garansi di Indonesia. Bebas watermark, dukung XML preset, dan keyframe mulus di amc.web.id/order.',
+      'Beli Alight Motion Pro 1 Tahun cuma Rp10.000 full garansi di Indonesia. Bebas watermark, dukung XML preset, dan keyframe mulus di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Alight Motion Pro 1 tahun murah',
@@ -615,7 +615,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Editor mobile wajib punya Alight Motion Pro resmi: bebas watermark, impor preset XML lancar, dan grafis keyframe presisi hanya Rp10.000 untuk satu tahun penuh.',
     quickAnswer:
-      'Alight Motion tersedia di Al Muthi Creative seharga Rp10.000 untuk satu tahun. Pesan melalui amc.web.id/order atau Bot WhatsApp AMC dan bayar dengan QRIS.',
+      'Alight Motion tersedia di Al Muthi Creative seharga Rp10.000 untuk satu tahun. Pesan melalui almuthi.id/order atau Bot WhatsApp AMC dan bayar dengan QRIS.',
     quickFacts: [
       { label: 'Harga 1 Tahun (1 Akun)', value: 'Rp10.000 (Full Garansi 1 Tahun)' },
       { label: 'Pembayaran', value: 'QRIS' },
@@ -656,7 +656,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
         id: 'cara-beli-alight-motion',
         heading: 'Cara Cepat Beli Alight Motion Pro Lewat QRIS',
         paragraphs: [
-          'Buka amc.web.id/order atau chat Bot WA AMC, pilih Alight Motion, lalu bayar invoice dengan QRIS.',
+          'Buka almuthi.id/order atau chat Bot WA AMC, pilih Alight Motion, lalu bayar invoice dengan QRIS.',
         ],
       },
     ],
@@ -675,7 +675,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Bebaskan hasil edit motion graphics-mu dari watermark hanya dengan Rp10.000 setahun penuh! Langsung order Alight Motion Pro di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Bebaskan hasil edit motion graphics-mu dari watermark hanya dengan Rp10.000 setahun penuh! Langsung order Alight Motion Pro di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-capcut-pro-murah-tanpa-watermark-4k',
       'bahaya-aplikasi-mod-apk-vs-akun-premium-resmi',
@@ -687,7 +687,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Cara Beli Wink VIP, Meitu VIP & Picsart Gold Murah untuk Edit Foto & HD Video AI',
     metaTitle: 'Beli Wink VIP, Meitu VIP & Picsart Gold Rp7rb | AMC',
     metaDescription:
-      'Ingin jernihkan video buram jadi 4K atau retouch foto AI? Beli Wink VIP (Rp7rb), Picsart Gold (Rp7rb), dan Meitu VIP (Rp25rb) di amc.web.id/order.',
+      'Ingin jernihkan video buram jadi 4K atau retouch foto AI? Beli Wink VIP (Rp7rb), Picsart Gold (Rp7rb), dan Meitu VIP (Rp25rb) di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli Wink VIP Meitu VIP Picsart Gold murah',
@@ -705,12 +705,12 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Tiga aplikasi rahasia kreator visual mobile: Wink VIP untuk menjernihkan video blur jadi 4K, Meitu VIP untuk retouch AI estetik, dan Picsart Gold untuk kolase kreatif.',
     quickAnswer:
-      'Kamu bisa membeli Wink VIP (mulai Rp7.000/7 hari), Picsart Gold (mulai Rp7.000/7 hari), dan Meitu VIP (Rp25.000/1 bulan) secara resmi dan bergaransi penuh di Al Muthi Creative lewat amc.web.id/order atau Bot WhatsApp AMC. Semua fitur AI penjernih video 4K, hapus objek, dan filter premium langsung terbuka tanpa watermark.',
+      'Kamu bisa membeli Wink VIP (mulai Rp7.000/7 hari), Picsart Gold (mulai Rp7.000/7 hari), dan Meitu VIP (Rp25.000/1 bulan) secara resmi dan bergaransi penuh di Al Muthi Creative lewat almuthi.id/order atau Bot WhatsApp AMC. Semua fitur AI penjernih video 4K, hapus objek, dan filter premium langsung terbuka tanpa watermark.',
     quickFacts: [
       { label: 'Wink VIP', value: 'Mulai Rp7.000 / 7 Hari (AI Video Quality 4K)' },
       { label: 'Picsart Gold', value: 'Mulai Rp7.000 / 7 Hari (AI Image & Sticker Pro)' },
       { label: 'Meitu VIP', value: 'Rp25.000 / 1 Bulan (AI Retouch & Eraser HD)' },
-      { label: 'Metode Order', value: 'QRIS 24 Jam via amc.web.id/order & Bot WA' },
+      { label: 'Metode Order', value: 'QRIS 24 Jam via almuthi.id/order & Bot WA' },
     ],
     publishedAt: '2026-12-06T14:00:00+07:00',
     updatedAt: '2026-12-06T14:00:00+07:00',
@@ -749,7 +749,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
         id: 'cara-beli-ketiganya',
         heading: 'Cara Beli Cepat Mulai Rp7.000 via QRIS',
         paragraphs: [
-          'Cukup buka amc.web.id/order atau ketik "wink", "meitu", maupun "picsart" di Bot WhatsApp AMC. Setelah membayar dengan QRIS, akun langsung terkirim lengkap dengan garansi penuh AMC.',
+          'Cukup buka almuthi.id/order atau ketik "wink", "meitu", maupun "picsart" di Bot WhatsApp AMC. Setelah membayar dengan QRIS, akun langsung terkirim lengkap dengan garansi penuh AMC.',
         ],
       },
     ],
@@ -768,7 +768,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Ubah foto biasa dan video buram menjadi konten super tajam berkelas studio mulai Rp7.000 saja. Pesan Wink VIP, Meitu VIP, atau Picsart Gold sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Ubah foto biasa dan video buram menjadi konten super tajam berkelas studio mulai Rp7.000 saja. Pesan Wink VIP, Meitu VIP, atau Picsart Gold sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-capcut-pro-murah-tanpa-watermark-4k',
       'paket-aplikasi-wajib-content-creator-tiktok-reels-hemat',
@@ -780,7 +780,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Paket Aplikasi Wajib Content Creator TikTok, Reels & YouTube 2026 (Budget di Bawah Rp100 Ribu)',
     metaTitle: 'Paket Aplikasi Content Creator di Bawah Rp100rb | AMC',
     metaDescription:
-      'Rekomendasi stack wajib content creator TikTok, Reels, dan YouTube 2026: CapCut Pro, Canva Pro, Wink VIP, dan Gemini AI Pro di amc.web.id/order.',
+      'Rekomendasi stack wajib content creator TikTok, Reels, dan YouTube 2026: CapCut Pro, Canva Pro, Wink VIP, dan Gemini AI Pro di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'paket aplikasi wajib content creator 2026',
@@ -850,7 +850,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     faqs: [
       {
         q: 'Apakah semua aplikasi kreator ini bisa dibeli dalam satu toko?',
-        a: 'Ya, Al Muthi Creative menyediakan 41+ layanan lengkap mulai dari AI, desain, editing video, hingga buzzer sosmed di satu Web Shop amc.web.id/order dan satu Bot WA AMC.',
+        a: 'Ya, Al Muthi Creative menyediakan 41+ layanan lengkap mulai dari AI, desain, editing video, hingga buzzer sosmed di satu Web Shop almuthi.id/order dan satu Bot WA AMC.',
       },
       {
         q: 'Apakah pemula tanpa laptop mahal bisa memakai stack ini?',
@@ -862,7 +862,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Bangun sistem produksi konten berkelas profesional dengan total biaya super hemat dan bergaransi penuh. Lengkapi semua aplikasi kreator favoritmu di website amc.web.id/order atau Bot WhatsApp AMC.',
+      'Bangun sistem produksi konten berkelas profesional dengan total biaya super hemat dan bergaransi penuh. Lengkapi semua aplikasi kreator favoritmu di website almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-capcut-pro-murah-tanpa-watermark-4k',
       'cara-beli-canva-pro-murah-aman-full-garansi',
@@ -874,7 +874,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     title: 'Cara Beli Akun Gmail Fresh Siap Pakai Satuan & Borongan yang Aman dan Bersih',
     metaTitle: 'Cara Beli Gmail Fresh Siap Pakai Satuan & Grosir | AMC',
     metaDescription:
-      'Butuh akun Gmail Fresh bersih siap pakai untuk bisnis, testing aplikasi, atau pendaftaran layanan? Beli satuan atau borongan QRIS di amc.web.id/order.',
+      'Butuh akun Gmail Fresh bersih siap pakai untuk bisnis, testing aplikasi, atau pendaftaran layanan? Beli satuan atau borongan QRIS di almuthi.id/order.',
     category: 'desain-editing',
     categoryLabel: 'Desain & Editing',
     primaryKeyword: 'cara beli akun Gmail Fresh siap pakai aman',
@@ -892,7 +892,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
     excerpt:
       'Membutuhkan banyak akun Gmail bersih untuk administrasi toko online, QA testing aplikasi, atau pemisahan akun kerja? Pelajari standar keamanan membeli Gmail Fresh.',
     quickAnswer:
-      'Al Muthi Creative menyediakan akun Gmail Fresh bersih siap pakai secara satuan maupun borongan dengan pembayaran QRIS melalui amc.web.id/order atau Bot WhatsApp AMC. Setelah diterima, pembeli memiliki kendali keamanan penuh untuk mengganti kata sandi dan menambahkan email pemulihan pribadi.',
+      'Al Muthi Creative menyediakan akun Gmail Fresh bersih siap pakai secara satuan maupun borongan dengan pembayaran QRIS melalui almuthi.id/order atau Bot WhatsApp AMC. Setelah diterima, pembeli memiliki kendali keamanan penuh untuk mengganti kata sandi dan menambahkan email pemulihan pribadi.',
     quickFacts: [
       { label: 'Kondisi Akun', value: 'Fresh, bersih, siap pakai segera' },
       { label: 'Skala Pembelian', value: 'Tersedia Satuan & Borongan' },
@@ -937,7 +937,7 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
         id: 'cara-order-gmail-fresh',
         heading: 'Cara Beli Satuan atau Borongan di AMC',
         paragraphs: [
-          'Cek stok live Gmail Fresh langsung di amc.web.id/order atau hubungi Bot WA AMC. Untuk pembelian jumlah besar, tim CS 24 Jam juga siap membantu menyiapkan daftar akun yang rapi.',
+          'Cek stok live Gmail Fresh langsung di almuthi.id/order atau hubungi Bot WA AMC. Untuk pembelian jumlah besar, tim CS 24 Jam juga siap membantu menyiapkan daftar akun yang rapi.',
         ],
       },
     ],
@@ -952,11 +952,11 @@ export const DESIGN_EDITING_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah tersedia pembelian borongan?',
-        a: 'Ya, tersedia pembelian satuan maupun borongan dengan checkout praktis via QRIS di amc.web.id/order atau Bot WA AMC.',
+        a: 'Ya, tersedia pembelian satuan maupun borongan dengan checkout praktis via QRIS di almuthi.id/order atau Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Dapatkan akun Gmail Fresh bersih siap pakai dengan kendali keamanan penuh untuk kebutuhan operasional maupun testing aplikasimu. Order sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Dapatkan akun Gmail Fresh bersih siap pakai dengan kendali keamanan penuh untuk kebutuhan operasional maupun testing aplikasimu. Order sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-google-drive-2tb-google-one-murah-aman',
       'cara-beli-gemini-ai-pro-murah-google-one-2tb-veo-3',

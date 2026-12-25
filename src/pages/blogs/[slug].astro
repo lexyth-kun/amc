@@ -14,7 +14,7 @@ export function getStaticPaths(){
 const {post}=Astro.props;
 const product=active.find(p=>p.slug===post.relatedProductSlug);
 ---
-<Base article title={post.metaTitle} description={post.metaDescription} graph={buildBlogPostJsonLd(post)}>
+<Base article image={{src:post.coverImage,alt:post.coverImageAlt}} title={post.metaTitle} description={post.metaDescription} graph={buildBlogPostJsonLd(post)}>
   <Intro kicker={post.categoryLabel} title={post.title} lead={'Adrian Ali Muthi · '+formatIndonesianDate(post.publishedAt)+' · '+post.readTimeMinutes+' menit'}/>
   <article class="wrap prose">
     <img class="cover" src={post.coverImage} alt={post.coverImageAlt} width="800" height="450"/>

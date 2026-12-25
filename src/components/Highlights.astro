@@ -1,5 +1,5 @@
 ---
-import {active} from '@/data/catalog';
+import {active, type Plan} from '@/data/catalog';
 import offers from '@/data/offers.json';
 import {formatRupiah as rp} from '@/utils/format';
 import Icon from './Icon.astro';
@@ -10,9 +10,9 @@ const sales=offers as Offer[];
 const {sale,fresh}=Astro.props;
 const lookup=(sku:string)=>active.flatMap(p=>{
   const index=p.plans.findIndex(plan=>plan.sku===sku);
-  return index===-1?[]:[{p,index,v:p.plans[index]}];
+  return index===-1||(p.plans[index] as Plan).soldOut?[]:[{p,index,v:p.plans[index]}];
 });
-const latest=['AMC-0258','AMC-0257','AMC-0259','AMC-0018'].flatMap(lookup);
+const latest=['AMC-0261','AMC-0257','AMC-0259','AMC-0018','AMC-0008'].flatMap(lookup);
 const promos=sales.flatMap(offer=>lookup(offer.sku).map(data=>({...data,...offer})));
 ---
 {!sale && latest.length>0 && <section class="wrap section latest">

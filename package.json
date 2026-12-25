@@ -11,6 +11,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "catalog": "node scripts/catalog.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
+    "catalog:live": "node scripts/catalog.mjs --live",
     "prebuild": "npm run catalog",
     "check": "astro check && tsc --noEmit",
     "sync:root": "node scripts/sync-root.mjs",

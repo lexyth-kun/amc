@@ -6,7 +6,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     title: 'Top Up Diamond Mobile Legends (MLBB) & Weekly Diamond Pass Murah via QRIS (Masuk 1-3 Menit)',
     metaTitle: 'Top Up Diamond MLBB & WDP Murah QRIS 1-3 Menit | AMC',
     metaDescription:
-      'Top up Diamond Mobile Legends (MLBB) dan Weekly Diamond Pass (WDP) murah, legal tanpa login akun, proses kilat 1-3 menit QRIS di amc.web.id/order.',
+      'Top up Diamond Mobile Legends (MLBB) dan Weekly Diamond Pass (WDP) murah, legal tanpa login akun, proses kilat 1-3 menit QRIS di almuthi.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up diamond Mobile Legends MLBB murah QRIS',
@@ -24,7 +24,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     excerpt:
       'Kejar event skin Starlight, Collector, atau langganan Weekly Diamond Pass tanpa antre! Top up MLBB legal cukup pakai User ID + Zone ID, masuk 1-3 menit.',
     quickAnswer:
-      'Kamu dapat melakukan top up Diamond Mobile Legends (MLBB) dan Weekly Diamond Pass secara legal, murah, dan 100% tanpa login akun di Al Muthi Creative melalui amc.web.id/order atau Bot WhatsApp 24 jam AMC. Cukup masukkan User ID dan Zone ID, bayar via QRIS, dan diamond masuk otomatis hanya dalam 1 sampai 3 menit.',
+      'Kamu dapat melakukan top up Diamond Mobile Legends (MLBB) dan Weekly Diamond Pass secara legal, murah, dan 100% tanpa login akun di Al Muthi Creative melalui almuthi.id/order atau Bot WhatsApp 24 jam AMC. Cukup masukkan User ID dan Zone ID, bayar via QRIS, dan diamond masuk otomatis hanya dalam 1 sampai 3 menit.',
     quickFacts: [
       { label: 'Kecepatan Proses', value: 'Otomatis 1 sampai 3 Menit (24 Jam)' },
       { label: 'Data Dibutuhkan', value: 'Hanya User ID & Zone ID (Tanpa Password)' },
@@ -63,9 +63,9 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
       {
         id: 'langkah-topup-mlbb-amc',
-        heading: 'Cara Top Up MLBB di amc.web.id/order dalam 30 Detik',
+        heading: 'Cara Top Up MLBB di almuthi.id/order dalam 30 Detik',
         paragraphs: [
-          'Buka amc.web.id/order lalu masuk ke tab Top Up Game dan pilih Mobile Legends, atau hubungi Bot WA AMC. Masukkan User ID + Zone ID, pilih nominal diamond atau Weekly Diamond Pass, pindai QRIS, dan diamond langsung mendarat di inbox game.',
+          'Buka almuthi.id/order lalu masuk ke tab Top Up Game dan pilih Mobile Legends, atau hubungi Bot WA AMC. Masukkan User ID + Zone ID, pilih nominal diamond atau Weekly Diamond Pass, pindai QRIS, dan diamond langsung mendarat di inbox game.',
         ],
       },
     ],
@@ -76,7 +76,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bisa top up MLBB jam 1 pagi saat reset event skin?',
-        a: 'Bisa! Sistem Web Shop amc.web.id/order dan Bot WA AMC aktif otomatis 24 jam penuh.',
+        a: 'Bisa! Sistem Web Shop almuthi.id/order dan Bot WA AMC aktif otomatis 24 jam penuh.',
       },
       {
         q: 'Bagaimana jika diamond belum masuk setelah 5 menit?',
@@ -84,7 +84,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Jangan sampai kelewatan event skin incaranmu! Top up Diamond Mobile Legends dan Weekly Diamond Pass legal 1-3 menit sekarang melalui amc.web.id/order atau Bot WhatsApp AMC.',
+      'Jangan sampai kelewatan event skin incaranmu! Top up Diamond Mobile Legends dan Weekly Diamond Pass legal 1-3 menit sekarang melalui almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'tips-memilih-tempat-top-up-game-legal-anti-banned',
       'top-up-honor-of-kings-hok-tokens-murah-24-jam',
@@ -96,7 +96,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     title: 'Cara Top Up Robux Roblox Murah di Indonesia Tanpa Kartu Kredit: Bayar QRIS & Proses Cepat',
     metaTitle: 'Cara Top Up Robux Roblox Murah QRIS 2026 | AMC',
     metaDescription:
-      'Cara beli Robux Roblox dan voucher resmi murah di Indonesia tanpa kartu kredit. Bayar pakai QRIS Dana, GoPay, OVO, atau Bank di amc.web.id/order.',
+      'Cara beli Robux Roblox dan voucher resmi murah di Indonesia tanpa kartu kredit. Bayar pakai QRIS Dana, GoPay, OVO, atau Bank di almuthi.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'cara top up Robux Roblox murah tanpa kartu kredit',
@@ -114,7 +114,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     excerpt:
       'Mau beli avatar keren, gamepass, atau item eksklusif di Roblox tapi tidak punya kartu kredit? Ikuti panduan beli Robux aman lewat QRIS lokal.',
     quickAnswer:
-      'Cara paling aman membeli Robux Roblox di Indonesia tanpa kartu kredit adalah melalui Al Muthi Creative di amc.web.id/order atau Bot WhatsApp AMC menggunakan pembayaran QRIS (Dana, GoPay, OVO, ShopeePay, atau Mobile Banking). Tersedia beragam pilihan nominal Robux dan voucher resmi yang aman dari risiko blokir akun.',
+      'Cara paling aman membeli Robux Roblox di Indonesia tanpa kartu kredit adalah melalui Al Muthi Creative di almuthi.id/order atau Bot WhatsApp AMC menggunakan pembayaran QRIS (Dana, GoPay, OVO, ShopeePay, atau Mobile Banking). Tersedia beragam pilihan nominal Robux dan voucher resmi yang aman dari risiko blokir akun.',
     quickFacts: [
       { label: 'Metode Pembayaran', value: 'QRIS Bank & E-Wallet (Tanpa Kartu Kredit)' },
       { label: 'Keamanan Akun', value: 'Jalur Resmi, bebas generator Robux palsu' },
@@ -143,14 +143,14 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
         id: 'cara-beli-robux-qris',
         heading: 'Langkah Beli Robux Roblox via QRIS di Al Muthi Creative',
         paragraphs: [
-          'Kunjungi amc.web.id/order lalu buka kategori Top Up Game dan pilih Roblox, atau chat Bot WA AMC. Pilih nominal Robux yang diinginkan, bayar menggunakan QRIS lokal, dan ikuti panduan penerimaan Robux atau penukaran kode voucher resmi yang dibantu CS 24 Jam.',
+          'Kunjungi almuthi.id/order lalu buka kategori Top Up Game dan pilih Roblox, atau chat Bot WA AMC. Pilih nominal Robux yang diinginkan, bayar menggunakan QRIS lokal, dan ikuti panduan penerimaan Robux atau penukaran kode voucher resmi yang dibantu CS 24 Jam.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Apakah bisa beli Robux di AMC pakai saldo Dana atau GoPay?',
-        a: 'Bisa! Kamu cukup memindai kode QRIS saat checkout di amc.web.id/order menggunakan Dana, GoPay, OVO, ShopeePay, maupun mobile banking.',
+        a: 'Bisa! Kamu cukup memindai kode QRIS saat checkout di almuthi.id/order menggunakan Dana, GoPay, OVO, ShopeePay, maupun mobile banking.',
       },
       {
         q: 'Apakah Robux bisa dipakai untuk beli Gamepass di Blox Fruits, Brookhaven, dan Dress to Impress?',
@@ -162,7 +162,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Dapatkan Robux Roblox resmi dengan cepat, aman, dan tanpa kartu kredit untuk upgrade avatar serta gamepass favoritmu. Order sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Dapatkan Robux Roblox resmi dengan cepat, aman, dan tanpa kartu kredit untuk upgrade avatar serta gamepass favoritmu. Order sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'tips-memilih-tempat-top-up-game-legal-anti-banned',
       'cara-beli-discord-nitro-murah-indonesia-qris',
@@ -174,7 +174,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     title: 'Top Up Valorant Points (VP) Murah & Aman via Riot ID Tanpa Password (Aktif 1-3 Menit)',
     metaTitle: 'Top Up Valorant Points (VP) Murah via Riot ID | AMC',
     metaDescription:
-      'Beli Valorant Points (VP) murah untuk Battle Pass, Night Market, dan skin bundle via Riot ID#Tag tanpa password. Proses 1-3 menit di amc.web.id/order.',
+      'Beli Valorant Points (VP) murah untuk Battle Pass, Night Market, dan skin bundle via Riot ID#Tag tanpa password. Proses 1-3 menit di almuthi.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up Valorant Points VP murah via Riot ID',
@@ -192,12 +192,12 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     excerpt:
       'Skin incaran muncul di Daily Store atau Night Market dan sisa waktu tinggal 1 jam? Top up Valorant Points (VP) kilat 1-3 menit cukup modal Riot ID#Tag.',
     quickAnswer:
-      'Kamu bisa top up Valorant Points (VP) secara instan di Al Muthi Creative (amc.web.id/order atau Bot WhatsApp AMC) cukup dengan memasukkan Riot ID lengkap beserta Tagline (contoh: NamaPemain#ID1), tanpa password akun Riot. Setelah bayar via QRIS, VP masuk resmi dalam 1 sampai 3 menit selama 24 jam penuh.',
+      'Kamu bisa top up Valorant Points (VP) secara instan di Al Muthi Creative (almuthi.id/order atau Bot WhatsApp AMC) cukup dengan memasukkan Riot ID lengkap beserta Tagline (contoh: NamaPemain#ID1), tanpa password akun Riot. Setelah bayar via QRIS, VP masuk resmi dalam 1 sampai 3 menit selama 24 jam penuh.',
     quickFacts: [
       { label: 'Data Dibutuhkan', value: 'Hanya Riot ID#Tag (100% Tanpa Password)' },
       { label: 'Estimasi Masuk', value: '1 sampai 3 Menit setelah bayar QRIS' },
       { label: 'Cocok Untuk', value: 'Daily Store, Night Market & Battle Pass' },
-      { label: 'Ketersediaan', value: 'Otomatis 24 Jam di amc.web.id/order' },
+      { label: 'Ketersediaan', value: 'Otomatis 24 Jam di almuthi.id/order' },
     ],
     publishedAt: '2026-12-08T12:00:00+07:00',
     updatedAt: '2026-12-08T12:00:00+07:00',
@@ -225,7 +225,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
         id: 'cara-order-vp-amc',
         heading: 'Cara Beli Valorant Points (VP) via QRIS di AMC',
         paragraphs: [
-          'Buka amc.web.id/order, pilih kategori Top Up Game -> Valorant, atau hubungi Bot WA AMC. Pastikan Riot ID dan Tagline sesuai persis seperti di dalam klien Valorant, pilih nominal VP, bayar dengan QRIS, dan VP masuk hanya dalam 1-3 menit.',
+          'Buka almuthi.id/order, pilih kategori Top Up Game -> Valorant, atau hubungi Bot WA AMC. Pastikan Riot ID dan Tagline sesuai persis seperti di dalam klien Valorant, pilih nominal VP, bayar dengan QRIS, dan VP masuk hanya dalam 1-3 menit.',
         ],
       },
     ],
@@ -240,11 +240,11 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bisa top up VP tengah malam sebelum store reset?',
-        a: 'Bisa, layanan berjalan 24 jam penuh di amc.web.id/order dan Bot WA AMC.',
+        a: 'Bisa, layanan berjalan 24 jam penuh di almuthi.id/order dan Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Amankan skin Daily Store, Night Market, dan Battle Pass Valorant-mu dalam hitungan menit tanpa password. Top up VP sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Amankan skin Daily Store, Night Market, dan Battle Pass Valorant-mu dalam hitungan menit tanpa password. Top up VP sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'tips-memilih-tempat-top-up-game-legal-anti-banned',
       'cara-beli-discord-nitro-murah-indonesia-qris',
@@ -256,7 +256,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     title: 'Top Up Diamond Free Fire (FF) & Membership Mingguan/Bulanan Murah 24 Jam via QRIS',
     metaTitle: 'Top Up Diamond Free Fire (FF) Murah QRIS | AMC',
     metaDescription:
-      'Top up Diamond Free Fire (FF) dan Membership Mingguan/Bulanan murah, legal via Player ID tanpa login, masuk 1-3 menit via QRIS di amc.web.id/order.',
+      'Top up Diamond Free Fire (FF) dan Membership Mingguan/Bulanan murah, legal via Player ID tanpa login, masuk 1-3 menit via QRIS di almuthi.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up diamond Free Fire FF murah 24 jam',
@@ -274,7 +274,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     excerpt:
       'Siap ikut event Evo Gun, Booyah Pass, atau Mystery Shop? Top up Diamond Free Fire & Membership Mingguan/Bulanan masuk 1-3 menit cuma modal Player ID.',
     quickAnswer:
-      'Top up Diamond Free Fire (FF / FF MAX) dan Membership Mingguan atau Bulanan tersedia 24 jam penuh di Al Muthi Creative (amc.web.id/order atau Bot WhatsApp AMC). Cukup masukkan Player ID tanpa password akun, bayar menggunakan QRIS bank atau e-wallet, dan diamond resmi langsung masuk dalam 1 sampai 3 menit.',
+      'Top up Diamond Free Fire (FF / FF MAX) dan Membership Mingguan atau Bulanan tersedia 24 jam penuh di Al Muthi Creative (almuthi.id/order atau Bot WhatsApp AMC). Cukup masukkan Player ID tanpa password akun, bayar menggunakan QRIS bank atau e-wallet, dan diamond resmi langsung masuk dalam 1 sampai 3 menit.',
     quickFacts: [
       { label: 'Kompatibel', value: 'Free Fire Biasa & Free Fire MAX' },
       { label: 'Data Dibutuhkan', value: 'Hanya Player ID (100% Tanpa Password)' },
@@ -307,7 +307,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
         id: 'cara-beli-diamond-ff',
         heading: 'Cara Top Up Free Fire di AMC via Player ID',
         paragraphs: [
-          'Salin angka Player ID dari halaman profil game Free Fire, buka amc.web.id/order lalu pilih Free Fire (atau chat Bot WA AMC), pilih nominal diamond/membership, selesaikan pembayaran QRIS, dan diamond langsung bertambah dalam 1-3 menit.',
+          'Salin angka Player ID dari halaman profil game Free Fire, buka almuthi.id/order lalu pilih Free Fire (atau chat Bot WA AMC), pilih nominal diamond/membership, selesaikan pembayaran QRIS, dan diamond langsung bertambah dalam 1-3 menit.',
         ],
       },
     ],
@@ -326,7 +326,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Lengkapi Booyah Pass, skin senjata, dan Membership Free Fire-mu dengan harga ramah dan proses super kilat 1-3 menit. Top up sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Lengkapi Booyah Pass, skin senjata, dan Membership Free Fire-mu dengan harga ramah dan proses super kilat 1-3 menit. Top up sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'top-up-diamond-mobile-legends-mlbb-murah-cepat-qris',
       'top-up-uc-pubg-mobile-murah-royale-pass-instan',
@@ -338,7 +338,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     title: 'Top Up UC PUBG Mobile Murah untuk Royale Pass: Proses Otomatis 1-3 Menit Tanpa Login Akun',
     metaTitle: 'Top Up UC PUBG Mobile Murah 1-3 Menit QRIS | AMC',
     metaDescription:
-      'Top up Unknown Cash (UC) PUBG Mobile murah dan legal via Character ID tanpa login akun! Siap untuk Royale Pass dan Lucky Spin di amc.web.id/order.',
+      'Top up Unknown Cash (UC) PUBG Mobile murah dan legal via Character ID tanpa login akun! Siap untuk Royale Pass dan Lucky Spin di almuthi.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up UC PUBG Mobile murah Royale Pass',
@@ -356,7 +356,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     excerpt:
       'Upgrade Royale Pass atau ikut event X-Suit tanpa ribet login akun! Top up UC PUBG Mobile resmi via Character ID masuk otomatis 1-3 menit.',
     quickAnswer:
-      'Kamu bisa membeli Unknown Cash (UC) PUBG Mobile secara legal dan otomatis 1-3 menit di Al Muthi Creative (amc.web.id/order atau Bot WhatsApp AMC). Cukup masukkan Character ID PUBG Mobile Indonesia tanpa password, bayar memakai QRIS, dan UC langsung masuk untuk upgrade Royale Pass maupun gacha skin.',
+      'Kamu bisa membeli Unknown Cash (UC) PUBG Mobile secara legal dan otomatis 1-3 menit di Al Muthi Creative (almuthi.id/order atau Bot WhatsApp AMC). Cukup masukkan Character ID PUBG Mobile Indonesia tanpa password, bayar memakai QRIS, dan UC langsung masuk untuk upgrade Royale Pass maupun gacha skin.',
     quickFacts: [
       { label: 'Data Dibutuhkan', value: 'Hanya Character ID (Tanpa Password)' },
       { label: 'Estimasi Masuk', value: 'Otomatis 1 sampai 3 Menit (24 Jam)' },
@@ -385,7 +385,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
         id: 'cara-topup-uc-amc',
         heading: 'Cara Mudah Beli UC PUBG Mobile via QRIS',
         paragraphs: [
-          'Salin nomor Character ID dari profil in-game PUBG Mobile, buka amc.web.id/order -> Top Up Game -> PUBG Mobile (atau hubungi Bot WA AMC), pilih nominal UC, pindai QRIS, dan UC langsung siap dipakai.',
+          'Salin nomor Character ID dari profil in-game PUBG Mobile, buka almuthi.id/order -> Top Up Game -> PUBG Mobile (atau hubungi Bot WA AMC), pilih nominal UC, pindai QRIS, dan UC langsung siap dipakai.',
         ],
       },
     ],
@@ -404,7 +404,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Aktifkan Royale Pass musim ini dengan pengisian UC PUBG Mobile yang 100% legal, aman tanpa login, dan super cepat. Top up sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Aktifkan Royale Pass musim ini dengan pengisian UC PUBG Mobile yang 100% legal, aman tanpa login, dan super cepat. Top up sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'tips-memilih-tempat-top-up-game-legal-anti-banned',
       'top-up-diamond-free-fire-ff-dan-membership-murah',
@@ -416,7 +416,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     title: 'Top Up Genshin Impact Legal (Welkin Moon & Genesis Crystals) via UID & Server: Anti Minus!',
     metaTitle: 'Top Up Genshin Impact Legal (Welkin & GC) | AMC',
     metaDescription:
-      'Top up Welkin Moon dan Genesis Crystals Genshin Impact 100% legal cukup pakai UID dan Server! Anti minus, bayar QRIS 24 jam di amc.web.id/order.',
+      'Top up Welkin Moon dan Genesis Crystals Genshin Impact 100% legal cukup pakai UID dan Server! Anti minus, bayar QRIS 24 jam di almuthi.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up Genshin Impact legal Welkin Moon anti minus',
@@ -434,7 +434,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     excerpt:
       'Banner karakter bintang 5 incaran sedang tayang? Isi Blessing of the Welkin Moon dan Genesis Crystals 100% legal via UID & Server tanpa risiko Primogem minus.',
     quickAnswer:
-      'Top up Genshin Impact (Blessing of the Welkin Moon dan Genesis Crystals) di Al Muthi Creative 100% legal dan anti minus karena diproses resmi hanya menggunakan UID dan Server (Asia/America/Europe/TW-HK-MO) tanpa password akun HoYoverse. Pesan 24 jam via QRIS di amc.web.id/order atau Bot WhatsApp AMC dengan proses cepat 1-3 menit.',
+      'Top up Genshin Impact (Blessing of the Welkin Moon dan Genesis Crystals) di Al Muthi Creative 100% legal dan anti minus karena diproses resmi hanya menggunakan UID dan Server (Asia/America/Europe/TW-HK-MO) tanpa password akun HoYoverse. Pesan 24 jam via QRIS di almuthi.id/order atau Bot WhatsApp AMC dengan proses cepat 1-3 menit.',
     quickFacts: [
       { label: 'Produk Tersedia', value: 'Welkin Moon & Semua Nominal Genesis Crystals' },
       { label: 'Data Dibutuhkan', value: 'Hanya UID & Pilihan Server (Tanpa Login)' },
@@ -468,7 +468,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
         id: 'cara-topup-genshin-amc',
         heading: 'Cara Top Up Genshin Impact via UID di AMC',
         paragraphs: [
-          'Salin 9 digit UID di pojok kanan bawah layar Genshin Impact, lalu buka amc.web.id/order -> Top Up Game -> Genshin Impact (atau hubungi Bot WA AMC). Pilih server yang tepat (umumnya Asia), tentukan Welkin atau nominal Genesis Crystals, bayar QRIS, dan item langsung masuk ke akunmu.',
+          'Salin 9 digit UID di pojok kanan bawah layar Genshin Impact, lalu buka almuthi.id/order -> Top Up Game -> Genshin Impact (atau hubungi Bot WA AMC). Pilih server yang tepat (umumnya Asia), tentukan Welkin atau nominal Genesis Crystals, bayar QRIS, dan item langsung masuk ke akunmu.',
         ],
       },
     ],
@@ -487,7 +487,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Pulangkan karakter bintang 5 impianmu dengan tenang dan bebas drama Primogem minus! Top up Welkin Moon dan Genesis Crystals legal sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Pulangkan karakter bintang 5 impianmu dengan tenang dan bebas drama Primogem minus! Top up Welkin Moon dan Genesis Crystals legal sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'tips-memilih-tempat-top-up-game-legal-anti-banned',
       'top-up-valorant-points-vp-murah-via-riot-id',
@@ -499,7 +499,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     title: 'Top Up Honor of Kings (HOK Tokens & Honor Pass) Murah 24 Jam via QRIS di Indonesia',
     metaTitle: 'Top Up Honor of Kings (HOK Tokens) Murah QRIS | AMC',
     metaDescription:
-      'Top up HOK Tokens dan Honor Pass Honor of Kings murah, legal, proses 1-3 menit 24 jam via QRIS tanpa login akun. Order mudah di amc.web.id/order.',
+      'Top up HOK Tokens dan Honor Pass Honor of Kings murah, legal, proses 1-3 menit 24 jam via QRIS tanpa login akun. Order mudah di almuthi.id/order.',
     category: 'topup-game',
     categoryLabel: 'Top Up Game',
     primaryKeyword: 'top up Honor of Kings HOK Tokens murah',
@@ -517,7 +517,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
     excerpt:
       'Koleksi skin kolaborasi dan Honor Pass di Honor of Kings makin mudah! Top up HOK Tokens resmi via Player ID masuk 1-3 menit 24 jam lewat QRIS.',
     quickAnswer:
-      'Kamu bisa membeli HOK Tokens dan Honor Pass untuk Honor of Kings dengan harga bersaing dan proses otomatis 1 sampai 3 menit di Al Muthi Creative (amc.web.id/order atau Bot WhatsApp AMC). Cukup masukkan Player ID tanpa password akun dan selesaikan pembayaran memakai QRIS lokal.',
+      'Kamu bisa membeli HOK Tokens dan Honor Pass untuk Honor of Kings dengan harga bersaing dan proses otomatis 1 sampai 3 menit di Al Muthi Creative (almuthi.id/order atau Bot WhatsApp AMC). Cukup masukkan Player ID tanpa password akun dan selesaikan pembayaran memakai QRIS lokal.',
     quickFacts: [
       { label: 'Layanan HOK', value: 'HOK Tokens Lengkap & Honor Pass' },
       { label: 'Kecepatan Masuk', value: 'Otomatis 1 sampai 3 Menit (24 Jam)' },
@@ -550,7 +550,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
         id: 'cara-topup-hok-qris',
         heading: 'Langkah Cepat Top Up HOK Tokens di AMC',
         paragraphs: [
-          'Buka profil in-game Honor of Kings untuk menyalin Player ID (UID), kunjungi amc.web.id/order -> Top Up Game -> Honor of Kings (atau hubungi Bot WA AMC), pilih nominal token, bayar dengan QRIS, dan token langsung aktif.',
+          'Buka profil in-game Honor of Kings untuk menyalin Player ID (UID), kunjungi almuthi.id/order -> Top Up Game -> Honor of Kings (atau hubungi Bot WA AMC), pilih nominal token, bayar dengan QRIS, dan token langsung aktif.',
         ],
       },
     ],
@@ -561,7 +561,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bisa top up HOK Tokens pakai Dana, GoPay, atau ShopeePay?',
-        a: 'Bisa! Pembayaran QRIS di amc.web.id/order menerima seluruh e-wallet dan mobile banking di Indonesia.',
+        a: 'Bisa! Pembayaran QRIS di almuthi.id/order menerima seluruh e-wallet dan mobile banking di Indonesia.',
       },
       {
         q: 'Apakah layanan buka di hari libur dan dini hari?',
@@ -569,7 +569,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Lengkapi skin hero favoritmu di Honor of Kings dengan top up HOK Tokens murah, legal, dan masuk dalam 1-3 menit. Pesan sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Lengkapi skin hero favoritmu di Honor of Kings dengan top up HOK Tokens murah, legal, dan masuk dalam 1-3 menit. Pesan sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'top-up-diamond-mobile-legends-mlbb-murah-cepat-qris',
       'tips-memilih-tempat-top-up-game-legal-anti-banned',
@@ -635,7 +635,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
         id: 'tujuh-game-resmi-di-amc',
         heading: '7 Game Populer yang Didukung di Al Muthi Creative',
         paragraphs: [
-          'Satu toko untuk semua kebutuhan gaming harianmu: Mobile Legends (MLBB), Roblox, Valorant, Free Fire, PUBG Mobile, Genshin Impact, dan Honor of Kings. Semuanya dapat dipesan kapan saja lewat amc.web.id/order atau Bot WA AMC.',
+          'Satu toko untuk semua kebutuhan gaming harianmu: Mobile Legends (MLBB), Roblox, Valorant, Free Fire, PUBG Mobile, Genshin Impact, dan Honor of Kings. Semuanya dapat dipesan kapan saja lewat almuthi.id/order atau Bot WA AMC.',
         ],
       },
     ],
@@ -646,7 +646,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah semua 7 game di AMC bisa dibayar pakai QRIS?',
-        a: 'Ya, seluruh layanan top up game di amc.web.id/order dan Bot WA AMC mendukung pembayaran QRIS otomatis 24 jam.',
+        a: 'Ya, seluruh layanan top up game di almuthi.id/order dan Bot WA AMC mendukung pembayaran QRIS otomatis 24 jam.',
       },
       {
         q: 'Bagaimana jika transaksi sudah lunas tapi server game sedang maintenance?',
@@ -654,7 +654,7 @@ export const TOPUP_GAME_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Lindungi akun game kesayanganmu dengan selalu memilih jalur pengisian 100% legal dan terpercaya. Top up 7 game favoritmu sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Lindungi akun game kesayanganmu dengan selalu memilih jalur pengisian 100% legal dan terpercaya. Top up 7 game favoritmu sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'top-up-diamond-mobile-legends-mlbb-murah-cepat-qris',
       'top-up-genshin-impact-welkin-moon-genesis-crystals-legal',

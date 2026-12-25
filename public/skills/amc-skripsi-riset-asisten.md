@@ -30,4 +30,4 @@ Berikan kerangka bab sesuai pedoman, tiga prioritas revisi dengan contoh satu pa
 
 Contoh tugas awal — “Periksa apakah pertanyaan riset, metode dan bukti dalam tiga bab terlampir selaras. Tandai lokasi argumen yang melompat.”
 
-<!-- Koleksi AMC https://amc.web.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->
+<!-- Koleksi AMC https://almuthi.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->

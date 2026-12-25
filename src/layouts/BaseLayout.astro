@@ -1,23 +1,26 @@
 ---
 import '@/styles/global.css';
 import Icon from '@/components/Icon.astro';
-import {site, shop, terms, nav, resources, contacts, phone, wa, admin, channel, instagram, bot, botWA, publicGroup} from '@/data/site';
-interface Props { title:string; description:string; graph?:object[]; article?:boolean }
-const {title,description,graph=[],article} = Astro.props;
+import {site, shop, terms, nav, resources, contacts, phone, wa, admin, channel, instagram, bot, botWA, publicGroup, founder} from '@/data/site';
+interface Props { title:string; description:string; graph?:object[]; article?:boolean; image?:{src:string;alt:string}; modified?:string; noindex?:boolean }
+const {title,description,graph=[],article,image,modified,noindex} = Astro.props;
 const path = Astro.url.pathname;
 const url = site+path;
 const logo = site+'/logo-amc.png';
 const organization = {
-  '@type':'Organization','@id':site+'/#organization',name:'Al Muthi Creative',alternateName:'AMC',
+  '@type':'Organization','@id':site+'/#organization',name:'Al Muthi Creative',alternateName:['AMC','AMC Al Muthi Creative','almuthi.id','amc.web.id'],
+  description:'Toko layanan digital Indonesia untuk langganan aplikasi dan AI, top up game, serta layanan media sosial dengan pembayaran QRIS.',
   url:site+'/', logo, telephone:phone, sameAs:[admin,channel,instagram,publicGroup],
-  founder:{'@type':'Person',name:'Adrian Ali Muthi'},
+  founder:{'@type':'Person','@id':site+'/about/#adrian',name:'Adrian Ali Muthi',jobTitle:'Pendiri Al Muthi Creative',url:site+'/about/',sameAs:[founder]},
+  areaServed:{'@type':'Country',name:'Indonesia'},
+  knowsAbout:['ChatGPT','Claude','Gemini','Canva','Adobe Creative Cloud','Top up game','QRIS'],
   contactPoint:[{'@type':'ContactPoint',contactType:'customer support',telephone:phone,url:wa,availableLanguage:'Indonesian'},
     {'@type':'ContactPoint',name:'Bot WhatsApp AMC',contactType:'sales',telephone:'+62 819-764-2010',url:botWA},
     {'@type':'ContactPoint',name:'Bot Telegram AMC',contactType:'sales',url:bot},
     {'@type':'ContactPoint',name:'Admin Telegram',contactType:'customer support',url:admin}]
 };
 const website = {'@type':'WebSite','@id':site+'/#website',url:site+'/',name:'Al Muthi Creative',inLanguage:'id-ID',publisher:{'@id':organization['@id']}};
-const page = {'@type':path==='/about/'?'AboutPage':path==='/kontak/'?'ContactPage':'WebPage','@id':url+'#webpage',url,name:title,description,inLanguage:'id-ID',isPartOf:{'@id':website['@id']}};
+const page = {'@type':path==='/about/'?'AboutPage':path==='/kontak/'?'ContactPage':'WebPage','@id':url+'#webpage',url,name:title,description,inLanguage:'id-ID',isPartOf:{'@id':website['@id']},...(modified?{dateModified:modified}:{})};
 const schema = {'@context':'https://schema.org','@graph':[organization,website,...(path==='/blogs/'||path==='/prompts/'?[]:[page]),...graph]};
 const more = [['Semua kategori','/kategori/','Layers'],['Tentang AMC','/about/','Info'],...resources];
 ---
@@ -32,19 +35,20 @@ const more = [['Semua kategori','/kategori/','Layers'],['Tentang AMC','/about/',
     <title>{title}</title>
     <meta name="description" content={description}/>
     <link rel="canonical" href={url}/>
-    <meta name="robots" content="index, follow, max-image-preview:large"/>
+    <meta name="robots" content={noindex?"noindex":"index, follow, max-image-preview:large"}/>
     <meta property="og:type" content={article?'article':'website'}/>
     <meta property="og:site_name" content="Al Muthi Creative"/>
     <meta property="og:locale" content="id_ID"/>
     <meta property="og:title" content={title}/>
     <meta property="og:description" content={description}/>
     <meta property="og:url" content={url}/>
-    <meta property="og:image" content={logo}/>
-    <meta property="og:image:alt" content="Logo Al Muthi Creative"/>
-    <meta name="twitter:card" content="summary"/>
+    <meta property="og:image" content={image?site+image.src:logo}/>
+    {image && <><meta property="og:image:width" content="1280"/><meta property="og:image:height" content="720"/></>}
+    <meta property="og:image:alt" content={image?.alt??"Logo Al Muthi Creative"}/>
+    <meta name="twitter:card" content={image?"summary_large_image":"summary"}/>
     <meta name="twitter:title" content={title}/>
     <meta name="twitter:description" content={description}/>
-    <meta name="twitter:image" content={logo}/>
+    <meta name="twitter:image" content={image?site+image.src:logo}/>
     <link rel="icon" type="image/webp" href="/logo-amc.webp"/>
     <link rel="apple-touch-icon" href="/logo-amc.png"/>
     <link rel="alternate" type="application/rss+xml" href="/blogs/rss.xml" title="Blog AMC"/>

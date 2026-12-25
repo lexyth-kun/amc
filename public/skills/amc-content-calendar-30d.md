@@ -34,4 +34,4 @@ Pada hari ke-7, 14, 21 dan 28, bandingkan unggahan dengan format dan usia tayang
 
 Contoh tugas awal — “Rancang 30 hari untuk toko tanaman rumahan mulai 1 Maret. Saya bekerja sendiri selama empat jam seminggu dan punya 12 foto perawatan.”
 
-<!-- Koleksi AMC https://amc.web.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->
+<!-- Koleksi AMC https://almuthi.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->

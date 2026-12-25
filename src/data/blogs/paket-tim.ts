@@ -88,7 +88,7 @@ export const TEAM_POSTS: BlogPost[] = [
       {q:'Mengapa Gemini belum muncul di Docs?', a:'Periksa akun yang sedang masuk, jenis paket dan pengaturan organisasi. Sambil menunggu, kamu bisa memindahkan catatan yang boleh dibagikan ke Docs secara manual.'},
       {q:'Apa yang harus dicek sebelum menyimpan arsip 2 TB?', a:'Periksa ruang tersisa pada akun penerima, pemakaian bersama dan masa aksesnya. Pertahankan salinan cadangan di lokasi lain.'},
     ],
-    closingSummary: `Mulai dengan satu pertanyaan riset yang perlu kamu jawab minggu ini. Jika perlu akses tiga bulan, cek varian Invite ${geminiPrice} di amc.web.id/order atau tanyakan ketersediaan lewat Bot WA +62 819-764-2010.`,
+    closingSummary: `Mulai dengan satu pertanyaan riset yang perlu kamu jawab minggu ini. Jika perlu akses tiga bulan, cek varian Invite ${geminiPrice} di almuthi.id/order atau tanyakan ketersediaan lewat Bot WA +62 819-764-2010.`,
     relatedSlugs: [compare, skill, team],
   },
   {
@@ -153,7 +153,7 @@ export const TEAM_POSTS: BlogPost[] = [
       {q:'Haruskah usaha kecil membeli keduanya?',a:'Mulai dengan satu alat untuk tugas yang paling sering muncul. Tambahkan alat kedua jika ada pekerjaan penting yang masih sulit diselesaikan dan anggarannya masuk.'},
       {q:'Bolehkah memakai data pembeli asli untuk tes?',a:'Gunakan tabel contoh. Hapus nama, alamat, nomor telepon, nomor pesanan asli dan catatan pembayaran. Ikuti kebijakan pemrosesan data di tempat kerja.'},
     ],
-    closingSummary:'Simpan hasil uji dan hitung waktu revisi selama seminggu. Untuk memeriksa varian yang tersedia, buka amc.web.id/order atau hubungi Bot WA +62 819-764-2010.',
+    closingSummary:'Simpan hasil uji dan hitung waktu revisi selama seminggu. Untuk memeriksa varian yang tersedia, buka almuthi.id/order atau hubungi Bot WA +62 819-764-2010.',
     relatedSlugs:[gemini,skill,team],
   },
   {
@@ -217,7 +217,7 @@ export const TEAM_POSTS: BlogPost[] = [
       {q:'Kenapa hasilnya berbeda saat chat baru dibuka?',a:'Riwayat, lampiran dan instruksi yang tersedia bisa berbeda. Tempel kembali skill dan berikan contoh keluaran yang sudah disetujui.'},
       {q:'Bisa dipakai bersama admin lain?',a:'Simpan satu salinan yang boleh dibaca tim. Beri tanggal perubahan dan keluarkan nomor pribadi, data pelanggan serta catatan internal yang sensitif.'},
     ],
-    closingSummary:'Coba satu file untuk tugas yang berulang besok pagi. Koleksinya gratis tanpa pembelian. Jika perlu melihat pilihan akun AI, katalog tersedia di amc.web.id/order dan Bot WA +62 819-764-2010.',
+    closingSummary:'Coba satu file untuk tugas yang berulang besok pagi. Koleksinya gratis tanpa pembelian. Jika perlu melihat pilihan akun AI, katalog tersedia di almuthi.id/order dan Bot WA +62 819-764-2010.',
     relatedSlugs:[team,compare,gemini],
   },
   {
@@ -288,7 +288,7 @@ export const TEAM_POSTS: BlogPost[] = [
           'Di kalkulator, tekan “Konsultasi Paket via CS WhatsApp”. Periksa jumlah, varian dan subtotal di draf chat. Tambahkan nama organisasi, tanggal mulai dan kebutuhan dokumen. Jangan kirim sandi atau kode verifikasi. Setelah ada konfirmasi, cocokkan invoice dengan daftar yang disetujui tim.',
         ],
         bullets:['Catat satu penanggung jawab untuk tiap akses.', 'Simpan invoice dan tautan ketentuan garansi bersama RAB.', 'Beri pengingat sebelum jatuh tempo. Tinjau kembali siapa yang masih membutuhkan akses.'],
-        links:[calculator,{label:'Cek syarat akses dan garansi AMC',href:'https://snk.amc.web.id'}],
+        links:[calculator,{label:'Cek syarat akses dan garansi AMC',href:'https://snk.almuthi.id'}],
       },
     ],
     faqs:[
@@ -296,7 +296,7 @@ export const TEAM_POSTS: BlogPost[] = [
       {q:'Apakah harga di kalkulator sudah dipotong diskon reseller?',a:'Kalkulator menjumlahkan harga reguler tiap varian. Tanyakan persyaratan reseller secara terpisah jika tujuanmu menjual kembali.'},
       {q:'Bagaimana jika masa aktif tiap aplikasi berbeda?',a:'Buat kalender perpanjangan per layanan. Sebelum membayar, cocokkan tanggal mulai dan tanggal selesai dengan jadwal kerja masing-masing pengguna.'},
     ],
-    closingSummary:'Untuk satu invoice tim, gunakan ringkasan kalkulator dan lanjutkan ke CS. Untuk pesanan satuan, cek amc.web.id/order atau Bot WA +62 819-764-2010.',
+    closingSummary:'Untuk satu invoice tim, gunakan ringkasan kalkulator dan lanjutkan ke CS. Untuk pesanan satuan, cek almuthi.id/order atau Bot WA +62 819-764-2010.',
     relatedSlugs:[skill,compare,gemini],
   },
 ];

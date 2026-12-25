@@ -4,12 +4,16 @@ import {join} from 'node:path';
 import {JSDOM} from 'jsdom';
 import {createHash} from 'node:crypto';
 
-const site='https://amc.web.id';
+const site='https://almuthi.id';
 const group='https://chat.whatsapp.com/I9SnGv2ytfgEJFVUPP4hrf';
 const get=(path)=>readFileSync(join('dist',path),'utf8');
 const xml=(path)=>new JSDOM(get(path),{contentType:'application/xml'}).window.document;
-const pages=[...xml('sitemap.xml').querySelectorAll('loc')].map(loc=>loc.textContent);
-assert.equal(pages.length,124);
+const pages=[...xml('sitemap.xml').querySelectorAll('url > loc')].map(loc=>loc.textContent);
+for(const [,image] of get('sitemap.xml').matchAll(/<image:loc>([^<]+)/g))assert(image.startsWith(site+'/')&&existsSync(join('dist',new URL(image).pathname)),image);
+// Tanpa 404.html, Cloudflare Pages menjawab alamat salah dengan beranda berstatus 200.
+assert(get('404.html').includes('content="noindex"'));
+assert.equal(pages.length,125);
+assert(pages.includes(site+'/harga/'));
 assert.equal(new Set(pages).size,pages.length);
 assert(pages.includes(site+'/prompts/'));
 assert(pages.includes(site+'/paket-tim/'));
@@ -21,10 +25,11 @@ assert.equal(get('blogs/rss.xml').split(whatsapp).length-1,72);
 assert.equal(xml('blogs/rss.xml').querySelectorAll('item').length,72);
 const directory=JSON.parse(get('search.json'));
 const products=JSON.parse(readFileSync('src/data/products.json'));
-const active=products.filter(p=>p.plans.length);
+const active=products.filter(p=>p.plans.some(v=>!v.soldOut));
 assert.equal(active.length,directory.products.length);
 assert.equal(directory.posts.length,72);
 assert(directory.resources.some(item=>item.href==='/prompts/'));
+assert(!pages.some(url=>url.includes('404')));
 assert(directory.resources.some(item=>item.href==='/paket-tim/'));
 for(const file of ['llms.txt','llms-full.txt','blogs/rss.xml','search.json','sitemap.xml']){
   assert.doesNotMatch(get(file),retired);
@@ -42,7 +47,9 @@ for(const url of pages){
   assert(doc.title && doc.querySelector('meta[name=description]').content);
   assert.equal(doc.querySelector('link[rel=canonical]').href,url);
   assert.equal(doc.querySelector('meta[property="og:url"]').content,url);
-  assert.equal(doc.querySelector('meta[property="og:image"]').content,site+'/logo-amc.png');
+  const cover=new URL(doc.querySelector('meta[property="og:image"]').content);
+  assert.equal(cover.origin,site);
+  assert(existsSync(join('dist',cover.pathname)),path+' og:image');
   assert.equal(doc.querySelector('link[rel=icon]').href,site+'/logo-amc.webp');
   assert.equal(doc.querySelector('link[rel=apple-touch-icon]').href,site+'/logo-amc.png');
   const data=JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
@@ -124,7 +131,12 @@ for(const url of pages){
     const product=products.find(p=>p.slug===path.split('/')[2]);
     const schema=graph.find(item=>item['@type']==='Product');
     assert(schema);
-    assert.deepEqual((schema.offers||[]).map(item=>[item.sku,item.price]),product.plans.map(v=>[v.sku,v.price]));
+    assert.deepEqual((schema.offers||[]).map(item=>[item.sku,item.price,item.availability]),product.plans.map(v=>[v.sku,v.price,'https://schema.org/'+(v.soldOut?'OutOfStock':'InStock')]));
+    if(product.pillar!=='buzzer'){
+      const faq=graph.find(item=>item['@type']==='FAQPage');
+      const shown=[...doc.querySelectorAll('.guide details')].map(el=>[el.querySelector('summary').textContent.trim(),el.querySelector('p').textContent]);
+      assert.deepEqual(faq.mainEntity.map(q=>[q.name,q.acceptedAnswer.text]),shown,path+' FAQ harus sama dengan yang tampil');
+    }
   }
   const keys=[...doc.querySelectorAll('[id]')].map(el=>el.id);
   assert.equal(new Set(keys).size,keys.length,'ID ganda '+path);

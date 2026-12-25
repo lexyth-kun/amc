@@ -1,7 +1,7 @@
 import {test,expect,type Page} from '@playwright/test';
 import catalog from '../../src/data/products.json' with {type:'json'};
 
-const active=catalog.filter(p=>p.plans.length);
+const active=catalog.filter(p=>p.plans.some((v:{soldOut?:boolean})=>!v.soldOut));
 
 const stage='#cinematic-pin-stage';
 const gate='#next-page-gate';

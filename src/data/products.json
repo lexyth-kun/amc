@@ -54,6 +54,16 @@
         "price": 120000,
         "note": "",
         "instant": false
+      },
+      {
+        "sku": "AMC-0260",
+        "service": "Claude",
+        "label": "Claude Pro · 7 Hari",
+        "regular": 60000,
+        "price": 60000,
+        "note": "Full garansi 7 hari",
+        "instant": true,
+        "soldOut": true
       }
     ]
   },
@@ -67,13 +77,23 @@
     "pillar": "apps",
     "plans": [
       {
+        "sku": "AMC-0261",
+        "service": "Gemini AI Ultra",
+        "label": "1 Bulan Invite · Full Garansi (Email Kamu)",
+        "regular": 200000,
+        "price": 200000,
+        "note": "Full Garansi · Via Invite ke email Google kamu",
+        "instant": true
+      },
+      {
         "sku": "AMC-0018",
         "service": "Gemini AI Pro",
         "label": "3 Bulan Invite · Full Garansi (Email Kamu)",
         "regular": 35000,
         "price": 35000,
         "note": "",
-        "instant": false
+        "instant": false,
+        "soldOut": true
       },
       {
         "sku": "AMC-0258",
@@ -82,7 +102,8 @@
         "regular": 60000,
         "price": 60000,
         "note": "No Garansi · Via Invite ke email Google kamu",
-        "instant": false
+        "instant": false,
+        "soldOut": true
       },
       {
         "sku": "AMC-0019",
@@ -91,7 +112,8 @@
         "regular": 75000,
         "price": 75000,
         "note": "",
-        "instant": false
+        "instant": false,
+        "soldOut": true
       }
     ]
   },
@@ -103,7 +125,28 @@
     "service": "Grok AI",
     "inline": false,
     "pillar": "apps",
-    "plans": []
+    "plans": [
+      {
+        "sku": "AMC-0021",
+        "service": "Grok AI",
+        "label": "1 Bulan · Full Garansi",
+        "regular": 75000,
+        "price": 75000,
+        "note": "",
+        "instant": false,
+        "soldOut": true
+      },
+      {
+        "sku": "AMC-0022",
+        "service": "Grok AI",
+        "label": "3 Bulan · Full Garansi",
+        "regular": 175000,
+        "price": 175000,
+        "note": "",
+        "instant": false,
+        "soldOut": true
+      }
+    ]
   },
   {
     "slug": "discord",
@@ -113,17 +156,7 @@
     "service": "Discord Nitro",
     "inline": false,
     "pillar": "apps",
-    "plans": [
-      {
-        "sku": "AMC-0041",
-        "service": "Discord Nitro",
-        "label": "1 Bulan (Code Redeem)",
-        "regular": 20000,
-        "price": 20000,
-        "note": "",
-        "instant": false
-      }
-    ]
+    "plans": []
   },
   {
     "slug": "zoom",
@@ -389,11 +422,12 @@
       {
         "sku": "AMC-0005",
         "service": "Alight Motion",
-        "label": "1 Tahun",
+        "label": "1 Tahun · 1 Akun",
         "regular": 10000,
         "price": 10000,
         "note": "",
-        "instant": false
+        "instant": false,
+        "soldOut": true
       }
     ]
   },
@@ -703,7 +737,7 @@
       {
         "sku": "AMC-0053",
         "service": "VPN Express",
-        "label": "1 Bulan",
+        "label": "1 Bulan · 1 Akun",
         "regular": 25000,
         "price": 25000,
         "note": "",
@@ -796,8 +830,8 @@
       },
       {
         "sku": "AMC-0182",
-        "service": "Instagram Likes",
-        "label": "#176 · 1.000 Likes (Garansi 30 Hari)",
+        "service": "Instagram Likes (Old Accounts · Non Drop)",
+        "label": "#176 · 1.000 Likes (Garansi 30 Hari ♻️)",
         "regular": 10000,
         "price": 10000,
         "note": "",
@@ -868,8 +902,8 @@
       },
       {
         "sku": "AMC-0172",
-        "service": "Instagram Followers",
-        "label": "#1766 · 500 Followers (Garansi 30 Hari)",
+        "service": "Instagram Followers (Old Accounts)",
+        "label": "#1766 · 500 Followers (Garansi 30 Hari ♻️)",
         "regular": 20000,
         "price": 20000,
         "note": "",
@@ -877,8 +911,8 @@
       },
       {
         "sku": "AMC-0183",
-        "service": "Instagram Likes",
-        "label": "#176 · 2.000 Likes (Garansi 30 Hari)",
+        "service": "Instagram Likes (Old Accounts · Non Drop)",
+        "label": "#176 · 2.000 Likes (Garansi 30 Hari ♻️)",
         "regular": 20000,
         "price": 20000,
         "note": "",
@@ -949,8 +983,8 @@
       },
       {
         "sku": "AMC-0170",
-        "service": "Instagram Followers",
-        "label": "#1766 · 1.000 Followers (Garansi 30 Hari)",
+        "service": "Instagram Followers (Old Accounts)",
+        "label": "#1766 · 1.000 Followers (Garansi 30 Hari ♻️)",
         "regular": 40000,
         "price": 40000,
         "note": "",
@@ -985,8 +1019,8 @@
       },
       {
         "sku": "AMC-0184",
-        "service": "Instagram Likes",
-        "label": "#176 · 5.000 Likes (Garansi 30 Hari)",
+        "service": "Instagram Likes (Old Accounts · Non Drop)",
+        "label": "#176 · 5.000 Likes (Garansi 30 Hari ♻️)",
         "regular": 50000,
         "price": 50000,
         "note": "",
@@ -1012,8 +1046,8 @@
       },
       {
         "sku": "AMC-0171",
-        "service": "Instagram Followers",
-        "label": "#1766 · 2.000 Followers (Garansi 30 Hari)",
+        "service": "Instagram Followers (Old Accounts)",
+        "label": "#1766 · 2.000 Followers (Garansi 30 Hari ♻️)",
         "regular": 80000,
         "price": 80000,
         "note": "",
@@ -1032,8 +1066,8 @@
     "plans": [
       {
         "sku": "AMC-0150",
-        "service": "TikTok Likes",
-        "label": "#70 · 1.000 Likes (Garansi 30 Hari)",
+        "service": "TikTok Likes (Hidden Profile Support)",
+        "label": "#70 · 1.000 Likes (Garansi 30 Hari ♻️)",
         "regular": 1000,
         "price": 1000,
         "note": "",
@@ -1041,8 +1075,8 @@
       },
       {
         "sku": "AMC-0151",
-        "service": "TikTok Likes",
-        "label": "#70 · 2.000 Likes (Garansi 30 Hari)",
+        "service": "TikTok Likes (Hidden Profile Support)",
+        "label": "#70 · 2.000 Likes (Garansi 30 Hari ♻️)",
         "regular": 2000,
         "price": 2000,
         "note": "",
@@ -1050,8 +1084,8 @@
       },
       {
         "sku": "AMC-0152",
-        "service": "TikTok Likes",
-        "label": "#70 · 5.000 Likes (Garansi 30 Hari)",
+        "service": "TikTok Likes (Hidden Profile Support)",
+        "label": "#70 · 5.000 Likes (Garansi 30 Hari ♻️)",
         "regular": 5000,
         "price": 5000,
         "note": "",
@@ -1167,8 +1201,8 @@
       },
       {
         "sku": "AMC-0141",
-        "service": "TikTok Followers",
-        "label": "#4867 · 500 Followers (Garansi 30 Hari)",
+        "service": "TikTok Followers (HQ Accounts)",
+        "label": "#4867 · 500 Followers (Garansi 30 Hari ♻️)",
         "regular": 20000,
         "price": 20000,
         "note": "",
@@ -1230,8 +1264,8 @@
       },
       {
         "sku": "AMC-0139",
-        "service": "TikTok Followers",
-        "label": "#4867 · 1.000 Followers (Garansi 30 Hari)",
+        "service": "TikTok Followers (HQ Accounts)",
+        "label": "#4867 · 1.000 Followers (Garansi 30 Hari ♻️)",
         "regular": 40000,
         "price": 40000,
         "note": "",
@@ -1293,8 +1327,8 @@
       },
       {
         "sku": "AMC-0140",
-        "service": "TikTok Followers",
-        "label": "#4867 · 2.000 Followers (Garansi 30 Hari)",
+        "service": "TikTok Followers (HQ Accounts)",
+        "label": "#4867 · 2.000 Followers (Garansi 30 Hari ♻️)",
         "regular": 80000,
         "price": 80000,
         "note": "",
@@ -1331,8 +1365,8 @@
     "plans": [
       {
         "sku": "AMC-0198",
-        "service": "Facebook Followers & Member Grup",
-        "label": "500 Followers / Page Likes (Garansi 30 Hari)",
+        "service": "Facebook Followers / Page Likes",
+        "label": "500 Followers / Page Likes (Garansi 30 Hari ♻️)",
         "regular": 5000,
         "price": 5000,
         "note": "",
@@ -1340,8 +1374,8 @@
       },
       {
         "sku": "AMC-0208",
-        "service": "Facebook Likes, Reaksi & Views",
-        "label": "500 Likes Postingan (Garansi 30 Hari)",
+        "service": "Facebook Post / Photo Likes",
+        "label": "500 Likes Postingan (Garansi 30 Hari ♻️)",
         "regular": 6000,
         "price": 6000,
         "note": "",
@@ -1376,8 +1410,8 @@
       },
       {
         "sku": "AMC-0196",
-        "service": "Facebook Followers & Member Grup",
-        "label": "1.000 Followers / Page Likes (Garansi 30 Hari)",
+        "service": "Facebook Followers / Page Likes",
+        "label": "1.000 Followers / Page Likes (Garansi 30 Hari ♻️)",
         "regular": 10000,
         "price": 10000,
         "note": "",
@@ -1394,8 +1428,8 @@
       },
       {
         "sku": "AMC-0206",
-        "service": "Facebook Likes, Reaksi & Views",
-        "label": "1.000 Likes Postingan (Garansi 30 Hari)",
+        "service": "Facebook Post / Photo Likes",
+        "label": "1.000 Likes Postingan (Garansi 30 Hari ♻️)",
         "regular": 12000,
         "price": 12000,
         "note": "",
@@ -1439,8 +1473,8 @@
       },
       {
         "sku": "AMC-0197",
-        "service": "Facebook Followers & Member Grup",
-        "label": "2.000 Followers / Page Likes (Garansi 30 Hari)",
+        "service": "Facebook Followers / Page Likes",
+        "label": "2.000 Followers / Page Likes (Garansi 30 Hari ♻️)",
         "regular": 20000,
         "price": 20000,
         "note": "",
@@ -1448,8 +1482,8 @@
       },
       {
         "sku": "AMC-0207",
-        "service": "Facebook Likes, Reaksi & Views",
-        "label": "2.000 Likes Postingan (Garansi 30 Hari)",
+        "service": "Facebook Post / Photo Likes",
+        "label": "2.000 Likes Postingan (Garansi 30 Hari ♻️)",
         "regular": 24000,
         "price": 24000,
         "note": "",
@@ -1484,8 +1518,8 @@
       },
       {
         "sku": "AMC-0199",
-        "service": "Facebook Followers & Member Grup",
-        "label": "5.000 Followers / Page Likes (Garansi 30 Hari)",
+        "service": "Facebook Followers / Page Likes",
+        "label": "5.000 Followers / Page Likes (Garansi 30 Hari ♻️)",
         "regular": 50000,
         "price": 50000,
         "note": "",
@@ -1493,8 +1527,8 @@
       },
       {
         "sku": "AMC-0209",
-        "service": "Facebook Likes, Reaksi & Views",
-        "label": "5.000 Likes Postingan (Garansi 30 Hari)",
+        "service": "Facebook Post / Photo Likes",
+        "label": "5.000 Likes Postingan (Garansi 30 Hari ♻️)",
         "regular": 60000,
         "price": 60000,
         "note": "",
@@ -2360,7 +2394,7 @@
       {
         "sku": "AMC-0055",
         "service": "VPN Hide My Ass",
-        "label": "1 Bulan",
+        "label": "1 Bulan · 1 Akun",
         "regular": 25000,
         "price": 25000,
         "note": "",
@@ -2381,8 +2415,8 @@
         "sku": "AMC-0066",
         "service": "Panda VPN",
         "label": "Panda VPN 1 Bulan",
-        "regular": 25000,
-        "price": 25000,
+        "regular": 20000,
+        "price": 20000,
         "note": "",
         "instant": false
       }
@@ -2408,8 +2442,8 @@
       },
       {
         "sku": "AMC-0216",
-        "service": "YouTube Subscribers",
-        "label": "100 Subscribers (Garansi 30 Hari)",
+        "service": "YouTube Subscribers (Non Drop)",
+        "label": "100 Subscribers (Garansi 30 Hari ♻️)",
         "regular": 14500,
         "price": 14500,
         "note": "",
@@ -2444,8 +2478,8 @@
       },
       {
         "sku": "AMC-0227",
-        "service": "YouTube Views & Likes",
-        "label": "1.000 Views Video (Garansi 30 Hari)",
+        "service": "YouTube Views & Likes (High Retention)",
+        "label": "1.000 Views Video (Garansi 30 Hari ♻️)",
         "regular": 30000,
         "price": 30000,
         "note": "",
@@ -2462,8 +2496,8 @@
       },
       {
         "sku": "AMC-0218",
-        "service": "YouTube Subscribers",
-        "label": "250 Subscribers (Garansi 30 Hari)",
+        "service": "YouTube Subscribers (Non Drop)",
+        "label": "250 Subscribers (Garansi 30 Hari ♻️)",
         "regular": 36250,
         "price": 36250,
         "note": "",
@@ -2507,8 +2541,8 @@
       },
       {
         "sku": "AMC-0228",
-        "service": "YouTube Views & Likes",
-        "label": "2.000 Views Video (Garansi 30 Hari)",
+        "service": "YouTube Views & Likes (High Retention)",
+        "label": "2.000 Views Video (Garansi 30 Hari ♻️)",
         "regular": 60000,
         "price": 60000,
         "note": "",
@@ -2516,8 +2550,8 @@
       },
       {
         "sku": "AMC-0219",
-        "service": "YouTube Subscribers",
-        "label": "500 Subscribers (Garansi 30 Hari)",
+        "service": "YouTube Subscribers (Non Drop)",
+        "label": "500 Subscribers (Garansi 30 Hari ♻️)",
         "regular": 75000,
         "price": 75000,
         "note": "",
@@ -2561,8 +2595,8 @@
       },
       {
         "sku": "AMC-0217",
-        "service": "YouTube Subscribers",
-        "label": "1.000 Subscribers (Garansi 30 Hari)",
+        "service": "YouTube Subscribers (Non Drop)",
+        "label": "1.000 Subscribers (Garansi 30 Hari ♻️)",
         "regular": 145000,
         "price": 145000,
         "note": "",
@@ -2570,8 +2604,8 @@
       },
       {
         "sku": "AMC-0229",
-        "service": "YouTube Views & Likes",
-        "label": "5.000 Views Video (Garansi 30 Hari)",
+        "service": "YouTube Views & Likes (High Retention)",
+        "label": "5.000 Views Video (Garansi 30 Hari ♻️)",
         "regular": 150000,
         "price": 150000,
         "note": "",

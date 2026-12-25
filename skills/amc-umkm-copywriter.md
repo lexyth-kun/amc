@@ -36,4 +36,4 @@ Pisahkan fakta siap tayang, klaim yang perlu bukti, dan catatan internal. Gunaka
 
 Jangan menerbitkan atau mengirim hasil ke pelanggan. Biarkan pemilik menyetujui naskah.
 
-<!-- Koleksi AMC https://amc.web.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->
+<!-- Koleksi AMC https://almuthi.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->

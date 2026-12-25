@@ -4,7 +4,7 @@ import Base from '@/layouts/BaseLayout.astro';
 import Icon from '@/components/Icon.astro';
 import {categories, prompts, skills} from '@/data/prompts';
 import {bot, botWA, channel, publicGroup, site, faqSchema} from '@/data/site';
-import {active, detail} from '@/data/catalog';
+import {active, detail, type Plan} from '@/data/catalog';
 import {formatRupiah as rp} from '@/utils/format';
 import '@/styles/prompts.css';
 
@@ -12,13 +12,15 @@ const library = [
   ...prompts.map(item=>({...item, href:''})),
   ...skills.map(item=>({...item, text:readFileSync('public'+item.href,'utf8')})),
 ];
+// Gemini Pro kembali tampil sendiri begitu stoknya terisi dan katalog disegarkan.
+const geminiPro = active.flatMap(p=>p.plans as Plan[]).find(v=>v.sku==='AMC-0018');
 const packages = [
-  ['AMC-0018','Gemini AI Pro'], ['AMC-0015','ChatGPT Plus'],
+  geminiPro && !geminiPro.soldOut ? ['AMC-0018','Gemini AI Pro'] : ['AMC-0261','Gemini AI Ultra'], ['AMC-0015','ChatGPT Plus'],
   ['AMC-0060','Claude Pro'], ['AMC-0011','Canva Pro'], ['AMC-0007','CapCut Pro'],
 ].flatMap(([sku,name])=>{
   const product = active.find(p=>p.plans.some(plan=>plan.sku===sku));
   const plan = product?.plans.find(plan=>plan.sku===sku);
-  if(!product || !plan) return [];
+  if(!product || !plan || (plan as Plan).soldOut) return [];
   const duration = plan.label.match(/\d+ (Bulan|Hari|Tahun)/i)?.[0];
   const variant = plan.label.match(/Sharing|Invite|Team|Head/i)?.[0];
   return [{sku, name, logo:product.logo, href:detail(product), price:rp(plan.regular),

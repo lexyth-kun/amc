@@ -32,4 +32,4 @@ P0 memblokir tujuan utama, P1 menimbulkan kesalahan atau kesulitan berulang, P2 
 
 Contoh tugas awal — “Audit halaman ini dari klik bio Instagram sampai memilih paket. Utamakan pembeli baru dengan ponsel 360 piksel.”
 
-<!-- Koleksi AMC https://amc.web.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->
+<!-- Koleksi AMC https://almuthi.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->

@@ -6,7 +6,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Cara Beli Netflix Premium 4K UHD Murah di Indonesia: Anti On-Hold, Profil Sendiri & Garansi',
     metaTitle: 'Cara Beli Netflix Premium 4K Anti On-Hold 2026 | AMC',
     metaDescription:
-      'Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp35rb Sharing hingga Private di amc.web.id/order.',
+      'Cara beli Netflix Premium 4K UHD dan Dolby Atmos murah di Indonesia tanpa kartu kredit. Mulai Rp35rb Sharing hingga Private di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Netflix Premium 4K murah anti on-hold',
@@ -24,7 +24,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Kesal beli akun Netflix murah tapi baru 3 hari langsung on-hold atau kena limit layar? Ini panduan memilih Netflix 4K UHD anti on-hold dengan profil sendiri.',
     quickAnswer:
-      'Netflix Premium tersedia dalam paket Sharing Rp35.000 atau Private Rp50.000 untuk satu bulan. Pilih paket di amc.web.id/order atau Bot WhatsApp AMC. Periksa profil dan batas perangkat sebelum membayar.',
+      'Netflix Premium tersedia dalam paket Sharing Rp35.000 atau Private Rp50.000 untuk satu bulan. Pilih paket di almuthi.id/order atau Bot WhatsApp AMC. Periksa profil dan batas perangkat sebelum membayar.',
     quickFacts: [
       { label: 'Kualitas Gambar & Suara', value: '4K Ultra HD, HDR, Dolby Vision & Atmos' },
       { label: 'Pilihan Paket', value: 'Sharing HP, Private Profil (HP & TV) & Full' },
@@ -75,14 +75,14 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'cara-order-netflix-qris',
         heading: 'Cara Beli Netflix 4K via QRIS di AMC dalam Hitungan Menit',
         paragraphs: [
-          'Buka amc.web.id/order lalu pilih Netflix Premium, atau ketik "netflix" di Bot WA AMC. Setelah membayar dengan QRIS, detail akun beserta nama profil dan PIN langsung dikirim otomatis. Simpan nomor invoice agar klaim garansi 24 jam selalu siap kapan pun kamu butuh bantuan.',
+          'Buka almuthi.id/order lalu pilih Netflix Premium, atau ketik "netflix" di Bot WA AMC. Setelah membayar dengan QRIS, detail akun beserta nama profil dan PIN langsung dikirim otomatis. Simpan nomor invoice agar klaim garansi 24 jam selalu siap kapan pun kamu butuh bantuan.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Apakah Netflix dari AMC bisa ditonton di Smart TV dan Apple TV?',
-        a: 'Bisa! Pastikan kamu memilih varian yang mendukung Smart TV (seperti paket Private HP & TV atau Premium Penuh) saat checkout di amc.web.id/order.',
+        a: 'Bisa! Pastikan kamu memilih varian yang mendukung Smart TV (seperti paket Private HP & TV atau Premium Penuh) saat checkout di almuthi.id/order.',
       },
       {
         q: 'Apakah film Netflix bisa diunduh untuk ditonton offline saat perjalanan?',
@@ -94,7 +94,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Nikmati maraton film dan serial 4K UHD tanpa iklan, anti on-hold, dan bergaransi penuh tanpa kartu kredit. Pesan Netflix Premium sekarang di website amc.web.id/order atau Bot WhatsApp AMC.',
+      'Nikmati maraton film dan serial 4K UHD tanpa iklan, anti on-hold, dan bergaransi penuh tanpa kartu kredit. Pesan Netflix Premium sekarang di website almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'perbedaan-netflix-sharing-vs-private-hp-tv',
       'rekomendasi-aplikasi-streaming-film-murah-indonesia-2026',
@@ -106,7 +106,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Perbedaan Netflix Sharing vs Private (HP & Smart TV): Aturan Household, Harga & Tips Aman',
     metaTitle: 'Netflix Sharing vs Private (HP & TV) 2026 | AMC',
     metaDescription:
-      'Pahami perbedaan Netflix Sharing vs Private untuk HP dan Smart TV, aturan Household 2026, serta tips pilih paket paling awet di amc.web.id/order.',
+      'Pahami perbedaan Netflix Sharing vs Private untuk HP dan Smart TV, aturan Household 2026, serta tips pilih paket paling awet di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'perbedaan Netflix Sharing vs Private HP TV',
@@ -124,7 +124,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Jangan salah pilih paket Netflix untuk Smart TV! Ketahui bedanya Sharing vs Private serta aturan verifikasi Household agar maraton film tetap mulus.',
     quickAnswer:
-      'Netflix Sharing (mulai Rp35.000/bulan) lebih hemat dan diutamakan untuk perangkat mobile (HP/tablet) karena penggunaan bersama, sedangkan Netflix Private (mulai Rp50.000 untuk profil privat hingga paket penuh) menawarkan kebebasan lebih stabil untuk HP, laptop, dan Smart TV dengan risiko tabrakan layar minimal. Cek stok live keduanya di amc.web.id/order atau Bot WA AMC.',
+      'Netflix Sharing (mulai Rp35.000/bulan) lebih hemat dan diutamakan untuk perangkat mobile (HP/tablet) karena penggunaan bersama, sedangkan Netflix Private (mulai Rp50.000 untuk profil privat hingga paket penuh) menawarkan kebebasan lebih stabil untuk HP, laptop, dan Smart TV dengan risiko tabrakan layar minimal. Cek stok live keduanya di almuthi.id/order atau Bot WA AMC.',
     quickFacts: [
       { label: 'Netflix Sharing', value: 'Paling ekonomis, ideal untuk 1 perangkat HP' },
       { label: 'Netflix Private', value: 'Bebas tabrakan layar, mendukung HP & Smart TV' },
@@ -183,7 +183,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     faqs: [
       {
         q: 'Apakah saya bisa menonton di Smart TV jika membeli paket Android Only?',
-        a: 'Tidak disarankan. Paket khusus Android dioptimalkan untuk perangkat mobile. Untuk Smart TV, pilih paket Private HP & TV di amc.web.id/order.',
+        a: 'Tidak disarankan. Paket khusus Android dioptimalkan untuk perangkat mobile. Untuk Smart TV, pilih paket Private HP & TV di almuthi.id/order.',
       },
       {
         q: 'Apakah profil saya punya PIN sendiri agar riwayat tidak tercampur?',
@@ -191,11 +191,11 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara order cepat paket Netflix Private?',
-        a: 'Buka amc.web.id/order atau ketik "netflix" di Bot WA AMC lalu pilih varian Private HP & TV.',
+        a: 'Buka almuthi.id/order atau ketik "netflix" di Bot WA AMC lalu pilih varian Private HP & TV.',
       },
     ],
     closingSummary:
-      'Pilih paket Netflix yang paling cocok dengan perangkat tontonmu agar bebas gangguan dan selalu 4K jernih. Order bergaransi penuh sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Pilih paket Netflix yang paling cocok dengan perangkat tontonmu agar bebas gangguan dan selalu 4K jernih. Order bergaransi penuh sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-netflix-premium-4k-murah-anti-on-hold',
       'panduan-garansi-akun-premium-sharing-vs-private-amc',
@@ -207,7 +207,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Cara Beli YouTube Premium Murah Rp20.000/Bulan: Bebas Iklan, Background Play & YT Music',
     metaTitle: 'Cara Beli YouTube Premium Rp20rb + YT Music | AMC',
     metaDescription:
-      'Nonton YouTube tanpa iklan, putar layar mati, kualitas 1080p Enhanced Bitrate, dan gratis YouTube Music cuma Rp20.000/30 hari di amc.web.id/order.',
+      'Nonton YouTube tanpa iklan, putar layar mati, kualitas 1080p Enhanced Bitrate, dan gratis YouTube Music cuma Rp20.000/30 hari di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli YouTube Premium murah 15 ribu',
@@ -225,7 +225,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Hanya Rp20.000 untuk 30 hari penuh! Hilangkan semua iklan YouTube di HP, Laptop, dan Smart TV sekaligus nikmati YouTube Music Premium.',
     quickAnswer:
-      'YouTube Premium tersedia mulai Rp20.000 per 30 hari dengan Garansi Backfree. Paket Garansi Full tersedia untuk 30 hari Rp25.000 dan 6 bulan Rp140.000. Pilih varian di amc.web.id/order atau Bot WhatsApp AMC.',
+      'YouTube Premium tersedia mulai Rp20.000 per 30 hari dengan Garansi Backfree. Paket Garansi Full tersedia untuk 30 hari Rp25.000 dan 6 bulan Rp140.000. Pilih varian di almuthi.id/order atau Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Harga di AMC', value: 'Mulai Rp20.000 / 30 Hari' },
       { label: 'Bonus Termasuk', value: 'Akses Penuh YouTube Music Premium' },
@@ -267,7 +267,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'cara-beli-youtube-premium',
         heading: 'Cara Beli YouTube Premium Tanpa Auto-Debet via QRIS',
         paragraphs: [
-          'Buka amc.web.id/order lalu klik YouTube Premium, atau kirim pesan "youtube" ke Bot WA AMC. Bayar dengan QRIS dan nikmati pengalaman menonton bersih tanpa iklan dalam hitungan menit.',
+          'Buka almuthi.id/order lalu klik YouTube Premium, atau kirim pesan "youtube" ke Bot WA AMC. Bayar dengan QRIS dan nikmati pengalaman menonton bersih tanpa iklan dalam hitungan menit.',
         ],
       },
     ],
@@ -286,7 +286,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Ucapkan selamat tinggal pada iklan YouTube yang mengganggu dan nikmati bonus YouTube Music mulai Rp20.000 per bulan. Pesan sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Ucapkan selamat tinggal pada iklan YouTube yang mengganggu dan nikmati bonus YouTube Music mulai Rp20.000 per bulan. Pesan sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'spotify-premium-vs-apple-music-vs-youtube-music-2026',
       'cara-beli-spotify-premium-murah-lossless-tanpa-iklan',
@@ -316,7 +316,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Spotify 2026 kini membawa audio jernih Spotify Lossless FLAC 24-bit! Dapatkan langganan resmi tanpa iklan dan unduh offline mulai Rp25.000 lewat QRIS.',
     quickAnswer:
-      'Spotify Premium resmi di Al Muthi Creative tersedia mulai Rp25.000 (1 bulan) dan Rp40.000 (2 bulan) dengan pembayaran QRIS melalui amc.web.id/order atau Bot WhatsApp AMC. Kamu langsung menikmati bebas iklan, skip lagu tanpa batas, unduh offline, serta pembaruan Spotify Lossless FLAC 24-bit/44.1kHz.',
+      'Spotify Premium resmi di Al Muthi Creative tersedia mulai Rp25.000 (1 bulan) dan Rp40.000 (2 bulan) dengan pembayaran QRIS melalui almuthi.id/order atau Bot WhatsApp AMC. Kamu langsung menikmati bebas iklan, skip lagu tanpa batas, unduh offline, serta pembaruan Spotify Lossless FLAC 24-bit/44.1kHz.',
     quickFacts: [
       { label: 'Kualitas Audio 2026', value: 'Hingga Spotify Lossless FLAC 24-bit/44.1kHz' },
       { label: 'Harga di AMC', value: 'Rp25.000 (1 Bulan)' },
@@ -357,7 +357,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'cara-beli-spotify-amc',
         heading: 'Cara Beli Spotify Premium via QRIS di Al Muthi Creative',
         paragraphs: [
-          'Kunjungi amc.web.id/order atau kirim kata "spotify" ke Bot WhatsApp AMC. Pilih durasi 1 bulan atau 2 bulan, selesaikan pembayaran QRIS, dan nikmati playlist-mu tanpa jeda iklan.',
+          'Kunjungi almuthi.id/order atau kirim kata "spotify" ke Bot WhatsApp AMC. Pilih durasi 1 bulan atau 2 bulan, selesaikan pembayaran QRIS, dan nikmati playlist-mu tanpa jeda iklan.',
         ],
       },
     ],
@@ -376,7 +376,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Dengarkan jutaan lagu favorit dengan kualitas jernih hingga Lossless FLAC tanpa iklan dan bisa offline kapan saja. Order Spotify Premium sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Dengarkan jutaan lagu favorit dengan kualitas jernih hingga Lossless FLAC tanpa iklan dan bisa offline kapan saja. Order Spotify Premium sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'spotify-premium-vs-apple-music-vs-youtube-music-2026',
       'cara-beli-apple-music-murah-dolby-atmos-lossless',
@@ -388,7 +388,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Spotify Premium vs Apple Music vs YouTube Music 2026: Perbandingan Audio & Harga di Indonesia',
     metaTitle: 'Spotify vs Apple Music vs YouTube Music 2026 | AMC',
     metaDescription:
-      'Bandingkan Spotify Lossless, Apple Music Dolby Atmos, dan YouTube Music dari kualitas suara, algoritma, serta harga hemat QRIS di amc.web.id/order.',
+      'Bandingkan Spotify Lossless, Apple Music Dolby Atmos, dan YouTube Music dari kualitas suara, algoritma, serta harga hemat QRIS di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'Spotify Premium vs Apple Music vs YouTube Music 2026',
@@ -406,12 +406,12 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Tiga raksasa streaming musik kini sama-sama kuat. Simak perbandingan kualitas audio, rekomendasi playlist, katalog lagu lokal, dan harga hematnya di Indonesia.',
     quickAnswer:
-      'Pilih Spotify Premium (mulai Rp25rb di AMC) jika mengutamakan algoritma rekomendasi playlist, podcast, dan Spotify Lossless FLAC; pilih Apple Music (Rp25rb di AMC) untuk Spatial Audio Dolby Atmos & Hi-Res Lossless di perangkat Apple/Android; atau pilih YouTube Premium (mulai Rp20rb/30 hari di AMC) untuk paket paling untung karena langsung mendapat YouTube Music + YouTube video bebas iklan. Ketiganya tersedia di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Pilih Spotify Premium (mulai Rp25rb di AMC) jika mengutamakan algoritma rekomendasi playlist, podcast, dan Spotify Lossless FLAC; pilih Apple Music (Rp25rb di AMC) untuk Spatial Audio Dolby Atmos & Hi-Res Lossless di perangkat Apple/Android; atau pilih YouTube Premium (mulai Rp20rb/30 hari di AMC) untuk paket paling untung karena langsung mendapat YouTube Music + YouTube video bebas iklan. Ketiganya tersedia di almuthi.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Juara Algoritma & Sosial', value: 'Spotify Premium (Lossless FLAC 24-bit)' },
       { label: 'Juara Spatial Audio', value: 'Apple Music (Dolby Atmos & Hi-Res Lossless)' },
       { label: 'Juara Paket Bundling', value: 'YouTube Premium (Video + YT Music Rp20rb)' },
-      { label: 'Semua Tersedia di', value: 'amc.web.id/order & Bot WA AMC' },
+      { label: 'Semua Tersedia di', value: 'almuthi.id/order & Bot WA AMC' },
     ],
     publishedAt: '2026-12-08T08:00:00+07:00',
     updatedAt: '2026-12-08T08:00:00+07:00',
@@ -451,7 +451,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'beli-hemat-di-amc',
         heading: 'Bisa Coba Ketiganya dengan Harga Terjangkau di AMC',
         paragraphs: [
-          'Karena harga di Al Muthi Creative mulai Rp20.000 sampai Rp25.000 tanpa tagihan kartu kredit, kamu bahkan bisa mencoba Apple Music atau Spotify sebulan dulu lewat amc.web.id/order atau Bot WA AMC sebelum memutuskan langganan utamamu.',
+          'Karena harga di Al Muthi Creative mulai Rp20.000 sampai Rp25.000 tanpa tagihan kartu kredit, kamu bahkan bisa mencoba Apple Music atau Spotify sebulan dulu lewat almuthi.id/order atau Bot WA AMC sebelum memutuskan langganan utamamu.',
         ],
       },
     ],
@@ -470,7 +470,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Temukan pengalaman mendengar musik paling cocok untuk telinga dan budget-mu hari ini. Pesan Spotify Premium, Apple Music, atau YouTube Premium bergaransi di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Temukan pengalaman mendengar musik paling cocok untuk telinga dan budget-mu hari ini. Pesan Spotify Premium, Apple Music, atau YouTube Premium bergaransi di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-spotify-premium-murah-lossless-tanpa-iklan',
       'cara-beli-apple-music-murah-dolby-atmos-lossless',
@@ -482,7 +482,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Cara Beli Apple Music Murah di Indonesia: Lossless Audio & Spatial Audio Dolby Atmos',
     metaTitle: 'Cara Beli Apple Music Rp25rb Dolby Atmos 2026 | AMC',
     metaDescription:
-      'Nikmati 100 juta lagu bebas iklan, Hi-Res Lossless, dan Spatial Audio Dolby Atmos di Apple Music cuma Rp25.000 bayar QRIS di amc.web.id/order.',
+      'Nikmati 100 juta lagu bebas iklan, Hi-Res Lossless, dan Spatial Audio Dolby Atmos di Apple Music cuma Rp25.000 bayar QRIS di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Apple Music murah Indonesia',
@@ -500,7 +500,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Rasakan sensasi Spatial Audio Dolby Atmos, kualitas studio Lossless, dan fitur karaoke Apple Music Sing hanya Rp25.000 tanpa kartu kredit lewat QRIS.',
     quickAnswer:
-      'Apple Music dapat dibeli secara praktis di Al Muthi Creative hanya Rp25.000 melalui amc.web.id/order atau Bot WhatsApp AMC menggunakan pembayaran QRIS. Kamu langsung membuka lebih dari 100 juta lagu bebas iklan, kualitas Hi-Res Lossless, Spatial Audio dengan Dolby Atmos, serta lirik real-time dengan garansi penuh.',
+      'Apple Music dapat dibeli secara praktis di Al Muthi Creative hanya Rp25.000 melalui almuthi.id/order atau Bot WhatsApp AMC menggunakan pembayaran QRIS. Kamu langsung membuka lebih dari 100 juta lagu bebas iklan, kualitas Hi-Res Lossless, Spatial Audio dengan Dolby Atmos, serta lirik real-time dengan garansi penuh.',
     quickFacts: [
       { label: 'Harga di AMC', value: 'Rp25.000 (Head 1 Akun, Full Garansi)' },
       { label: 'Kualitas Audio', value: 'Lossless & Spatial Audio Dolby Atmos' },
@@ -534,7 +534,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'cara-beli-apple-music-qris',
         heading: 'Cara Beli Apple Music Tanpa Kartu Kredit Lewat QRIS AMC',
         paragraphs: [
-          'Banyak pengguna iPhone kesulitan berlangganan langsung karena harus menautkan kartu kredit atau saldo Apple ID. Melalui amc.web.id/order atau mengetik "applemusic" di Bot WA AMC, kamu cukup bayar Rp25.000 memakai QRIS bank atau e-wallet lokal dan langsung menikmati musik jernih bergaransi.',
+          'Banyak pengguna iPhone kesulitan berlangganan langsung karena harus menautkan kartu kredit atau saldo Apple ID. Melalui almuthi.id/order atau mengetik "applemusic" di Bot WA AMC, kamu cukup bayar Rp25.000 memakai QRIS bank atau e-wallet lokal dan langsung menikmati musik jernih bergaransi.',
         ],
       },
     ],
@@ -553,7 +553,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Manjakan telingamu dengan kualitas audio studio Lossless dan Dolby Atmos tanpa biaya mahal. Pesan Apple Music bergaransi penuh sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Manjakan telingamu dengan kualitas audio studio Lossless dan Dolby Atmos tanpa biaya mahal. Pesan Apple Music bergaransi penuh sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'spotify-premium-vs-apple-music-vs-youtube-music-2026',
       'cara-beli-spotify-premium-murah-lossless-tanpa-iklan',
@@ -565,7 +565,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Cara Beli Viu Premium & WeTV VIP Murah untuk Nonton Drakor, Drama China & Fast Track Sub Indo',
     metaTitle: 'Cara Beli Viu Premium & WeTV VIP Murah 2026 | AMC',
     metaDescription:
-      'Nonton drakor, drama China, anime, dan serial lokal bebas iklan plus Fast Track! Beli Viu Premium (12 bln Rp40rb) dan WeTV VIP di amc.web.id/order.',
+      'Nonton drakor, drama China, anime, dan serial lokal bebas iklan plus Fast Track! Beli Viu Premium (12 bln Rp40rb) dan WeTV VIP di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Viu Premium dan WeTV VIP murah',
@@ -583,7 +583,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Maraton drakor terbaru dan drama China ongoing tanpa jeda iklan dan kualitas Full HD! Viu Premium 12 bulan mulai Rp40.000 dan WeTV VIP mulai Rp30.000.',
     quickAnswer:
-      'Kamu bisa membeli Viu Premium (mulai Rp40.000 untuk 12 bulan penuh hingga paket Lifetime) dan WeTV VIP (Rp30.000 untuk 30 hari) secara resmi dan bergaransi melalui amc.web.id/order atau Bot WhatsApp AMC. Keduanya bebas iklan, memiliki subtitle Indonesia tayang cepat, resolusi Full HD 1080p, dan fitur download offline.',
+      'Kamu bisa membeli Viu Premium (mulai Rp40.000 untuk 12 bulan penuh hingga paket Lifetime) dan WeTV VIP (Rp30.000 untuk 30 hari) secara resmi dan bergaransi melalui almuthi.id/order atau Bot WhatsApp AMC. Keduanya bebas iklan, memiliki subtitle Indonesia tayang cepat, resolusi Full HD 1080p, dan fitur download offline.',
     quickFacts: [
       { label: 'Viu Premium 12 Bulan', value: 'Rp40.000 (Tersedia juga Lifetime)' },
       { label: 'WeTV VIP 30 Hari', value: 'Rp30.000 (Akses Episode Awal & VIP)' },
@@ -626,7 +626,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'cara-beli-viu-wetv',
         heading: 'Cara Beli Viu Premium & WeTV VIP Lewat QRIS',
         paragraphs: [
-          'Buka amc.web.id/order lalu pilih Viu atau WeTV, atau chat Bot WA AMC dan ketik "viu" atau "wetv". Setelah bayar QRIS, detail akun dikirim instan lengkap dengan garansi penuh AMC.',
+          'Buka almuthi.id/order lalu pilih Viu atau WeTV, atau chat Bot WA AMC dan ketik "viu" atau "wetv". Setelah bayar QRIS, detail akun dikirim instan lengkap dengan garansi penuh AMC.',
         ],
       },
     ],
@@ -645,7 +645,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Maraton drakor dan drama China favoritmu dengan kualitas 1080p tajam tanpa iklan mulai Rp30.000-an! Order Viu Premium dan WeTV VIP sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Maraton drakor dan drama China favoritmu dengan kualitas 1080p tajam tanpa iklan mulai Rp30.000-an! Order Viu Premium dan WeTV VIP sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'rekomendasi-aplikasi-streaming-film-murah-indonesia-2026',
       'cara-beli-netflix-premium-4k-murah-anti-on-hold',
@@ -657,7 +657,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Cara Beli Vidio Platinum Murah (HP & TV): Nonton Bola Live, Olahraga & Original Series',
     metaTitle: 'Cara Beli Vidio Platinum Murah Bola Live 2026 | AMC',
     metaDescription:
-      'Nonton siaran langsung sepak bola, UCL, bulu tangkis, dan Vidio Original tanpa iklan! Beli Vidio Platinum Private mulai Rp23rb di amc.web.id/order.',
+      'Nonton siaran langsung sepak bola, UCL, bulu tangkis, dan Vidio Original tanpa iklan! Beli Vidio Platinum Private mulai Rp23rb di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli Vidio Platinum murah nonton bola',
@@ -675,7 +675,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Mau nonton big match sepak bola atau Vidio Original Series tanpa buffering dan tanpa link ilegal? Aktifkan Vidio Platinum Private HP & TV otomatis 24 jam via QRIS.',
     quickAnswer:
-      'Kamu bisa membeli Vidio Platinum Private untuk HP (Android/iOS, mulai Rp50.000/bulan) maupun paket khusus TV (mulai Rp23.000/1 tahun, garansi 6 bulan) di Al Muthi Creative melalui amc.web.id/order atau Bot WhatsApp 24 jam AMC. Pembayaran QRIS otomatis sangat praktis meski kamu memesan beberapa menit sebelum kick-off tengah malam.',
+      'Kamu bisa membeli Vidio Platinum Private untuk HP (Android/iOS, mulai Rp50.000/bulan) maupun paket khusus TV (mulai Rp23.000/1 tahun, garansi 6 bulan) di Al Muthi Creative melalui almuthi.id/order atau Bot WhatsApp 24 jam AMC. Pembayaran QRIS otomatis sangat praktis meski kamu memesan beberapa menit sebelum kick-off tengah malam.',
     quickFacts: [
       { label: 'Vidio Private HP (1 Bln)', value: 'Rp50.000 (Android & iOS, Full Garansi)' },
       { label: 'Vidio Private TV (1 Thn)', value: 'Rp23.000 (Khusus TV, Garansi 6 Bulan)' },
@@ -709,21 +709,21 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'pilih-paket-hp-atau-tv',
         heading: 'Pastikan Pilih Varian Sesuai Layar Tontonanmu',
         paragraphs: [
-          'Perhatikan perbedaan paket Vidio Platinum HP (Android/iOS) dan paket khusus Smart TV sebelum checkout di amc.web.id/order agar akses tayangan berjalan maksimal di perangkat yang kamu gunakan.',
+          'Perhatikan perbedaan paket Vidio Platinum HP (Android/iOS) dan paket khusus Smart TV sebelum checkout di almuthi.id/order agar akses tayangan berjalan maksimal di perangkat yang kamu gunakan.',
         ],
       },
       {
         id: 'cara-beli-sebelum-kickoff',
         heading: 'Cara Aktivasi Kilat 2 Menit Sebelum Pertandingan Dimulai',
         paragraphs: [
-          'Cukup klik tombol Bot WhatsApp AMC lalu ketik "vidio", atau kunjungi amc.web.id/order. Pindai QRIS dan akun langsung terkirim otomatis sehingga kamu tidak ketinggalan menit pertama pertandingan.',
+          'Cukup klik tombol Bot WhatsApp AMC lalu ketik "vidio", atau kunjungi almuthi.id/order. Pindai QRIS dan akun langsung terkirim otomatis sehingga kamu tidak ketinggalan menit pertama pertandingan.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Apakah Bot WA AMC tetap melayani order Vidio saat pertandingan dini hari?',
-        a: 'Ya! Bot WhatsApp AMC dan Web Shop amc.web.id/order beroperasi otomatis 24 jam penuh termasuk pukul 02.00 WIB dini hari.',
+        a: 'Ya! Bot WhatsApp AMC dan Web Shop almuthi.id/order beroperasi otomatis 24 jam penuh termasuk pukul 02.00 WIB dini hari.',
       },
       {
         q: 'Apakah paket Vidio di AMC bersifat Private?',
@@ -735,7 +735,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Nikmati setiap pertandingan penting dan Vidio Original Series dengan tayangan HD jernih bebas buffering. Order Vidio Platinum sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Nikmati setiap pertandingan penting dan Vidio Original Series dengan tayangan HD jernih bebas buffering. Order Vidio Platinum sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'rekomendasi-aplikasi-streaming-film-murah-indonesia-2026',
       'cara-beli-netflix-premium-4k-murah-anti-on-hold',
@@ -747,7 +747,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Cara Beli HBO Max & Amazon Prime Video Murah di Indonesia: Film Box Office & Serial 4K',
     metaTitle: 'Cara Beli HBO Max & Prime Video 4K Mulai Rp18rb | AMC',
     metaDescription:
-      'Nonton serial HBO Originals, DC, Warner Bros, dan Prime Video 4K murah di Indonesia tanpa kartu kredit. Mulai Rp18rb bergaransi di amc.web.id/order.',
+      'Nonton serial HBO Originals, DC, Warner Bros, dan Prime Video 4K murah di Indonesia tanpa kartu kredit. Mulai Rp18rb bergaransi di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'cara beli HBO Max dan Prime Video murah Indonesia',
@@ -765,7 +765,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Pecinta film Hollywood, semesta DC, serial HBO Originals, dan Amazon Originals? Nikmati HBO Max mulai Rp18.000 serta Prime Video 4K lewat QRIS tanpa kartu kredit.',
     quickAnswer:
-      'Kamu dapat membeli HBO Max (mulai Rp18.000 untuk Standar 30 hari dan Rp70.000 untuk Premium 4K) serta Amazon Prime Video murah bergaransi penuh melalui amc.web.id/order atau Bot WhatsApp AMC dengan pembayaran QRIS. Keduanya dilengkapi subtitle Indonesia resmi, kualitas hingga 4K HDR, dan fitur unduh offline.',
+      'Kamu dapat membeli HBO Max (mulai Rp18.000 untuk Standar 30 hari dan Rp70.000 untuk Premium 4K) serta Amazon Prime Video murah bergaransi penuh melalui almuthi.id/order atau Bot WhatsApp AMC dengan pembayaran QRIS. Keduanya dilengkapi subtitle Indonesia resmi, kualitas hingga 4K HDR, dan fitur unduh offline.',
     quickFacts: [
       { label: 'HBO Max 30 Hari', value: 'Standar Rp18.000 / Premium 4K Rp70.000' },
       { label: 'Amazon Prime Video', value: 'Serial Original, Film Box Office & Anime 4K' },
@@ -798,7 +798,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
         id: 'harga-dan-cara-order-hbo-prime',
         heading: 'Pilihan Paket Ekonomis dan Cara Order di AMC',
         paragraphs: [
-          'Di Al Muthi Creative, HBO Max Standar bisa dinikmati mulai Rp18.000 untuk 30 hari penuh, dan versi Premium 4K seharga Rp70.000. Untuk cek varian live Prime Video maupun HBO Max, langsung buka amc.web.id/order atau chat Bot WA AMC.',
+          'Di Al Muthi Creative, HBO Max Standar bisa dinikmati mulai Rp18.000 untuk 30 hari penuh, dan versi Premium 4K seharga Rp70.000. Untuk cek varian live Prime Video maupun HBO Max, langsung buka almuthi.id/order atau chat Bot WA AMC.',
         ],
       },
     ],
@@ -813,11 +813,11 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bisa order kedua layanan sekaligus lewat Bot WA?',
-        a: 'Bisa! Hubungi Bot WhatsApp AMC lalu ketik "hbo" atau cek seluruh katalog di amc.web.id/order.',
+        a: 'Bisa! Hubungi Bot WhatsApp AMC lalu ketik "hbo" atau cek seluruh katalog di almuthi.id/order.',
       },
     ],
     closingSummary:
-      'Lengkapi akhir pekanmu dengan film box office dan serial eksklusif HBO Max serta Amazon Prime Video bergaransi penuh. Pesan cepat lewat amc.web.id/order atau Bot WhatsApp AMC.',
+      'Lengkapi akhir pekanmu dengan film box office dan serial eksklusif HBO Max serta Amazon Prime Video bergaransi penuh. Pesan cepat lewat almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'rekomendasi-aplikasi-streaming-film-murah-indonesia-2026',
       'cara-beli-netflix-premium-4k-murah-anti-on-hold',
@@ -829,7 +829,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     title: 'Rekomendasi 7 Aplikasi Streaming Film, Drakor & Bola Terbaik dan Termurah di Indonesia 2026',
     metaTitle: '7 Aplikasi Streaming Film & Drakor Termurah | AMC',
     metaDescription:
-      'Panduan pilih aplikasi streaming terbaik 2026: Netflix 4K, HBO Max, Prime Video, Viu, WeTV, Vidio Platinum, dan YouTube Premium di amc.web.id/order.',
+      'Panduan pilih aplikasi streaming terbaik 2026: Netflix 4K, HBO Max, Prime Video, Viu, WeTV, Vidio Platinum, dan YouTube Premium di almuthi.id/order.',
     category: 'streaming-musik',
     categoryLabel: 'Streaming & Musik',
     primaryKeyword: 'rekomendasi aplikasi streaming film murah Indonesia 2026',
@@ -847,7 +847,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     excerpt:
       'Tidak perlu langganan semuanya secara mahal. Kenali spesialisasi 7 platform streaming terpopuler 2026 agar kamu bisa memilih paket hiburan paling pas dengan seleramu.',
     quickAnswer:
-      'Tujuh aplikasi streaming terbaik dan paling hemat di Indonesia pada 2026 adalah Netflix Premium 4K (film & serial global), HBO Max (blockbuster Warner Bros mulai Rp18rb), Prime Video (serial original), Viu Premium (drakor 12 bln Rp40rb), WeTV VIP (drama China & lokal Rp30rb), Vidio Platinum (olahraga live mulai Rp23rb TV), dan YouTube Premium (video tanpa iklan + YT Music Rp20rb). Seluruhnya tersedia bergaransi di amc.web.id/order dan Bot WhatsApp AMC.',
+      'Tujuh aplikasi streaming terbaik dan paling hemat di Indonesia pada 2026 adalah Netflix Premium 4K (film & serial global), HBO Max (blockbuster Warner Bros mulai Rp18rb), Prime Video (serial original), Viu Premium (drakor 12 bln Rp40rb), WeTV VIP (drama China & lokal Rp30rb), Vidio Platinum (olahraga live mulai Rp23rb TV), dan YouTube Premium (video tanpa iklan + YT Music Rp20rb). Seluruhnya tersedia bergaransi di almuthi.id/order dan Bot WhatsApp AMC.',
     quickFacts: [
       { label: 'Film & Serial Global', value: 'Netflix 4K, HBO Max & Prime Video' },
       { label: 'Drakor & Drama Asia', value: 'Viu Premium & WeTV VIP' },
@@ -895,7 +895,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
     faqs: [
       {
         q: 'Apakah semua 7 layanan streaming ini bisa dibeli dalam satu tempat?',
-        a: 'Ya, Al Muthi Creative menyediakan seluruh 7 layanan streaming tersebut bersama 34+ layanan digital lain di amc.web.id/order dan Bot WA AMC.',
+        a: 'Ya, Al Muthi Creative menyediakan seluruh 7 layanan streaming tersebut bersama 34+ layanan digital lain di almuthi.id/order dan Bot WA AMC.',
       },
       {
         q: 'Platform mana yang paling murah untuk nonton selama setahun penuh?',
@@ -907,7 +907,7 @@ export const STREAMING_MUSIC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Nikmati hiburan film, drakor, anime, dan siaran bola kualitas HD/4K tanpa iklan tanpa membuat dompet jebol. Pilih platform favoritmu di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Nikmati hiburan film, drakor, anime, dan siaran bola kualitas HD/4K tanpa iklan tanpa membuat dompet jebol. Pilih platform favoritmu di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-netflix-premium-4k-murah-anti-on-hold',
       'cara-beli-viu-premium-dan-wetv-vip-murah-drakor',

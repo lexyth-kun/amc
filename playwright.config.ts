@@ -10,7 +10,7 @@ export default defineConfig({
   reporter:'list',
   use:{
     launchOptions:{args:['--disable-gpu','--disable-background-networking']},
-    baseURL:live?'https://amc.web.id':local,
+    baseURL:live?'https://almuthi.id':local,
     channel:existsSync('/Applications/Google Chrome.app')?'chrome':undefined,
     screenshot:'only-on-failure'
   },

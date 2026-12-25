@@ -29,4 +29,4 @@ Hitung ulang durasi dan saldo. Tandai PIC yang bertugas bersamaan, alat yang dij
 
 Contoh tugas awal — “Siapkan rencana pameran karya 150 pengunjung. Lokasi tersedia pukul 07.00–18.00 dan sponsor baru menyanggupi konsumsi.”
 
-<!-- Koleksi AMC https://amc.web.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->
+<!-- Koleksi AMC https://almuthi.id/prompts/ | Bot WhatsApp https://wa.me/628197642010 -->

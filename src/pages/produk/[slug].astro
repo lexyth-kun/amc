@@ -6,21 +6,31 @@ import Blocks from '@/components/Blocks.astro';
 import Posts from '@/components/Posts.astro';
 import {getAllBlogPosts} from '@/data/blogs';
 import products from '@/data/products.json';
-import {label,coverage,tip,order,detail} from '@/data/catalog';
+import {label,coverage,tip,order,detail,ready,active,type Plan} from '@/data/catalog';
+import {guides} from '@/data/guides';
+import {delivery,productFaq} from '@/data/product-faq';
+import {existsSync} from 'node:fs';
 import {formatRupiah as rp} from '@/utils/format';
-import {site,terms,channel,wa,offerValidFrom,priceValidUntil} from '@/data/site';
+import {site,terms,channel,wa,offerValidFrom,priceValidUntil,faqSchema,catalogUpdated} from '@/data/site';
+import {formatIndonesianDate} from '@/utils/blog-seo';
 export function getStaticPaths(){
   return products.filter(p=>!p.inline).map(p=>({params:{slug:p.slug},props:{p}}));
 }
 const {p}=Astro.props;
 const articles=getAllBlogPosts().filter(post=>post.relatedProductSlug===p.slug).slice(0,3);
-const plans=p.plans;
+const plans=ready(p);
+const all=p.plans as Plan[];
+const guide=guides[p.slug];
+const faqs=guide?productFaq(p,guide):[];
+const related=active.filter(x=>x.category===p.category&&x.slug!==p.slug&&!x.inline).slice(0,6);
+const cover='/showcase/'+p.slug+'.webp';
+const image=existsSync('public'+cover)?{src:cover,alt:p.name+' di Al Muthi Creative'}:undefined;
 const url=site+detail(p);
-const description=plans.length?'Cek '+plans.length+' paket '+p.name+' mulai '+rp(plans[0].price)+' di Al Muthi Creative. Bandingkan pilihan, cara aktivasi, dan garansi lalu pesan dengan QRIS.':p.name+' belum tersedia di AMC. Lihat katalog dan ikuti Channel Telegram untuk informasi ketersediaan.';
-const product={'@type':'Product',name:p.name,url,image:site+p.logo,description,category:p.category,
-  ...(plans.length?{offers:plans.map(v=>({'@type':'Offer',sku:v.sku,name:label(p,v),price:v.price,priceCurrency:'IDR',
+const description=plans.length?'Cek '+plans.length+' paket '+p.name+' mulai '+rp(plans[0].price)+' di Al Muthi Creative. Bandingkan pilihan, cara aktivasi, dan garansi lalu pesan dengan QRIS.':'Stok '+p.name+' di AMC sedang habis. Baca panduan dan ketentuan paketnya, lalu ikuti Channel Telegram untuk kabar ketersediaan.';
+const product={'@type':'Product',name:p.name,url,image:[...(image?[site+image.src]:[]),site+p.logo],description,category:p.category,
+  ...(all.length?{offers:all.map(v=>({'@type':'Offer',sku:v.sku,name:label(p,v),price:v.price,priceCurrency:'IDR',
     validFrom:offerValidFrom,priceValidUntil,itemCondition:'https://schema.org/NewCondition',
-    availability:'https://schema.org/InStock',url:order(p),seller:{'@id':site+'/#organization'},
+    availability:'https://schema.org/'+(v.soldOut?'OutOfStock':'InStock'),url:order(p),seller:{'@id':site+'/#organization'},
     // Produk digital: dikirim online tanpa ongkir; tidak ada retur, klaim garansi mengikuti S&K.
     shippingDetails:{'@type':'OfferShippingDetails',shippingRate:{'@type':'MonetaryAmount',value:0,currency:'IDR'},
       shippingDestination:{'@type':'DefinedRegion',addressCountry:'ID'},
@@ -28,8 +38,8 @@ const product={'@type':'Product',name:p.name,url,image:site+p.logo,description,c
     hasMerchantReturnPolicy:{'@type':'MerchantReturnPolicy',applicableCountry:'ID',returnPolicyCategory:'https://schema.org/MerchantReturnNotPermitted',merchantReturnLink:terms}}))}:{})};
 const crumb={'@type':'BreadcrumbList',itemListElement:[['Beranda','/'],['Produk','/produk/'],[p.name,detail(p)]].map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:site+path}))};
 ---
-<Base title={p.name+' | Paket, Harga & Garansi di Al Muthi Creative'} description={description} graph={[product,crumb]}>
-  <Intro title={p.name} kicker={p.category} logo={p.logo} lead={plans.length?plans.length+' paket aktif · Mulai '+rp(plans[0].price):'Belum tersedia'}>
+<Base title={p.name+' | Paket, Harga & Garansi di '+(p.name.length>=20?'AMC':'Al Muthi Creative')} description={description} graph={[product,crumb,...(faqs.length?[faqSchema(faqs)]:[])]} image={image} modified={catalogUpdated}>
+  <Intro title={p.name} kicker={p.category} logo={p.logo} lead={plans.length?plans.length+' paket aktif · Mulai '+rp(plans[0].price):'Stok habis sementara'}>
     <div class="actions">
       {plans.length?<a href={order(p)} class="btn">Mulai Order <Icon name="ArrowUpRight"/></a>:<a class="btn" href={channel}>Channel Telegram</a>}
       <a class="btn alt" href="/produk/">Semua produk</a>
@@ -40,14 +50,26 @@ const crumb={'@type':'BreadcrumbList',itemListElement:[['Beranda','/'],['Produk'
       <a href={terms} class="more">Cek S&K & Garansi <Icon name="ArrowUpRight"/></a>
       <a href={wa} class="more">Tanya CS WhatsApp <Icon name="ArrowUpRight"/></a>
     </div>
-    {plans.length>0 && <div class="packages">
+    {all.length>0 && <div class="packages">
       <h2>Pilihan paket</h2><p>Harga dan stok akhir mengikuti Web Shop saat checkout.</p>
-      {plans.map((v,i)=><article class="panel offer" data-sku={v.sku}>
-        <div><h3>{label(p,v)}</h3><p>{coverage(p,v)}</p>{v.regular>v.price && <div class="saving"><del>{rp(v.regular)}</del> · Promo NET</div>}<small>{v.instant?'Otomatis sesuai stok':'Diproses setelah order'}</small></div>
-        <button class="btn alt" data-product={p.slug} data-index={i} aria-label={'Lihat '+label(p,v)+' '+rp(v.price)}>{rp(v.price)} <Icon name="ArrowUpRight"/></button>
+      {all.map((v,i)=><article class="panel offer" data-sku={v.sku}>
+        <div><h3>{label(p,v)}</h3><p>{coverage(p,v)}</p>{v.regular>v.price && <div class="saving"><del>{rp(v.regular)}</del> · Promo NET</div>}<small>{v.soldOut?'Stok habis sementara':delivery(v)}</small></div>
+        {plans.length?<button class="btn alt" data-product={p.slug} data-index={i} aria-label={'Lihat '+label(p,v)+' '+rp(v.price)}>{rp(v.price)} <Icon name="ArrowUpRight"/></button>:<strong>{rp(v.price)}</strong>}
       </article>)}
     </div>}
   </section>
+  {guide && <section class="wrap section prose guide">
+    <h2>Tentang {p.name}</h2>
+    <p>{guide.about}</p>
+    <h3>Cocok untuk siapa?</h3>
+    <ul>{guide.fit.map(text=><li>{text}</li>)}</ul>
+    <h2>Pertanyaan tentang {p.name}</h2>
+    {faqs.map(([q,a])=><details class="panel"><summary>{q}<Icon name="ChevronDown"/></summary><p>{a}</p></details>)}
+    <p class="note">Harga diperiksa {formatIndonesianDate(catalogUpdated)}. AMC adalah toko independen. Nama dan logo {p.name} milik pemegang mereknya. <a href="/harga/">Bandingkan semua harga</a></p>
+  </section>}
+  {related.length>0 && <section class="wrap section related"><h2>Pilihan lain di {p.category}</h2>
+    <div class="actions">{related.map(x=><a class="btn alt" href={detail(x)}>{x.name} mulai {rp(x.plans[0].price)}</a>)}</div>
+  </section>}
   <Blocks blocks={['trust']}/>
   {articles.length>0 && <Posts posts={articles} title="Bacaan terkait"/>}
 </Base>

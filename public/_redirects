@@ -1,4 +1,4 @@
-/order       https://order.amc.web.id   301
-/order/*     https://order.amc.web.id/:splat   301
+/order       https://order.almuthi.id   301
+/order/*     https://order.almuthi.id/:splat   301
 /blog        /blogs/   301
 /blog/*      /blogs/:splat   301

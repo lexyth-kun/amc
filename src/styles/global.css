@@ -504,3 +504,10 @@ html[data-amc-seasonal-fx="off"] :is(.floats,#founder-hologram-card) { transform
   .prompt-shortcut{gap:10px}
   .prompt-shortcut .icon:first-child{display:none}
 }
+.guide h3{font-size:20px;margin:28px 0 12px;color:var(--ink)}
+.guide details,.pricing details{margin-top:14px}
+.note{font-size:14px}
+.note a,.soldlink,.pricing td a,.pricing nav a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.pricing{max-width:1040px}
+.pricing table{min-width:760px}
+.related .actions{margin-top:20px;flex-wrap:wrap}

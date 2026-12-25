@@ -1,4 +1,4 @@
-import { active } from './catalog';
+import { active, type Plan } from './catalog';
 import { site, wa } from './site';
 import { formatRupiah as rp } from '@/utils/format';
 
@@ -9,7 +9,7 @@ function service(sku: string, name: string) {
   const duration = plan?.label.match(/\d+ (Hari|Bulan|Tahun)/i)?.[0];
   if (!product || !plan || !duration) throw new Error('Periksa varian Paket Tim ' + sku);
   const variant = plan.label.match(/Sharing|Private|Invite|Team|Head/i)?.[0];
-  return { sku, name, logo: product.logo, variant: [duration, variant].filter(Boolean).join(' · '), regular: plan.regular };
+  return { sku, name, logo: product.logo, variant: [duration, variant, (plan as Plan).soldOut && 'Stok habis sementara'].filter(Boolean).join(' · '), regular: plan.regular };
 }
 
 export const services = {
@@ -39,7 +39,7 @@ export const teamFaq = [
   ['Apakah satu slot sama dengan satu akun privat?', 'Satu slot menghitung satu unit varian di katalog. Private untuk satu pengguna, Invite lewat undangan, dan Sharing berarti akses bersama. Periksa aturan penggunaan masing-masing layanan. Hindari memasukkan data pelanggan, kode internal atau dokumen rahasia ke akun bersama.'],
   ['Bisa pilih paket untuk studio atau agency kecil?', 'Bisa. Mulai dari Tim Konten UMKM. Pilih Adobe Creative Cloud untuk desainer yang mengolah berkas produksi dan hapus layanan yang sudah dimiliki studio.'],
   ['Bisakah BEM, HIMA atau UKM kampus mengganti layanan?', 'Bisa. Pilih Organisasi Kampus lalu sesuaikan slot untuk panitia. Hitung kebutuhan host Zoom dan desainer secara terpisah. Sampaikan jadwal kegiatan dan kebutuhan bukti pembayaran ke CS.'],
-  ['Kapan perlu memperpanjang dan bagaimana garansinya?', 'Setiap layanan punya masa aktif sendiri. Catat tanggal aktivasi dan jatuh temponya. Cakupan garansi mengikuti varian di snk.amc.web.id. Simpan invoice dan kirim kode pesanan serta rincian kendala ke CS saat mengajukan klaim.'],
+  ['Kapan perlu memperpanjang dan bagaimana garansinya?', 'Setiap layanan punya masa aktif sendiri. Catat tanggal aktivasi dan jatuh temponya. Cakupan garansi mengikuti varian di snk.almuthi.id. Simpan invoice dan kirim kode pesanan serta rincian kendala ke CS saat mengajukan klaim.'],
   ['Apakah tim perlu bergabung sebagai reseller?', 'Tidak. Harga di kalkulator adalah harga reguler. Jika ingin menjual kembali, buka Bot WA AMC, kirim “menu” lalu pilih Join Reseller. Baca ketentuan pendaftaran dan deposit sebelum memilih jalur bergabung.'],
 ];
 

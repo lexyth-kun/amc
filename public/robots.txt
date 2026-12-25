@@ -25,13 +25,19 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: anthropic-ai
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://amc.web.id/sitemap.xml
+Sitemap: https://almuthi.id/sitemap.xml
 # AI Agent Discovery
-# https://amc.web.id/llms.txt
-# https://amc.web.id/llms-full.txt
+# https://almuthi.id/llms.txt
+# https://almuthi.id/llms-full.txt

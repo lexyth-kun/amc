@@ -21,7 +21,7 @@ async function accessibility(page:Page){
   });
   expect(issues).toEqual([]);
 }
-const paths=['/','/produk/chatgpt/','/blogs/','/cara-order/','/faq/'];
+const paths=['/','/produk/chatgpt/','/harga/','/blogs/','/cara-order/','/faq/'];
 const sizes=[[1440,900],[768,1024],[390,844],[360,800]];
 for(const [width,height] of sizes)for(const theme of ['light','dark']){
   const touch=width<=768;
@@ -47,7 +47,7 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
       await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
       await expect(page.locator('link[rel=icon]')).toHaveAttribute('href','/logo-amc.webp');
       await expect(page.locator('link[rel=apple-touch-icon]')).toHaveAttribute('href','/logo-amc.png');
-      await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content','https://amc.web.id/logo-amc.png');
+      await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content','https://almuthi.id'+(path==='/produk/chatgpt/'?'/showcase/chatgpt.webp':'/logo-amc.png'));
       await expect(page.locator('.navbar .brand img')).toHaveAttribute('src','/logo-amc.webp');
       await checkPage(page);
       await accessibility(page);
@@ -82,7 +82,7 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
         await page.keyboard.press('/');
         await page.fill('#query','gemini ultra');
         await page.keyboard.press('Enter');
-        await expect(page.locator('#warranty')).toContainText('No Garansi');
+        await expect(page.locator('#warranty')).toContainText('Full Garansi');
         await page.keyboard.press('Escape');
         await page.keyboard.press('Meta+k');
         await page.fill('#query','zzzzxq');
@@ -105,7 +105,7 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
           await expect(page.locator('#preview')).toBeVisible();
           await page.keyboard.press('Escape');
         }
-        for(const [sku,value] of [['0258','Rp60.000'],['0257','Rp25.000'],['0259','Rp140.000'],['0018','Rp35.000']]){
+        for(const [sku,value] of [['0261','Rp200.000'],['0257','Rp25.000'],['0259','Rp140.000'],['0008','Rp40.000']]){
           await click('.latest [data-sku="AMC-'+sku+'"]');
           await expect(page.locator('#amount')).toHaveText(value);
           await page.keyboard.press('Escape');

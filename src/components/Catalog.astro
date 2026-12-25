@@ -1,11 +1,13 @@
 ---
 import Icon from './Icon.astro';
-import { active, pillars, detail, label, coverage, order } from '@/data/catalog';
+import catalog from '@/data/products.json';
+import { active, ready, pillars, detail, label, coverage, order } from '@/data/catalog';
 import {formatRupiah as rp} from '@/utils/format';
 interface Props { full?:boolean }
 const {full}=Astro.props;
 const featured=['chatgpt','game-mlbb','netflix','buzzer-instagram','gemini','canva','game-freefire','buzzer-tiktok','spotify','capcut','claude','game-roblox','buzzer-youtube','vpnsurfshark','adobe','game-genshin','buzzer-facebook','buzzer-telegram','game-valorant','buzzer-shopee'];
 const rank=(s:string)=>featured.includes(s)?featured.indexOf(s):100;
+const empty=catalog.filter(p=>!p.inline&&!ready(p).length);
 const list = [...active].sort((a,b)=>rank(a.slug)-rank(b.slug));
 ---
 <section class="wrap section catalog" id="katalog" data-full={full?'yes':'no'}>
@@ -22,7 +24,7 @@ const list = [...active].sort((a,b)=>rank(a.slug)-rank(b.slug));
     {list.map((p,i)=><article class="product panel" data-pillar={p.pillar} hidden={!full&&i>=8}>
       <div class="bar"><img loading="lazy" alt="" width="58" height="58" src={p.logo}/><span class="status">{p.plans[0].regular>p.plans[0].price?"Promo NET":"Aktif"}</span></div>
       <h3><a href={detail(p)}>{p.name}</a></h3>
-      <p>{p.plans.length} paket · {p.pillar==='buzzer'?'Sosmed':p.category}</p>
+      <p>{ready(p).length} paket · {p.pillar==='buzzer'?'Sosmed':p.category}</p>
       <div class="bar"><div><small>Mulai dari</small><strong>{rp(p.plans[0].price)}</strong></div>
       <button class="round" data-product={p.slug} aria-label={'Lihat paket '+p.name}><Icon name="ArrowUpRight"/></button></div>
     </article>)}
@@ -30,7 +32,8 @@ const list = [...active].sort((a,b)=>rank(a.slug)-rank(b.slug));
   {!full && <a id="browse" class="btn alt center" href="/produk/">Lihat katalog lengkap <Icon name="ArrowRight"/></a>}
   {full && <div class="extras">{active.filter(p=>p.inline).map(p=><details class="panel" id={p.slug} data-extra={p.pillar}>
     <summary>{p.name} <Icon name="ChevronDown"/></summary>
-    {p.plans.map(v=><p>{label(p,v)} · {rp(v.price)} · {coverage(p,v)}</p>)}
+    {ready(p).map(v=><p>{label(p,v)} · {rp(v.price)} · {coverage(p,v)}</p>)}
     <a class="more" href={order(p)}>Buka Web Shop <Icon name="ArrowUpRight"/></a>
   </details>)}</div>}
+  {full && empty.length>0 && <p>Sedang habis: {empty.map((p,i)=><>{i>0&&', '}<a class="soldlink" href={detail(p)}>{p.name}</a></>)}. Kabar stok ada di Channel Telegram @infoamc0.</p>}
 </section>

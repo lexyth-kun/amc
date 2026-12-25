@@ -8,7 +8,7 @@ const mime={'.md':'text/markdown; charset=utf-8','.html':'text/html','.js':'appl
 createServer((req,res)=>{
   const path=new URL(req.url,'http://localhost').pathname;
   if(path==='/order'||path.startsWith('/order/')){
-    res.writeHead(301,{Location:'https://order.amc.web.id/'}).end();return;
+    res.writeHead(301,{Location:'https://order.almuthi.id/'}).end();return;
   }
   let file=join(root,path);
   if(!file.startsWith(root+'/') && file!==root){res.writeHead(403).end();return;}

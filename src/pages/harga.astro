@@ -1,0 +1,45 @@
+---
+import Base from '@/layouts/BaseLayout.astro';
+import Intro from '@/components/Intro.astro';
+import Icon from '@/components/Icon.astro';
+import {active,ready,detail,label,coverage,type Plan} from '@/data/catalog';
+import {delivery} from '@/data/product-faq';
+import {formatIndonesianDate} from '@/utils/blog-seo';
+import {formatRupiah as rp} from '@/utils/format';
+import {site,shop,terms,catalogUpdated,faqSchema} from '@/data/site';
+const listed=active.filter(p=>p.pillar!=='buzzer');
+const groups=[...new Set(listed.map(p=>p.category))].map(name=>({name,id:name.toLowerCase().replace(/[^a-z0-9]+/g,'-'),items:listed.filter(p=>p.category===name)}));
+const date=formatIndonesianDate(catalogUpdated);
+const total=listed.reduce((n,p)=>n+ready(p).length,0);
+const pick=(slug:string)=>listed.find(p=>p.slug===slug);
+const say=(slug:string)=>{const p=pick(slug);return p?p.name+' mulai '+rp(p.plans[0].price):''};
+const faq:[string,string][]=[
+  ['Berapa harga aplikasi AI di AMC?', [say('chatgpt'),say('claude'),say('gemini')].filter(Boolean).join(', ')+'. Harga diperiksa pada '+date+'.'],
+  ['Apakah harga di daftar ini sudah final?','Harga di sini adalah harga reguler per '+date+'. Total akhir muncul di invoice Web Shop dan bisa memuat kode unik QRIS beberapa rupiah.'],
+  ['Mengapa ada paket yang jauh lebih murah?','Biasanya karena tipe aksesnya berbeda. Sharing dipakai bersama, sedangkan Private hanya untuk satu pembeli. Bandingkan juga durasi, batas perangkat, dan garansi.'],
+  ['Apakah ada potongan jika membeli lebih dari satu?','Ada di Web Shop. Paket yang sama sebanyak 2 sampai 4 dipotong Rp3.000 dari total, dan 5 atau lebih dipotong Rp10.000 dari total.'],
+];
+const list={'@type':'ItemList',name:'Daftar harga Al Muthi Creative',numberOfItems:listed.filter(p=>!p.inline).length,
+  itemListElement:listed.filter(p=>!p.inline).map((p,i)=>({'@type':'ListItem',position:i+1,name:p.name,url:site+detail(p)}))};
+const crumb={'@type':'BreadcrumbList',itemListElement:[['Beranda','/'],['Daftar Harga','/harga/']].map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:site+path}))};
+---
+<Base title="Daftar Harga Aplikasi Premium, AI & Top Up Game | AMC" description={'Bandingkan harga ChatGPT, Claude, Canva, Netflix, dan top up game dalam satu tabel. Lengkap dengan durasi, garansi, dan waktu proses. Diperiksa '+date+'.'} graph={[list,crumb,faqSchema(faq)]} modified={catalogUpdated}>
+  <Intro kicker={'Diperiksa '+date} title="Daftar harga" lead={total+' paket aplikasi dan top up game dalam satu tabel.'}>
+    <div class="actions"><a class="btn" href={shop}>Mulai Order <Icon name="ArrowUpRight"/></a><a class="btn alt" href={terms}>Cek S&K & Garansi</a></div>
+  </Intro>
+  <div class="wrap section prose pricing">
+    <p>{say('chatgpt')}. {say('canva')}. {say('netflix')}. {say('game-mlbb')}. Semua harga dalam rupiah dan dibayar dengan QRIS.</p>
+    <nav aria-label="Kategori harga"><ul>{groups.map(g=><li><a href={'#'+g.id}>{g.name}</a></li>)}</ul></nav>
+    {groups.map(g=><section id={g.id}>
+      <h2>Harga {g.name}</h2>
+      <div class="table" tabindex="0" role="region" aria-label={'Harga '+g.name}><table>
+        <thead><tr><th scope="col">Layanan</th><th scope="col">Paket</th><th scope="col">Harga</th><th scope="col">{g.name==='Top Up Game'?'Catatan':'Garansi'}</th><th scope="col">Proses</th></tr></thead>
+        <tbody>{g.items.flatMap(p=>(p.plans as Plan[]).map(v=><tr>
+          <td><a href={detail(p)}>{p.name}</a></td><td>{label(p,v)}</td><td><b>{rp(v.price)}</b></td><td>{coverage(p,v)}</td><td>{v.soldOut?'Stok habis sementara':delivery(v)}</td>
+        </tr>))}</tbody>
+      </table></div>
+    </section>)}
+    <section id="faq"><h2>Pertanyaan tentang harga</h2>{faq.map(([q,a])=><details class="panel"><summary>{q}<Icon name="ChevronDown"/></summary><p>{a}</p></details>)}</section>
+    <p class="note">AMC adalah toko independen. Nama dan logo layanan milik pemegang mereknya masing-masing. Harga layanan media sosial ada di <a href="/produk/?filter=buzzer#katalog">katalog</a>.</p>
+  </div>
+</Base>

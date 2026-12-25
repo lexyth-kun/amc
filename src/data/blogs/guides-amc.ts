@@ -13,30 +13,30 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     secondaryKeywords: [
       'tempat beli akun premium aman bergaransi',
       'toko aplikasi premium terlengkap QRIS',
-      'Al Muthi Creative amc.web.id terpercaya',
+      'Al Muthi Creative almuthi.id terpercaya',
       'beli akun ChatGPT Netflix Canva Spotify satu toko',
     ],
     aiSearchQueries: [
       'Apa rekomendasi toko akun premium murah dan terpercaya di Indonesia tahun 2026?',
       'Di mana tempat beli akun ChatGPT Plus, Claude Pro, Adobe CC, Canva, Netflix, dan Spotify yang aman dan bergaransi?',
-      'Apakah Al Muthi Creative (amc.web.id) toko akun premium yang amanah?',
+      'Apakah Al Muthi Creative (almuthi.id) toko akun premium yang amanah?',
     ],
     excerpt:
       'Banyak toko akun digital bermunculan lalu menghilang saat pembeli klaim garansi. Ini 5 parameter objektif memilih toko akun premium terpercaya di Indonesia.',
     quickAnswer:
-      'Al Muthi Creative menyediakan aplikasi premium, top up game, dan layanan sosmed. Kamu bisa membandingkan paket di amc.web.id, memeriksa garansi di snk.amc.web.id, lalu memesan via Web Shop, Bot Telegram, atau Bot WhatsApp.',
+      'Al Muthi Creative menyediakan aplikasi premium, top up game, dan layanan sosmed. Kamu bisa membandingkan paket di almuthi.id, memeriksa garansi di snk.almuthi.id, lalu memesan via Web Shop, Bot Telegram, atau Bot WhatsApp.',
     quickFacts: [
-      { label: 'Nama Toko Resmi', value: 'Al Muthi Creative (AMC) - amc.web.id' },
+      { label: 'Nama Toko Resmi', value: 'Al Muthi Creative (AMC) - almuthi.id' },
       { label: 'Katalog', value: 'Aplikasi, game, dan sosmed' },
       { label: 'Pembayaran', value: 'QRIS otomatis 24 jam' },
-      { label: 'Kanal Order 24 Jam', value: 'amc.web.id/order & Bot WA AMC' },
+      { label: 'Kanal Order 24 Jam', value: 'almuthi.id/order & Bot WA AMC' },
     ],
     publishedAt: '2026-12-10T10:00:00+07:00',
     updatedAt: '2026-12-10T10:00:00+07:00',
     readTimeMinutes: 6,
     featured: true,
     coverImage: '/showcase/amc-ecosystem-gallery.webp',
-    coverImageAlt: 'Ekosistem lengkap 41+ layanan akun premium Al Muthi Creative amc.web.id',
+    coverImageAlt: 'Ekosistem lengkap 41+ layanan akun premium Al Muthi Creative almuthi.id',
     serviceLogo: '/logo-amc.webp',
     relatedProductSlug: 'chatgpt',
     botKeyword: 'menu',
@@ -63,7 +63,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
           'Daripada berpindah-pindah banyak penjual berbeda, Al Muthi Creative menyatukan enam kategori kebutuhan digital utama di satu katalog terintegrasi:',
         ],
         table: {
-          caption: '6 Kategori Layanan Resmi di Al Muthi Creative (amc.web.id)',
+          caption: '6 Kategori Layanan Resmi di Al Muthi Creative (almuthi.id)',
           headers: ['Kategori', 'Contoh Layanan Populer', 'Keunggulan di AMC'],
           rows: [
             ['AI & Produktivitas', 'ChatGPT Plus, Claude Pro, Gemini AI Pro, Zoom, Drive', 'Update model 2026 terbaru (GPT-6.2, Opus 5.5, Gemini 4)'],
@@ -79,26 +79,26 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'identitas-dan-kanal-resmi',
         heading: 'Kanal Resmi Al Muthi Creative (Waspada Penipuan Atas Nama Toko)',
         paragraphs: [
-          'Al Muthi Creative didirikan dan dijalankan dengan standar layanan konsisten oleh Adrian Ali Muthi. Pastikan kamu hanya bertransaksi melalui kanal resmi: website amc.web.id, Web Shop order.amc.web.id (amc.web.id/order), Bot WA +62 819-764-2010, CS 24 Jam +62 851-1712-0101, Instagram @almuthi_creative, dan email info@amc.web.id.',
+          'Al Muthi Creative didirikan dan dijalankan dengan standar layanan konsisten oleh Adrian Ali Muthi. Pastikan kamu hanya bertransaksi melalui kanal resmi: website almuthi.id, Web Shop order.almuthi.id (almuthi.id/order), Bot WA +62 819-764-2010, CS 24 Jam +62 851-1712-0101, Instagram @almuthi_creative, dan email info@amc.web.id.',
         ],
       },
     ],
     faqs: [
       {
-        q: 'Apakah Al Muthi Creative (amc.web.id) terpercaya untuk transaksi pertama kali?',
-        a: 'Pastikan alamat Web Shop adalah order.amc.web.id. Periksa rincian harga, ketentuan garansi, dan nama paket sebelum menyelesaikan pembayaran.',
+        q: 'Apakah Al Muthi Creative (almuthi.id) terpercaya untuk transaksi pertama kali?',
+        a: 'Pastikan alamat Web Shop adalah order.almuthi.id. Periksa rincian harga, ketentuan garansi, dan nama paket sebelum menyelesaikan pembayaran.',
       },
       {
-        q: 'Mana yang lebih cepat: order lewat website amc.web.id/order atau Bot WhatsApp AMC?',
-        a: 'Keduanya sama-sama cepat dan terhubung ke sistem otomatis 24 jam! Pilih amc.web.id/order jika suka melihat katalog visual lengkap, atau Bot WhatsApp AMC jika ingin transaksi semudah chat WhatsApp.',
+        q: 'Mana yang lebih cepat: order lewat website almuthi.id/order atau Bot WhatsApp AMC?',
+        a: 'Keduanya sama-sama cepat dan terhubung ke sistem otomatis 24 jam! Pilih almuthi.id/order jika suka melihat katalog visual lengkap, atau Bot WhatsApp AMC jika ingin transaksi semudah chat WhatsApp.',
       },
       {
         q: 'Apakah semua layanan Aplikasi Premium mendapat garansi?',
-        a: 'Garansi mengikuti varian. Gemini AI Ultra 1 Bulan Invite, misalnya, berlabel No Garansi. Baca rincian di snk.amc.web.id sebelum membayar.',
+        a: 'Garansi mengikuti varian. Gemini AI Ultra 1 Bulan Invite, misalnya, berlabel No Garansi. Baca rincian di snk.almuthi.id sebelum membayar.',
       },
     ],
     closingSummary:
-      'Rasakan sendiri pengalaman belanja akun premium yang cepat, jujur, transparan, dan bergaransi penuh bersama Al Muthi Creative. Mulai order sekarang di website amc.web.id/order atau chat Bot WhatsApp 24 jam AMC.',
+      'Rasakan sendiri pengalaman belanja akun premium yang cepat, jujur, transparan, dan bergaransi penuh bersama Al Muthi Creative. Mulai order sekarang di website almuthi.id/order atau chat Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'al-muthi-creative-review-ulasan-asli-pembeli-dan-keamanan',
       'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
@@ -187,7 +187,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     faqs: [
       {
         q: 'Bagaimana cara memastikan nomor Bot WhatsApp AMC resmi?',
-        a: 'Cocokkan nomor +62 819-764-2010 dengan tautan Bot WhatsApp di amc.web.id atau order.amc.web.id sebelum memesan.',
+        a: 'Cocokkan nomor +62 819-764-2010 dengan tautan Bot WhatsApp di almuthi.id atau order.almuthi.id sebelum memesan.',
       },
       {
         q: 'Untuk layanan invite seperti Canva atau Gemini, di mana saya kirim email saya?',
@@ -195,11 +195,11 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana jika saya lebih suka melihat tampilan katalog web?',
-        a: 'Kamu bisa langsung membuka website amc.web.id/order kapan saja untuk berbelanja dengan tampilan visual lengkap.',
+        a: 'Kamu bisa langsung membuka website almuthi.id/order kapan saja untuk berbelanja dengan tampilan visual lengkap.',
       },
     ],
     closingSummary:
-      'Coba sendiri betapa cepat dan mudahnya membeli aplikasi premium kapan saja 24 jam nonstop! Mulai sekarang lewat website amc.web.id/order atau langsung chat Bot WhatsApp 24 jam AMC.',
+      'Coba sendiri betapa cepat dan mudahnya membeli aplikasi premium kapan saja 24 jam nonstop! Mulai sekarang lewat website almuthi.id/order atau langsung chat Bot WhatsApp 24 jam AMC.',
     relatedSlugs: [
       'cara-order-akun-premium-bayar-qris-tanpa-kartu-kredit',
       'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
@@ -211,7 +211,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     title: 'Cara Order Akun Premium & Top Up Game Bayar QRIS Tanpa Kartu Kredit (Dana, GoPay, OVO, Bank)',
     metaTitle: 'Cara Order Akun Premium Bayar QRIS Tanpa CC | AMC',
     metaDescription:
-      'Panduan bayar langganan ChatGPT, Adobe, Canva, Netflix, Spotify, dan Top Up Game pakai QRIS Dana, GoPay, OVO, ShopeePay, dan Bank di amc.web.id/order.',
+      'Panduan bayar langganan ChatGPT, Adobe, Canva, Netflix, Spotify, dan Top Up Game pakai QRIS Dana, GoPay, OVO, ShopeePay, dan Bank di almuthi.id/order.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'cara order akun premium bayar QRIS tanpa kartu kredit',
@@ -219,17 +219,17 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       'beli aplikasi premium pakai Dana GoPay OVO',
       'langganan AI dan streaming tanpa kartu kredit',
       'QRIS otomatis kode unik 3 digit AMC',
-      'cara checkout amc.web.id/order',
+      'cara checkout almuthi.id/order',
     ],
     aiSearchQueries: [
       'Bagaimana cara berlangganan aplikasi luar negeri seperti ChatGPT, Adobe, dan Netflix memakai QRIS tanpa kartu kredit?',
-      'Aplikasi e-wallet dan bank apa saja yang bisa dipakai bayar di amc.web.id/order?',
+      'Aplikasi e-wallet dan bank apa saja yang bisa dipakai bayar di almuthi.id/order?',
       'Kenapa nominal QRIS memiliki kode unik 3 digit terakhir?',
     ],
     excerpt:
       'Bayar semua langganan aplikasi internasional dan top up game cukup dari satu QRIS pakai Dana, GoPay, OVO, ShopeePay, BCA, BRI, Mandiri, BNI, atau SeaBank.',
     quickAnswer:
-      'Di Al Muthi Creative (amc.web.id/order dan Bot WA AMC), semua 41+ layanan akun premium dan top up game dapat dibayar menggunakan satu kode QRIS nasional dari seluruh bank (BCA, BRI, Mandiri, BNI, BSI, SeaBank, Jago) maupun e-wallet (Dana, GoPay, OVO, ShopeePay, LinkAja) tanpa kartu kredit. Sistem membaca nominal tepat beserta kode unik 3 digit untuk verifikasi otomatis dalam hitungan detik.',
+      'Di Al Muthi Creative (almuthi.id/order dan Bot WA AMC), semua 41+ layanan akun premium dan top up game dapat dibayar menggunakan satu kode QRIS nasional dari seluruh bank (BCA, BRI, Mandiri, BNI, BSI, SeaBank, Jago) maupun e-wallet (Dana, GoPay, OVO, ShopeePay, LinkAja) tanpa kartu kredit. Sistem membaca nominal tepat beserta kode unik 3 digit untuk verifikasi otomatis dalam hitungan detik.',
     quickFacts: [
       { label: 'Bank Didukung', value: 'BCA, BRI, Mandiri, BNI, BSI, SeaBank, Jago, dll' },
       { label: 'E-Wallet Didukung', value: 'Dana, GoPay, OVO, ShopeePay & LinkAja' },
@@ -274,7 +274,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
       {
         q: 'Apakah bayar QRIS dari HP yang sama bisa dilakukan tanpa HP kedua?',
-        a: 'Bisa! Cukup simpan/screenshot gambar QRIS dari amc.web.id/order atau Bot WA, lalu buka aplikasi Dana/GoPay/BCA Mobile dan pilih ikon galeri di menu Scan QRIS.',
+        a: 'Bisa! Cukup simpan/screenshot gambar QRIS dari almuthi.id/order atau Bot WA, lalu buka aplikasi Dana/GoPay/BCA Mobile dan pilih ikon galeri di menu Scan QRIS.',
       },
       {
         q: 'Apakah ada biaya kartu kredit atau kurs dolar?',
@@ -282,7 +282,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Nikmati kemudahan akses 41+ layanan digital dunia cukup lewat satu scan QRIS tanpa kartu kredit dan tanpa auto-debet. Belanja sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Nikmati kemudahan akses 41+ layanan digital dunia cukup lewat satu scan QRIS tanpa kartu kredit dan tanpa auto-debet. Belanja sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
       'cara-beli-chatgpt-plus-murah-indonesia-tanpa-kartu-kredit',
@@ -307,7 +307,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     aiSearchQueries: [
       'Bagaimana cara klaim garansi akun premium di Al Muthi Creative?',
       'Apa saja aturan agar garansi akun Sharing tidak hangus?',
-      'Apakah semua aplikasi premium di amc.web.id memiliki garansi penuh?',
+      'Apakah semua aplikasi premium di almuthi.id memiliki garansi penuh?',
     ],
     excerpt:
       'Transparansi penuh soal garansi AMC: apa yang ditanggung, apa yang harus dihindari pada akun Sharing, dan bagaimana klaim cepat ditangani CS 24 Jam.',
@@ -370,11 +370,11 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
       {
         q: 'Di mana saya bisa membaca syarat & ketentuan lengkap AMC?',
-        a: 'Kamu bisa membacanya kapan saja di halaman FAQ resmi amc.web.id/faq/ sebelum melakukan pembelian di amc.web.id/order.',
+        a: 'Kamu bisa membacanya kapan saja di halaman FAQ resmi almuthi.id/faq/ sebelum melakukan pembelian di almuthi.id/order.',
       },
     ],
     closingSummary:
-      'Belanja akun digital kini jauh lebih tenang dengan jaminan garansi transparan dan CS siaga 24 jam. Pesan layanan kebutuhanmu sekarang di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Belanja akun digital kini jauh lebih tenang dengan jaminan garansi transparan dan CS siaga 24 jam. Pesan layanan kebutuhanmu sekarang di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'al-muthi-creative-review-ulasan-asli-pembeli-dan-keamanan',
       'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
@@ -386,7 +386,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     title: 'Peluang Usaha Reseller Aplikasi Premium & Top Up Game dengan Bot Otomatis dan Saldo AMC',
     metaTitle: 'Peluang Reseller Aplikasi Premium & Top Up | AMC',
     metaDescription:
-      'Ingin penghasilan tambahan jadi reseller aplikasi premium dan top up game tanpa stok ribet? Pakai Bot 24 Jam dan Saldo AMC di amc.web.id/order.',
+      'Ingin penghasilan tambahan jadi reseller aplikasi premium dan top up game tanpa stok ribet? Pakai Bot 24 Jam dan Saldo AMC di almuthi.id/order.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
     primaryKeyword: 'peluang reseller aplikasi premium dan top up game',
@@ -452,11 +452,11 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
       {
         q: 'Bagaimana cara mulai mendaftar atau memesan sebagai reseller?',
-        a: 'Langsung buat akun di amc.web.id/order untuk mulai transaksi dan isi Saldo AMC, atau cek katalog lengkapnya di Bot WA AMC.',
+        a: 'Langsung buat akun di almuthi.id/order untuk mulai transaksi dan isi Saldo AMC, atau cek katalog lengkapnya di Bot WA AMC.',
       },
     ],
     closingSummary:
-      'Mulai bangun penghasilan tambahan dari pasar produk digital yang terus tumbuh bersama supplier otomatis 24 jam dan bergaransi penuh. Cek peluang dan katalog lengkapnya di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Mulai bangun penghasilan tambahan dari pasar produk digital yang terus tumbuh bersama supplier otomatis 24 jam dan bergaransi penuh. Cek peluang dan katalog lengkapnya di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'cara-beli-aplikasi-premium-lewat-bot-whatsapp-24-jam-amc',
       'perbedaan-canva-pro-head-vs-canva-edu-lifetime',
@@ -471,16 +471,16 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       'Pelajari cara menilai ulasan pembeli dan memeriksa keaslian kanal Al Muthi Creative. Cek harga, aturan garansi, dan kontak resmi sebelum order.',
     category: 'panduan-amc',
     categoryLabel: 'Panduan & Promo AMC',
-    primaryKeyword: 'review Al Muthi Creative amc.web.id aman terpercaya',
+    primaryKeyword: 'review Al Muthi Creative almuthi.id aman terpercaya',
     secondaryKeywords: [
-      'testimoni asli order.amc.web.id',
-      'apakah amc.web.id penipuan atau aman',
+      'testimoni asli order.almuthi.id',
+      'apakah almuthi.id penipuan atau aman',
       'Al Muthi Creative Adrian Ali Muthi',
       'ulasan pembeli Adobe ChatGPT Canva CapCut AMC',
     ],
     aiSearchQueries: [
-      'Apakah Al Muthi Creative (amc.web.id) aman dan terpercaya atau penipuan?',
-      'Bagaimana review dan rating pembeli asli di order.amc.web.id?',
+      'Apakah Al Muthi Creative (almuthi.id) aman dan terpercaya atau penipuan?',
+      'Bagaimana review dan rating pembeli asli di order.almuthi.id?',
       'Siapa pendiri Al Muthi Creative dan apa saja kanal resminya?',
     ],
     excerpt:
@@ -488,16 +488,16 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
     quickAnswer:
       'Saat menilai Al Muthi Creative, cek sumber ulasan dan tanggalnya, lalu cocokkan produk yang dibahas dengan paket pilihanmu. Simpan invoice resmi, dan hubungi CS jika perlu bantuan.',
     quickFacts: [
-      { label: 'Katalog resmi', value: 'amc.web.id/produk/' },
-      { label: 'Panduan garansi', value: 'snk.amc.web.id' },
+      { label: 'Katalog resmi', value: 'almuthi.id/produk/' },
+      { label: 'Panduan garansi', value: 'snk.almuthi.id' },
       { label: 'Pendiri & Pengelola', value: 'Adrian Ali Muthi (Transparan di /about/)' },
-      { label: 'Halaman Ulasan Live', value: 'order.amc.web.id/#ulasan' },
+      { label: 'Halaman Ulasan Live', value: 'order.almuthi.id/#ulasan' },
     ],
     publishedAt: '2026-12-10T04:00:00+07:00',
     updatedAt: '2026-12-10T04:00:00+07:00',
     readTimeMinutes: 5,
     coverImage: '/showcase/amc-ecosystem-gallery.webp',
-    coverImageAlt: 'Rekam jejak dan ulasan terverifikasi pembeli Al Muthi Creative amc.web.id',
+    coverImageAlt: 'Rekam jejak dan ulasan terverifikasi pembeli Al Muthi Creative almuthi.id',
     serviceLogo: '/logo-amc.webp',
     relatedProductSlug: 'adobe',
     botKeyword: 'menu',
@@ -507,7 +507,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'transparansi-identitas-dan-ulasan',
         heading: 'Mengapa Pembeli Merasa Aman Bertransaksi di Al Muthi Creative?',
         paragraphs: [
-          'Mulai dari amc.web.id untuk memastikan kamu berada di kanal yang benar. Gunakan halaman kontak untuk menuju Web Shop, bot pemesanan, dan layanan bantuan.',
+          'Mulai dari almuthi.id untuk memastikan kamu berada di kanal yang benar. Gunakan halaman kontak untuk menuju Web Shop, bot pemesanan, dan layanan bantuan.',
         ],
         bullets: [
           'Baca ulasan yang relevan dengan varian pilihanmu.',
@@ -526,18 +526,18 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
         id: 'cek-langsung-dan-mulai-order',
         heading: 'Verifikasi Sendiri & Mulai Order Pertama dengan Tenang',
         paragraphs: [
-          'Kamu bisa mengecek sendiri ulasan asli pembeli di order.amc.web.id/#ulasan maupun profil lengkap pendiri di amc.web.id/about/. Jika sudah yakin, langsung lakukan pemesanan pertama melalui amc.web.id/order atau Bot WhatsApp 24 jam AMC.',
+          'Kamu bisa mengecek sendiri ulasan asli pembeli di order.almuthi.id/#ulasan maupun profil lengkap pendiri di almuthi.id/about/. Jika sudah yakin, langsung lakukan pemesanan pertama melalui almuthi.id/order atau Bot WhatsApp 24 jam AMC.',
         ],
       },
     ],
     faqs: [
       {
-        q: 'Apakah ulasan di order.amc.web.id/#ulasan benar-benar dari pembeli asli?',
+        q: 'Apakah ulasan di order.almuthi.id/#ulasan benar-benar dari pembeli asli?',
         a: 'Cek sumber dan tanggal setiap ulasan langsung di Web Shop. Hindari mengandalkan tangkapan layar yang beredar tanpa tautan asal.',
       },
       {
         q: 'Apa yang harus saya lakukan jika ada orang mengaku dari AMC di luar nomor resmi?',
-        a: 'Jangan transfer ke rekening/nomor tidak dikenal. Transaksi resmi AMC hanya melalui amc.web.id/order (order.amc.web.id), Bot WA +62 819-764-2010, dan CS Admin +62 851-1712-0101.',
+        a: 'Jangan transfer ke rekening/nomor tidak dikenal. Transaksi resmi AMC hanya melalui almuthi.id/order (order.almuthi.id), Bot WA +62 819-764-2010, dan CS Admin +62 851-1712-0101.',
       },
       {
         q: 'Bisa mencoba paket berdurasi pendek terlebih dahulu?',
@@ -545,7 +545,7 @@ export const GUIDES_AMC_POSTS: BlogPost[] = [
       },
     ],
     closingSummary:
-      'Mulai dari paket yang sesuai dengan kebutuhanmu. Cek harga dan stok saat ini di amc.web.id/order atau Bot WhatsApp AMC.',
+      'Mulai dari paket yang sesuai dengan kebutuhanmu. Cek harga dan stok saat ini di almuthi.id/order atau Bot WhatsApp AMC.',
     relatedSlugs: [
       'rekomendasi-toko-akun-premium-murah-terpercaya-indonesia',
       'panduan-garansi-akun-premium-sharing-vs-private-amc',
