@@ -151,8 +151,11 @@ for(const url of pages){
     assert.equal(schema.url,url);
     assert.equal(graph.find(item=>item['@type']==='BreadcrumbList').itemListElement.at(-1).item,url);
     for(const offer of schema.offers||[])assert.equal(offer.url,url);
-    if(product.slug==='claude'){
-      assert(doc.querySelector('main a[href="https://order.almuthi.id/#aplikasi/claude"]'));
+    const entry=directory.products.find(item=>item.slug===product.slug);
+    if(entry){
+      const buy=doc.querySelector('main .intro a.btn');
+      assert.equal(buy.href,entry.order,path);
+      assert.match(buy.href,/^https:\/\/order\.almuthi\.id\/(?:aplikasi|topup|buzzer)(?:\/[a-z0-9-]+)?$/);
     }
     assert.deepEqual((schema.offers||[]).map(item=>[item.sku,item.price,item.availability]),product.plans.map(v=>[v.sku,v.price,'https://schema.org/'+(v.soldOut?'OutOfStock':'InStock')]));
     if(product.pillar!=='buzzer'){

@@ -11,7 +11,7 @@ test('Claude has one indexable URL and preserves the original checkout route',as
   await expect(page).toHaveURL(/\/claude-pro\/$/);
   await expect(page.locator('h1')).toHaveText('Claude Pro');
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://almuthi.id/claude-pro/');
-  await expect(page.locator('main a[href="https://order.almuthi.id/#aplikasi/claude"]')).toBeVisible();
+  await expect(page.locator('main a[href="https://order.almuthi.id/aplikasi/claude-pro"]')).toBeVisible();
   await expect(page.locator('[data-sku="AMC-0060"]')).toContainText('Rp120.000');
   await expect(page.locator('[data-sku="AMC-0260"] button')).toHaveCount(0);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(360);
