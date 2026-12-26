@@ -3,10 +3,14 @@ import {readFileSync,statSync} from 'node:fs';
 import {extname,join,resolve} from 'node:path';
 
 const root=resolve('dist');
+const redirects=new Map([...readFileSync(join(root,'_redirects'),'utf8').matchAll(/^(\/produk\/\S+) +(\/\S+) +301$/gm)].map(m=>[m[1],m[2]]));
 const csp=readFileSync(join(root,'_headers'),'utf8').match(/Content-Security-Policy: (.*)/)[1];
 const mime={'.md':'text/markdown; charset=utf-8','.html':'text/html','.js':'application/javascript','.css':'text/css','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2','.xml':'application/xml','.json':'application/json','.txt':'text/plain','.jpg':'image/jpeg'};
 createServer((req,res)=>{
-  const path=new URL(req.url,'http://localhost').pathname;
+  const {pathname:path,search}=new URL(req.url,'http://localhost');
+  if(redirects.has(path)){
+    res.writeHead(301,{Location:redirects.get(path)+search}).end();return;
+  }
   if(path==='/order'||path.startsWith('/order/')){
     res.writeHead(301,{Location:'https://order.almuthi.id/'}).end();return;
   }

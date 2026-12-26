@@ -114,7 +114,7 @@ https://almuthi.id/prompts/
 
 ## Produk aktif
 
-- [ChatGPT](https://almuthi.id/produk/chatgpt/) mulai Rp25.000
+- [ChatGPT](https://almuthi.id/chatgpt-plus/) mulai Rp25.000
   - ChatGPT Go Sharing · 1 Bulan · Rp25.000 · Cek ketentuan garansi sebelum bayar
   - ChatGPT Plus Sharing · 1 Bulan · Rp60.000 · Cek ketentuan garansi sebelum bayar
   - ChatGPT Plus Private · 1 Bulan · Rp190.000 · Cek ketentuan garansi sebelum bayar
@@ -125,7 +125,7 @@ https://almuthi.id/prompts/
   Bagaimana garansi ChatGPT Plus Private? Garansinya mengikuti metode penagihan akun. Tanyakan metodenya ke CS sebelum membayar, lalu cocokkan dengan aturan ChatGPT di halaman S&K.
   Berapa lama pesanan ChatGPT diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Claude Pro](https://almuthi.id/produk/claude/) mulai Rp120.000
+- [Claude Pro](https://almuthi.id/claude-pro/) mulai Rp120.000
   - Claude Pro Sharing · 1 Bulan · Rp120.000 · Cek ketentuan garansi sebelum bayar
   - Claude Pro · 7 Hari · Rp60.000 · Full garansi 7 hari · Stok habis
   Claude adalah asisten AI dari Anthropic yang banyak dipakai untuk membaca dokumen panjang, menyusun tulisan, dan meninjau kode. Paket Pro memberi jatah pemakaian lebih besar daripada akun gratis.
@@ -134,7 +134,7 @@ https://almuthi.id/prompts/
   Apakah obrolan di akun Sharing bersifat pribadi? Tidak sepenuhnya, karena akunnya dipakai bersama. Jangan membuka atau menghapus obrolan orang lain, dan hindari memasukkan data pribadi atau rahasia pekerjaan.
   Berapa lama pesanan Claude Pro diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Gemini AI](https://almuthi.id/produk/gemini/) mulai Rp200.000
+- [Gemini AI](https://almuthi.id/gemini-ai-pro/) mulai Rp200.000
   - Gemini AI Ultra · 1 Bulan Invite · Full Garansi (Email Kamu) · Rp200.000 · Full Garansi · Via Invite ke email Google kamu
   - Gemini AI Pro · 3 Bulan Invite · Full Garansi (Email Kamu) · Rp35.000 · Full Garansi sesuai durasi · Stok habis
   - Gemini AI Ultra · 1 Bulan Invite · No Garansi (Email Kamu) · Rp60.000 · No Garansi · Via Invite ke email Google kamu · Stok habis
@@ -147,7 +147,7 @@ https://almuthi.id/prompts/
   Berapa lama pesanan Gemini AI diproses? Stok instan dikirim otomatis setelah pembayaran QRIS terverifikasi. Cek riwayat pesanan di Web Shop.
   Apa garansi Gemini AI di AMC? Full Garansi · Via Invite ke email Google kamu. Simpan invoice dan ajukan klaim ke CS WhatsApp selama masa garansi berlaku.
 
-- [Zoom Pro](https://almuthi.id/produk/zoom/) mulai Rp5.000
+- [Zoom Pro](https://almuthi.id/zoom-pro/) mulai Rp5.000
   - 14 Hari · Rp5.000 · Cek ketentuan garansi sebelum bayar
   - 30 Hari · Rp7.000 · Cek ketentuan garansi sebelum bayar
   Zoom Pro menghilangkan batas 40 menit pada rapat grup di akun gratis. Paket ini berguna untuk kelas daring, seminar, wawancara, dan rapat klien yang berlangsung lama.
@@ -156,35 +156,35 @@ https://almuthi.id/prompts/
   Kapan sebaiknya memesan untuk sebuah acara? Pesan beberapa jam sebelumnya, lalu uji ruang rapat, audio, dan berbagi layar. Pesanan diproses admin pada jam layanan 08.00 sampai 22.00 WIB.
   Berapa lama pesanan Zoom Pro diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Google Drive](https://almuthi.id/produk/gdrive/) mulai Rp250.000
+- [Google Drive](https://almuthi.id/google-drive/) mulai Rp250.000
   - Lifetime · 1TB · Rp250.000 · Cek ketentuan garansi sebelum bayar
   Paket Google Drive menambah ruang penyimpanan 1 TB untuk foto, video, dan arsip kerja. Akses bisa dipakai di maksimal dua perangkat.
   Berapa harga Google Drive di AMC? Google Drive tersedia dalam paket Lifetime · 1TB seharga Rp250.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Apa arti Lifetime pada paket Google Drive? Lifetime berarti paket tidak punya tanggal akhir yang ditentukan. Garansinya tetap terbatas, yaitu Backfree selama 1 bulan. Karena itu, selalu simpan salinan berkas penting di tempat lain.
   Berapa lama pesanan Google Drive diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Gmail Fresh](https://almuthi.id/produk/gmail/) mulai Rp6.500
+- [Gmail Fresh](https://almuthi.id/gmail-fresh/) mulai Rp6.500
   - 1 Email Fresh · Rp6.500 · Cek ketentuan garansi sebelum bayar
   Gmail Fresh adalah akun Gmail baru yang siap dipakai, misalnya untuk memisahkan email toko, mendaftar aplikasi kerja, atau menguji alur pendaftaran.
   Berapa harga Gmail Fresh di AMC? Gmail Fresh tersedia dalam paket 1 Email Fresh seharga Rp6.500. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Sampai kapan garansi Gmail Fresh berlaku? Garansi hanya mencakup login pertama pada hari pembelian. Segera login, ganti sandi, lalu pasang nomor dan email pemulihan milikmu.
   Berapa lama pesanan Gmail Fresh diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [GetContact](https://almuthi.id/produk/getcontact/) mulai Rp14.000
+- [GetContact](https://almuthi.id/getcontact/) mulai Rp14.000
   - 30 Hari · Rp14.000 · Cek ketentuan garansi sebelum bayar
   GetContact menampilkan nama yang dipakai orang lain untuk menyimpan sebuah nomor telepon. Versi premium membuka fitur yang dibatasi di versi gratis dan membantu mengenali panggilan dari nomor asing.
   Berapa harga GetContact di AMC? GetContact tersedia dalam paket 30 Hari seharga Rp14.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Nomor mana yang dipakai untuk aktivasi GetContact? Nomor harus aktif dan sama dengan WhatsApp. Setelah aktivasi manual, nomor tidak bisa diganti. Garansi Backfree berlaku 25 hari.
   Berapa lama pesanan GetContact diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Scribd](https://almuthi.id/produk/scribd/) mulai Rp7.000
+- [Scribd](https://almuthi.id/scribd/) mulai Rp7.000
   - 30 Hari · Rp7.000 · Cek ketentuan garansi sebelum bayar
   Scribd adalah perpustakaan digital berisi dokumen, buku, dan buku audio. Langganan premium membuka akses baca penuh dan unduhan sesuai ketentuan Scribd.
   Berapa harga Scribd di AMC? Scribd tersedia dalam paket 30 Hari seharga Rp7.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Berapa perangkat untuk paket Scribd? Maksimal dua perangkat selama masa aktif. Unduh dan simpan catatan yang kamu perlukan sebelum paket berakhir.
   Berapa lama pesanan Scribd diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Adobe Creative Cloud](https://almuthi.id/produk/adobe/) mulai Rp125.000
+- [Adobe Creative Cloud](https://almuthi.id/adobe-creative-cloud/) mulai Rp125.000
   - 1 Bulan · Rp125.000 · All Apps 20+ · Full garansi sesuai durasi
   - 2 Bulan · Rp200.000 · All Apps 20+ · Full garansi sesuai durasi
   - 4 Bulan · Rp350.000 · All Apps 20+ · Full garansi sesuai durasi
@@ -196,14 +196,14 @@ https://almuthi.id/prompts/
   Berapa lama pesanan Adobe Creative Cloud diproses? Stok instan dikirim otomatis setelah pembayaran QRIS terverifikasi. Cek riwayat pesanan di Web Shop.
   Apa garansi Adobe Creative Cloud di AMC? All Apps 20+ · Full garansi sesuai durasi. Simpan invoice dan ajukan klaim ke CS WhatsApp selama masa garansi berlaku.
 
-- [Adobe Express](https://almuthi.id/produk/adobe-express/) mulai Rp60.000
+- [Adobe Express](https://almuthi.id/adobe-express/) mulai Rp60.000
   - Adobe Express 1 Tahun · Rp60.000 · Cek ketentuan garansi sebelum bayar
   Adobe Express adalah alat desain berbasis template untuk poster, konten media sosial, dan video pendek. Kamu bisa bekerja dari browser atau ponsel tanpa memasang aplikasi berat.
   Berapa harga Adobe Express di AMC? Adobe Express tersedia dalam paket Adobe Express 1 Tahun seharga Rp60.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Apakah Adobe Express sudah termasuk Photoshop? Tidak. Paket ini hanya untuk Adobe Express. Untuk Photoshop, Illustrator, atau Premiere Pro, pilih Adobe Creative Cloud.
   Berapa lama pesanan Adobe Express diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Canva Pro / Edu](https://almuthi.id/produk/canva/) mulai Rp20.000
+- [Canva Pro / Edu](https://almuthi.id/canva-pro/) mulai Rp20.000
   - Pro Head 1 Bulan · Rp20.000 · Support all device · Full garansi sesuai durasi paket
   - Pro Head 3 Bulan · Rp55.000 · Support all device · Full garansi sesuai durasi paket
   - Edu Member · Rp200.000 · Support all device · Full garansi sesuai durasi paket
@@ -215,7 +215,7 @@ https://almuthi.id/prompts/
   Berapa lama pesanan Canva Pro / Edu diproses? Stok instan dikirim otomatis setelah pembayaran QRIS terverifikasi. Cek riwayat pesanan di Web Shop.
   Apa garansi Canva Pro / Edu di AMC? Support all device · Full garansi sesuai durasi paket. Simpan invoice dan ajukan klaim ke CS WhatsApp selama masa garansi berlaku.
 
-- [CapCut Pro](https://almuthi.id/produk/capcut/) mulai Rp10.000
+- [CapCut Pro](https://almuthi.id/capcut-pro/) mulai Rp10.000
   - Team · 7 Hari · Rp10.000 · Maksimal login 1–2 device · Full garansi sesuai durasi
   - Team · 30 Hari · Rp40.000 · Maksimal login 1–2 device · Full garansi sesuai durasi
   CapCut Pro membuka efek, template, dan alat AI premium untuk mengedit video pendek di ponsel maupun komputer. Paket Team memberi akses lewat tim dengan batas 1 sampai 2 perangkat.
@@ -225,21 +225,21 @@ https://almuthi.id/prompts/
   Berapa lama pesanan CapCut Pro diproses? Stok instan dikirim otomatis setelah pembayaran QRIS terverifikasi. Cek riwayat pesanan di Web Shop.
   Apa garansi CapCut Pro di AMC? Maksimal login 1–2 device · Full garansi sesuai durasi. Simpan invoice dan ajukan klaim ke CS WhatsApp selama masa garansi berlaku.
 
-- [Picsart](https://almuthi.id/produk/picsart/) mulai Rp7.000
+- [Picsart](https://almuthi.id/picsart/) mulai Rp7.000
   - 7 Hari · Rp7.000 · Cek ketentuan garansi sebelum bayar
   Picsart adalah editor foto dan kolase dengan stiker, filter, serta alat AI. Versi premium menghilangkan iklan dan membuka aset berbayar.
   Berapa harga Picsart di AMC? Picsart tersedia dalam paket 7 Hari seharga Rp7.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Berapa perangkat untuk Picsart? Maksimal dua perangkat. Ekspor hasil edit dalam ukuran penuh sebelum masa 7 hari berakhir.
   Berapa lama pesanan Picsart diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Meitu](https://almuthi.id/produk/meitu/) mulai Rp25.000
+- [Meitu](https://almuthi.id/meitu/) mulai Rp25.000
   - 1 Bulan · Rp25.000 · Cek ketentuan garansi sebelum bayar
   Meitu adalah editor foto untuk retouch wajah, riasan, dan perbaikan gambar. Versi premium membuka filter serta alat retouch yang terkunci.
   Berapa harga Meitu di AMC? Meitu tersedia dalam paket 1 Bulan seharga Rp25.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Meitu lebih baik dipakai di Android atau iPhone? Untuk paket AMC, utamakan perangkat Android. Tanyakan ke CS lebih dulu jika kamu memakai iPhone.
   Berapa lama pesanan Meitu diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Netflix Premium](https://almuthi.id/produk/netflix/) mulai Rp35.000
+- [Netflix Premium](https://almuthi.id/netflix/) mulai Rp35.000
   - Premium Sharing · 1 Bulan · Rp35.000 · Cek ketentuan garansi sebelum bayar
   - Premium Private · 1 Bulan · Rp50.000 · Cek ketentuan garansi sebelum bayar
   Netflix Premium adalah tingkat tertinggi Netflix dengan kualitas hingga 4K pada judul dan perangkat yang mendukung. AMC menyediakan profil bersama dan profil pribadi untuk masa aktif satu bulan.
@@ -248,7 +248,7 @@ https://almuthi.id/prompts/
   Apa yang harus dilakukan saat Netflix meminta verifikasi? Jangan mencoba berkali-kali. Ambil tangkapan layar, lalu hubungi CS WhatsApp agar dibantu.
   Berapa lama pesanan Netflix Premium diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [YouTube Premium](https://almuthi.id/produk/youtube/) mulai Rp25.000
+- [YouTube Premium](https://almuthi.id/youtube-premium/) mulai Rp25.000
   - 30 Hari · Garansi Full · Rp25.000 · Full Garansi sesuai durasi
   - 6 Bulan · Garansi Full · Rp140.000 · Full Garansi sesuai durasi
   YouTube Premium menghilangkan iklan, memutar video di latar belakang, menyimpan video untuk offline, dan sudah mencakup YouTube Music.
@@ -258,7 +258,7 @@ https://almuthi.id/prompts/
   Berapa lama pesanan YouTube Premium diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
   Apa garansi YouTube Premium di AMC? Full Garansi sesuai durasi. Simpan invoice dan ajukan klaim ke CS WhatsApp selama masa garansi berlaku.
 
-- [Spotify Premium](https://almuthi.id/produk/spotify/) mulai Rp25.000
+- [Spotify Premium](https://almuthi.id/spotify-premium/) mulai Rp25.000
   - Spotify Premium · 1 Bulan · Rp25.000 · Cek ketentuan garansi sebelum bayar
   - Spotify Premium · 2 Bulan · Rp40.000 · Cek ketentuan garansi sebelum bayar
   Spotify Premium memutar musik tanpa iklan, mengizinkan lagu dipilih bebas, dan menyimpan playlist untuk didengar offline.
@@ -267,14 +267,14 @@ https://almuthi.id/prompts/
   Apakah paket 2 bulan lebih hemat? Ya, harga per bulannya lebih rendah daripada membeli paket 1 bulan dua kali. Cek harga terbaru di daftar paket.
   Berapa lama pesanan Spotify Premium diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Apple Music](https://almuthi.id/produk/applemusic/) mulai Rp25.000
+- [Apple Music](https://almuthi.id/apple-music/) mulai Rp25.000
   - Head · 1 Akun · Rp25.000 · Cek ketentuan garansi sebelum bayar
   Apple Music menyediakan katalog lagu tanpa iklan dengan pilihan audio lossless dan Spatial Audio pada perangkat yang mendukung.
   Berapa harga Apple Music di AMC? Apple Music tersedia dalam paket Head · 1 Akun seharga Rp25.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Apa arti Head pada paket Apple Music? Head adalah pemegang utama grup, bukan anggota undangan. Pemakaian dibatasi satu perangkat.
   Berapa lama pesanan Apple Music diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [HBO Max](https://almuthi.id/produk/hbomax/) mulai Rp18.000
+- [HBO Max](https://almuthi.id/hbo-max/) mulai Rp18.000
   - Standar · 30 Hari · Rp18.000 · Cek ketentuan garansi sebelum bayar
   - Premium · 30 Hari · Rp70.000 · Cek ketentuan garansi sebelum bayar
   HBO Max memuat serial HBO, film Warner Bros., dan tayangan DC. AMC menyediakan paket Standar dan Premium untuk masa aktif 30 hari.
@@ -282,14 +282,14 @@ https://almuthi.id/prompts/
   Berapa perangkat untuk HBO Max? Maksimal dua perangkat. Tanyakan ke CS apakah TV-mu didukung sebelum memilih paket Premium.
   Berapa lama pesanan HBO Max diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Prime Video](https://almuthi.id/produk/primevideo/) mulai Rp9.000
+- [Prime Video](https://almuthi.id/prime-video/) mulai Rp9.000
   - 1 Bulan · Rp9.000 · Cek ketentuan garansi sebelum bayar
   Prime Video adalah layanan streaming Amazon dengan film, serial, dan tayangan Amazon Original. Paket AMC berlaku satu bulan.
   Berapa harga Prime Video di AMC? Prime Video tersedia dalam paket 1 Bulan seharga Rp9.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Bisakah Prime Video dipakai di dua perangkat? Bisa, maksimal dua perangkat. Gunakan profil yang diberikan dan jangan mengubah data akun.
   Berapa lama pesanan Prime Video diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Viu Premium](https://almuthi.id/produk/viu/) mulai Rp40.000
+- [Viu Premium](https://almuthi.id/viu-premium/) mulai Rp40.000
   - 12 Bulan · Rp40.000 · Cek ketentuan garansi sebelum bayar
   - Lifetime · Rp150.000 · Cek ketentuan garansi sebelum bayar
   Viu berisi drama Korea, variety show, dan tayangan Asia dengan subtitle Indonesia. Versi premium menghilangkan iklan dan membuka episode lebih cepat.
@@ -298,14 +298,14 @@ https://almuthi.id/prompts/
   Berapa perangkat untuk Viu? Maksimal dua perangkat dalam masa aktif.
   Berapa lama pesanan Viu Premium diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [WeTV VIP](https://almuthi.id/produk/wetv/) mulai Rp30.000
+- [WeTV VIP](https://almuthi.id/wetv-vip/) mulai Rp30.000
   - 30 Hari · Rp30.000 · Cek ketentuan garansi sebelum bayar
   WeTV VIP menyediakan drama Tiongkok, anime, dan variety show Asia. Status VIP mengurangi iklan dan membuka episode awal.
   Berapa harga WeTV VIP di AMC? WeTV VIP tersedia dalam paket 30 Hari seharga Rp30.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Berapa perangkat untuk WeTV VIP? Maksimal dua perangkat. Sebagian episode dengan akses khusus bisa tetap berbayar mengikuti aturan WeTV.
   Berapa lama pesanan WeTV VIP diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Vidio Platinum](https://almuthi.id/produk/vidio/) mulai Rp23.000
+- [Vidio Platinum](https://almuthi.id/vidio-platinum/) mulai Rp23.000
   - Private · 1 Tahun (TV) · Garansi 6 Bln · Rp23.000 · Garansi 6 bulan
   - Private · 1 Bulan (Android & iOS) · Rp50.000 · Cek ketentuan garansi sebelum bayar
   Vidio Platinum menayangkan olahraga, siaran TV nasional, dan serial original Indonesia. Paketnya dibedakan menurut perangkat: TV atau ponsel.
@@ -314,21 +314,21 @@ https://almuthi.id/prompts/
   Bisakah paket mobile dipakai di TV? Tidak. Paket 1 bulan khusus Android dan iOS. Pilih paket TV jika ingin menonton di televisi.
   Berapa lama pesanan Vidio Platinum diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Wink VIP](https://almuthi.id/produk/wink/) mulai Rp7.000
+- [Wink VIP](https://almuthi.id/wink-vip/) mulai Rp7.000
   - 7 Hari · Rp7.000 · Cek ketentuan garansi sebelum bayar
   Wink adalah aplikasi penjernih dan retouch video dari pembuat Meitu. Status VIP membuka peningkatan kualitas video dan retouch wajah tanpa batas versi gratis.
   Berapa harga Wink VIP di AMC? Wink VIP tersedia dalam paket 7 Hari seharga Rp7.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Perangkat apa yang disarankan untuk Wink? Utamakan Android. Siapkan semua video sebelum aktivasi supaya masa 7 hari terpakai maksimal.
   Berapa lama pesanan Wink VIP diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [ExpressVPN](https://almuthi.id/produk/vpnexpress/) mulai Rp25.000
+- [ExpressVPN](https://almuthi.id/expressvpn/) mulai Rp25.000
   - 1 Bulan · 1 Akun · Rp25.000 · Cek ketentuan garansi sebelum bayar
   ExpressVPN mengenkripsi koneksi internet dan menyediakan server di banyak negara. Layanan ini berguna saat memakai Wi-Fi publik di kafe, bandara, atau hotel.
   Berapa harga ExpressVPN di AMC? ExpressVPN tersedia dalam paket 1 Bulan · 1 Akun seharga Rp25.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
   Berapa perangkat untuk ExpressVPN? Hingga lima perangkat. Hindari berganti perangkat berulang dan gunakan VPN sesuai hukum yang berlaku.
   Berapa lama pesanan ExpressVPN diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [VPN Surfshark](https://almuthi.id/produk/vpnsurfshark/) mulai Rp25.000
+- [VPN Surfshark](https://almuthi.id/surfshark/) mulai Rp25.000
   - 2 Bulan · Rp25.000 · Cek ketentuan garansi sebelum bayar
   - 1 Bulan · Rp25.000 · Cek ketentuan garansi sebelum bayar
   Surfshark adalah VPN untuk mengenkripsi koneksi dan memblokir pelacak. Paket AMC tersedia untuk satu dan dua bulan.
@@ -336,7 +336,7 @@ https://almuthi.id/prompts/
   Berapa perangkat untuk Surfshark dari AMC? Satu perangkat, berbeda dari ExpressVPN yang mengizinkan hingga lima.
   Berapa lama pesanan VPN Surfshark diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Buzzer Instagram](https://almuthi.id/produk/buzzer-instagram/) mulai Rp4.500
+- [Buzzer Instagram](https://almuthi.id/buzzer-instagram/) mulai Rp4.500
   - Instagram Views · #36313 · 5.000 Views Reels / Video (Instant) · Rp4.500 · Refill tidak tercantum
   - Instagram Likes · #40336 · 500 Likes HQ + Real (Garansi 30 Hari) · Rp6.000 · Refill · 30 Hari
   - Instagram Views · #36313 · 10.000 Views Reels / Video (Instant) · Rp7.000 · Refill tidak tercantum
@@ -368,7 +368,7 @@ https://almuthi.id/prompts/
   - Instagram Followers · #39996 · 2.000 Followers Real Non-Drop (Garansi 30 Hari) · Rp65.000 · Refill · 30 Hari
   - Instagram Followers (Old Accounts) · #1766 · 2.000 Followers (Garansi 30 Hari ♻️) · Rp80.000 · Refill · 30 Hari
 
-- [Buzzer TikTok](https://almuthi.id/produk/buzzer-tiktok/) mulai Rp1.000
+- [Buzzer TikTok](https://almuthi.id/buzzer-tiktok/) mulai Rp1.000
   - TikTok Likes (Hidden Profile Support) · #70 · 1.000 Likes (Garansi 30 Hari ♻️) · Rp1.000 · Refill · 30 Hari
   - TikTok Likes (Hidden Profile Support) · #70 · 2.000 Likes (Garansi 30 Hari ♻️) · Rp2.000 · Refill · 30 Hari
   - TikTok Likes (Hidden Profile Support) · #70 · 5.000 Likes (Garansi 30 Hari ♻️) · Rp5.000 · Refill · 30 Hari
@@ -402,7 +402,7 @@ https://almuthi.id/prompts/
   - TikTok Followers · #40019 · 2.000 Followers 1 Min (Garansi 30 Hari) · Rp86.000 · Refill · 30 Hari
   - TikTok Followers · #36631 · 1.000 Followers Indonesia (Garansi 30 Hari) · Rp140.000 · Refill · 30 Hari
 
-- [Buzzer Facebook](https://almuthi.id/produk/buzzer-facebook/) mulai Rp5.000
+- [Buzzer Facebook](https://almuthi.id/buzzer-facebook/) mulai Rp5.000
   - Facebook Followers / Page Likes · 500 Followers / Page Likes (Garansi 30 Hari ♻️) · Rp5.000 · Refill · 30 Hari
   - Facebook Post / Photo Likes · 500 Likes Postingan (Garansi 30 Hari ♻️) · Rp6.000 · Refill · 30 Hari
   - Facebook Likes, Reaksi & Views · #39840 · 1.000 Reaksi Postingan Love · Rp8.000 · Refill tidak tercantum
@@ -424,7 +424,7 @@ https://almuthi.id/prompts/
   - Facebook Post / Photo Likes · 5.000 Likes Postingan (Garansi 30 Hari ♻️) · Rp60.000 · Refill · 30 Hari
   - Facebook Followers & Member Grup · #39310 · 5.000 Followers Page / Profil HQ (30 Hari) · Rp68.000 · Refill · 30 Hari
 
-- [Buzzer Telegram](https://almuthi.id/produk/buzzer-telegram/) mulai Rp5.000
+- [Buzzer Telegram](https://almuthi.id/buzzer-telegram/) mulai Rp5.000
   - Telegram Views & Reaksi · #38950 · 5.000 Post Views (1 Post Terakhir) · Rp5.000 · Refill tidak tercantum
   - Telegram Views & Reaksi · #40109 · 1.000 Reaksi Positif + Views · Rp6.500 · Refill tidak tercantum
   - Telegram Views & Reaksi · #38952 · 1.000 Views Otomatis 10 Post Terakhir · Rp7.000 · Refill tidak tercantum
@@ -437,7 +437,7 @@ https://almuthi.id/prompts/
   - Telegram Members · #38328 · 1.000 Members Superinstant Non-Drop (30 Hari) · Rp25.000 · Refill · 30 Hari
   - Telegram Members · #38327 · 2.000 Members Telegram (Garansi 30 Hari) · Rp28.000 · Refill · 30 Hari
 
-- [Buzzer Shopee](https://almuthi.id/produk/buzzer-shopee/) mulai Rp8.000
+- [Buzzer Shopee](https://almuthi.id/buzzer-shopee/) mulai Rp8.000
   - Shopee Likes & Penonton Live · #2821 · 500 Favorit / Like Produk Shopee (Non-Drop) · Rp8.000 · Refill tidak tercantum
   - Shopee Likes & Penonton Live · #39702 · 500 Likes Shopee Video (Non-Drop) · Rp8.000 · Refill tidak tercantum
   - Shopee Followers Toko · #39701 · 500 Followers Toko Shopee Indo (Non-Drop) · Rp10.000 · Refill tidak tercantum
@@ -450,7 +450,7 @@ https://almuthi.id/prompts/
   - Shopee Followers Toko · #39701 · 5.000 Followers Toko Shopee Indo (Non-Drop) · Rp72.000 · Refill tidak tercantum
   - Shopee Likes & Penonton Live · #39651 · 100 Penonton Shopee Live (Durasi 60 Menit) · Rp78.000 · Refill tidak tercantum
 
-- [Mobile Legends](https://almuthi.id/produk/game-mlbb/) mulai Rp2.000
+- [Mobile Legends](https://almuthi.id/mobile-legends/) mulai Rp2.000
   - 5 Diamonds · Rp2.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 11 Diamonds (10 + 1 Bonus) · Rp4.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 14 Diamonds (13 + 1 Bonus) · Rp5.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
@@ -474,7 +474,7 @@ https://almuthi.id/prompts/
   Bagaimana jika ID Mobile Legends salah? Diamonds yang sudah terkirim ke ID yang salah tidak bisa dipindahkan atau dikembalikan. Cocokkan nama pemain sebelum membayar.
   Berapa lama pesanan Mobile Legends diproses? Setelah pembayaran terverifikasi, pesanan masuk antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Saat server game dalam pemeliharaan, proses bisa sampai 1x24 jam.
 
-- [Roblox](https://almuthi.id/produk/game-roblox/) mulai Rp25.480
+- [Roblox](https://almuthi.id/roblox/) mulai Rp25.480
   - 80 Robux · Rp25.480 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 160 Robux · Rp50.960 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 240 Robux · Rp76.440 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
@@ -490,7 +490,7 @@ https://almuthi.id/prompts/
   Apa yang harus dicek sebelum membeli Robux? Cocokkan username dan avatar penerima. Username mirip bisa dimiliki orang lain, dan Robux yang sudah terkirim tidak bisa dipindahkan.
   Berapa lama pesanan Roblox diproses? Setelah pembayaran terverifikasi, pesanan masuk antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Saat server game dalam pemeliharaan, proses bisa sampai 1x24 jam.
 
-- [Valorant](https://almuthi.id/produk/game-valorant/) mulai Rp55.000
+- [Valorant](https://almuthi.id/valorant/) mulai Rp55.000
   - 475 Valorant Points (VP) · Rp55.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 1.000 Valorant Points (VP) · Rp110.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 2.050 Valorant Points (VP) · Rp218.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
@@ -501,7 +501,7 @@ https://almuthi.id/prompts/
   Bagaimana menulis Riot ID yang benar? Tulis nama lengkap beserta tag, misalnya Nama#TAG. Tag yang salah akan mengarah ke akun orang lain.
   Berapa lama pesanan Valorant diproses? Setelah pembayaran terverifikasi, pesanan masuk antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Saat server game dalam pemeliharaan, proses bisa sampai 1x24 jam.
 
-- [Free Fire](https://almuthi.id/produk/game-freefire/) mulai Rp1.500
+- [Free Fire](https://almuthi.id/free-fire/) mulai Rp1.500
   - 5 Diamonds · Rp1.500 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 12 Diamonds · Rp3.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 50 Diamonds · Rp8.500 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
@@ -518,7 +518,7 @@ https://almuthi.id/prompts/
   Data apa yang diperlukan untuk top up Free Fire? Cukup Player ID yang ada di profil. AMC tidak memerlukan sandi akun gamemu.
   Berapa lama pesanan Free Fire diproses? Setelah pembayaran terverifikasi, pesanan masuk antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Saat server game dalam pemeliharaan, proses bisa sampai 1x24 jam.
 
-- [PUBG Mobile](https://almuthi.id/produk/game-pubg/) mulai Rp16.500
+- [PUBG Mobile](https://almuthi.id/pubg-mobile/) mulai Rp16.500
   - 60 UC · Rp16.500 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 325 UC · Rp80.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 660 UC · Rp158.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
@@ -529,7 +529,7 @@ https://almuthi.id/prompts/
   Di mana melihat Player ID PUBG Mobile? Buka profil pemain. Player ID tertulis di dekat nama karakter. Salin angkanya, jangan diketik ulang.
   Berapa lama pesanan PUBG Mobile diproses? Setelah pembayaran terverifikasi, pesanan masuk antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Saat server game dalam pemeliharaan, proses bisa sampai 1x24 jam.
 
-- [Genshin Impact](https://almuthi.id/produk/game-genshin/) mulai Rp17.500
+- [Genshin Impact](https://almuthi.id/genshin-impact/) mulai Rp17.500
   - 60 Genesis Crystals · Rp17.500 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - Blessing of the Welkin Moon · Rp82.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 300 + 30 Genesis Crystals · Rp83.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
@@ -542,7 +542,7 @@ https://almuthi.id/prompts/
   Lebih hemat Welkin Moon atau Genesis Crystals? Welkin Moon memberi lebih banyak Primogems per rupiah jika kamu login 30 hari penuh. Genesis Crystals lebih cocok bila perlu saat itu juga.
   Berapa lama pesanan Genshin Impact diproses? Setelah pembayaran terverifikasi, pesanan masuk antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Saat server game dalam pemeliharaan, proses bisa sampai 1x24 jam.
 
-- [Honor of Kings](https://almuthi.id/produk/game-hok/) mulai Rp16.000
+- [Honor of Kings](https://almuthi.id/honor-of-kings/) mulai Rp16.000
   - 80 Tokens · Rp16.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - Weekly Card Plus · Rp34.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
   - 240 + 17 Tokens · Rp47.000 · Cek ID dan server. Item terkirim tidak dapat dipindahkan.
@@ -554,13 +554,21 @@ https://almuthi.id/prompts/
   Data apa yang diperlukan untuk Honor of Kings? Salin UID dari profil pemain dan cocokkan nama akun sebelum membayar.
   Berapa lama pesanan Honor of Kings diproses? Setelah pembayaran terverifikasi, pesanan masuk antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Saat server game dalam pemeliharaan, proses bisa sampai 1x24 jam.
 
-- [VPN Hide My Ass](https://almuthi.id/produk/#vpnhma) mulai Rp25.000
+- [VPN Hide My Ass](https://almuthi.id/hma-vpn/) mulai Rp25.000
   - 1 Bulan · 1 Akun · Rp25.000 · Cek ketentuan garansi sebelum bayar
+  Hide My Ass (HMA) adalah aplikasi VPN. Sebelum memilih paket, cek apakah aplikasi tersedia untuk sistem operasi perangkatmu.
+  Berapa harga VPN Hide My Ass di AMC? VPN Hide My Ass tersedia dalam paket 1 Bulan · 1 Akun seharga Rp25.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
+  Apakah satu akun bisa dipakai di beberapa perangkat? Jumlah akun dan batas perangkat adalah dua hal berbeda. Konfirmasi batas perangkat ke CS sebelum memesan.
+  Berapa lama pesanan VPN Hide My Ass diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Panda VPN](https://almuthi.id/produk/#pandavpn) mulai Rp20.000
+- [Panda VPN](https://almuthi.id/panda-vpn/) mulai Rp20.000
   - Panda VPN 1 Bulan · Rp20.000 · Cek ketentuan garansi sebelum bayar
+  Panda VPN menyediakan koneksi melalui server VPN. Pilih masa akses sesuai kebutuhan dan pastikan aplikasi yang terpasang adalah Panda VPN.
+  Berapa harga Panda VPN di AMC? Panda VPN tersedia dalam paket Panda VPN 1 Bulan seharga Rp20.000. Harga dalam rupiah dan stok akhir mengikuti Web Shop.
+  Bagaimana cara memilih paket Panda VPN di Web Shop? Buka kategori aplikasi, cari Panda VPN, lalu cocokkan nama paket dan durasinya sebelum membayar.
+  Berapa lama pesanan Panda VPN diproses? Pesanan mengikuti antrean admin, umumnya 5 sampai 30 menit pada jam layanan 08.00 sampai 22.00 WIB. Pesanan di luar jam itu diproses pada sesi berikutnya.
 
-- [Buzzer YouTube](https://almuthi.id/produk/#buzzer-youtube) mulai Rp14.000
+- [Buzzer YouTube](https://almuthi.id/buzzer-youtube/) mulai Rp14.000
   - YouTube Views & Likes · #38294 · 500 Views Video/Shorts (Garansi Lifetime) · Rp14.000 · Refill · Lifetime
   - YouTube Subscribers (Non Drop) · 100 Subscribers (Garansi 30 Hari ♻️) · Rp14.500 · Refill · 30 Hari
   - YouTube Subscribers · #38285 · 100 Subscribers HQ (Garansi 30 Hari) · Rp15.000 · Refill · 30 Hari
@@ -582,7 +590,7 @@ https://almuthi.id/prompts/
   - YouTube Subscribers (Non Drop) · 1.000 Subscribers (Garansi 30 Hari ♻️) · Rp145.000 · Refill · 30 Hari
   - YouTube Views & Likes (High Retention) · 5.000 Views Video (Garansi 30 Hari ♻️) · Rp150.000 · Refill · 30 Hari
 
-- [Buzzer CapCut](https://almuthi.id/produk/#buzzer-capcut) mulai Rp7.500
+- [Buzzer CapCut](https://almuthi.id/buzzer-capcut/) mulai Rp7.500
   - CapCut Followers · #37414 · 250 Followers CapCut Nama Indo (Instan) · Rp7.500 · Refill tidak tercantum
   - CapCut Followers · #37414 · 500 Followers CapCut Nama Indo (Instan) · Rp12.000 · Refill tidak tercantum
   - CapCut Followers · #37414 · 1.000 Followers CapCut Nama Indo (Instan) · Rp20.000 · Refill tidak tercantum

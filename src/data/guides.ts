@@ -1,6 +1,14 @@
 // Isi unik halaman produk. Aturan pemakaian dan garansi mengikuti S&K resmi (site.ts `terms`); perbarui bersama.
 export interface Guide { about:string; fit:string[]; faq:[string,string][] }
 export const guides: Record<string,Guide> = {
+  vpnhma:{
+    about:'Hide My Ass (HMA) adalah aplikasi VPN. Sebelum memilih paket, cek apakah aplikasi tersedia untuk sistem operasi perangkatmu.',
+    fit:['Pengguna HMA yang ingin membandingkan masa aktif dan harga paket','Pengguna yang sudah mengecek dukungan aplikasi di perangkatnya'],
+    faq:[['Apakah satu akun bisa dipakai di beberapa perangkat?','Jumlah akun dan batas perangkat adalah dua hal berbeda. Konfirmasi batas perangkat ke CS sebelum memesan.']]},
+  pandavpn:{
+    about:'Panda VPN menyediakan koneksi melalui server VPN. Pilih masa akses sesuai kebutuhan dan pastikan aplikasi yang terpasang adalah Panda VPN.',
+    fit:['Pengguna Panda VPN yang ingin membeli akses bulanan','Pengguna yang sudah mencocokkan aplikasi dan metode aktivasi dengan CS'],
+    faq:[['Bagaimana cara memilih paket Panda VPN di Web Shop?','Buka kategori aplikasi, cari Panda VPN, lalu cocokkan nama paket dan durasinya sebelum membayar.']]},
   chatgpt:{
     about:'ChatGPT adalah asisten AI dari OpenAI untuk menulis, merangkum, menerjemahkan, menganalisis berkas, dan membantu coding. Paket Go cocok untuk pemakaian harian yang ringan, sedangkan Plus memberi batas pemakaian lebih longgar dan pilihan model yang lebih lengkap.',
     fit:['Go Sharing untuk tugas ringan dengan biaya terkecil','Plus Sharing untuk fitur Plus tanpa perlu akun sendiri','Plus Private untuk pekerjaan rutin dan riwayat obrolan yang terpisah'],

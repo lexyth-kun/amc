@@ -1,3 +1,4 @@
+import paths from './product-paths.json';
 import products from './products.json';
 import {shop} from './site';
 export const pillars = {apps:'Apps Premium & AI', game:'Top Up Game', buzzer:'Buzzer & SMM'};
@@ -6,8 +7,15 @@ export type Plan = Product['plans'][number] & {soldOut?:boolean};
 export const ready = (p:Product):Plan[] => (p.plans as Plan[]).filter(v=>!v.soldOut);
 export const active = products.filter(p=>ready(p).length);
 export const pillarName = (p:Product) => pillars[p.pillar as keyof typeof pillars];
-export function detail(p:Product) {
-  return p.inline ? '/produk/#'+p.slug : '/produk/'+p.slug+'/';
+// Public URLs are stable even when names and plans change. Shop IDs stay unchanged.
+const routes = new Map(Object.entries(paths));
+export function publicSlug(slug:string) {
+  const name = routes.get(slug);
+  if (!name || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(name)) throw new Error('Periksa URL produk '+slug);
+  return name;
+}
+export function detail(p:Pick<Product,'slug'>) {
+  return '/'+publicSlug(p.slug)+'/';
 }
 export function order(p:Product) {
   return shop + '/#' + (p.pillar !== 'apps' ? p.pillar : ['pandavpn','gemini'].includes(p.slug) ? 'aplikasi' : 'aplikasi/'+p.slug);

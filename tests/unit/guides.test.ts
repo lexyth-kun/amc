@@ -6,7 +6,7 @@ import all from '@/data/products.json';
 import {formatRupiah} from '@/utils/format';
 describe('Panduan produk',()=>{
   it('covers every app and game page with unique text',()=>{
-    const slugs=all.filter(p=>!p.inline&&p.pillar!=='buzzer').map(p=>p.slug).sort();
+    const slugs=all.filter(p=>p.pillar!=='buzzer').map(p=>p.slug).sort();
     expect(Object.keys(guides).sort()).toEqual(slugs);
     const about=Object.values(guides).map(g=>g.about);
     expect(new Set(about).size).toBe(about.length);

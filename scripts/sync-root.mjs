@@ -6,7 +6,14 @@ const urls = folder => new Set([...readFileSync(join(folder,'sitemap.xml'),'utf8
 const previous=urls('.');
 const next=urls('dist');
 assert(next.size>=124);
-for(const url of previous) assert(next.has(url),'Rute hilang '+url);
+// Only retire old product HTML when its exact permanent redirect leads to a built page.
+const moved=[];
+const rules=new Map([...readFileSync('dist/_redirects','utf8').matchAll(/^(\/produk\/[a-z0-9-]+\/) +(\/[a-z0-9-]+\/) +301$/gm)].map(m=>[m[1],m[2]]));
+for(const url of previous){
+  if(next.has(url))continue;
+  assert(next.has(rules.get(url)),'Rute hilang '+url);
+  moved.push(join('.',url,'index.html'));
+}
 for(const url of next) assert(existsSync(join('dist',url,'index.html')),url);
 for(const key of ['_headers','_redirects','robots.txt','llms.txt','llms-full.txt','blogs/rss.xml','order/index.html','search.json','logo-amc.webp','logo-amc.png']){
   assert(existsSync(join('dist',key)),key);
@@ -25,7 +32,7 @@ for(const path of files){
   if(!existsSync(path)||!readFileSync(path).equals(readFileSync(src))) copyFileSync(src,path);
   assert(readFileSync(path).equals(readFileSync(src)),path);
 }
-for(const old of [...list('_astro'),'amc-seasonal.js','amc-seasonal.css']){
+for(const old of [...moved,...list('_astro'),'amc-seasonal.js','amc-seasonal.css']){
   if(!files.includes(old)&&existsSync(old)) unlinkSync(old);
 }
 console.log(next.size+' URL sitemap terjaga. '+files.length+' berkas dist identik di root.');

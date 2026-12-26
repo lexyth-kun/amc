@@ -19,8 +19,8 @@ const faq:[string,string][]=[
   ['Mengapa ada paket yang jauh lebih murah?','Biasanya karena tipe aksesnya berbeda. Sharing dipakai bersama, sedangkan Private hanya untuk satu pembeli. Bandingkan juga durasi, batas perangkat, dan garansi.'],
   ['Apakah ada potongan jika membeli lebih dari satu?','Ada di Web Shop. Paket yang sama sebanyak 2 sampai 4 dipotong Rp3.000 dari total, dan 5 atau lebih dipotong Rp10.000 dari total.'],
 ];
-const list={'@type':'ItemList',name:'Daftar harga Al Muthi Creative',numberOfItems:listed.filter(p=>!p.inline).length,
-  itemListElement:listed.filter(p=>!p.inline).map((p,i)=>({'@type':'ListItem',position:i+1,name:p.name,url:site+detail(p)}))};
+const list={'@type':'ItemList',name:'Daftar harga Al Muthi Creative',numberOfItems:listed.length,
+  itemListElement:listed.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.name,url:site+detail(p)}))};
 const crumb={'@type':'BreadcrumbList',itemListElement:[['Beranda','/'],['Daftar Harga','/harga/']].map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:site+path}))};
 ---
 <Base title="Daftar Harga Aplikasi Premium, AI & Top Up Game | AMC" description={'Bandingkan harga ChatGPT, Claude, Canva, Netflix, dan top up game dalam satu tabel. Lengkap dengan durasi, garansi, dan waktu proses. Diperiksa '+date+'.'} graph={[list,crumb,faqSchema(faq)]} modified={catalogUpdated}>

@@ -7,7 +7,7 @@ interface Props { full?:boolean }
 const {full}=Astro.props;
 const featured=['chatgpt','game-mlbb','netflix','buzzer-instagram','gemini','canva','game-freefire','buzzer-tiktok','spotify','capcut','claude','game-roblox','buzzer-youtube','vpnsurfshark','adobe','game-genshin','buzzer-facebook','buzzer-telegram','game-valorant','buzzer-shopee'];
 const rank=(s:string)=>featured.includes(s)?featured.indexOf(s):100;
-const empty=catalog.filter(p=>!p.inline&&!ready(p).length);
+const empty=catalog.filter(p=>!ready(p).length);
 const list = [...active].sort((a,b)=>rank(a.slug)-rank(b.slug));
 ---
 <section class="wrap section catalog" id="katalog" data-full={full?'yes':'no'}>
@@ -33,6 +33,7 @@ const list = [...active].sort((a,b)=>rank(a.slug)-rank(b.slug));
   {full && <div class="extras">{active.filter(p=>p.inline).map(p=><details class="panel" id={p.slug} data-extra={p.pillar}>
     <summary>{p.name} <Icon name="ChevronDown"/></summary>
     {ready(p).map(v=><p>{label(p,v)} · {rp(v.price)} · {coverage(p,v)}</p>)}
+    <a class="more" href={detail(p)}>Detail paket <Icon name="ArrowRight"/></a>
     <a class="more" href={order(p)}>Buka Web Shop <Icon name="ArrowUpRight"/></a>
   </details>)}</div>}
   {full && empty.length>0 && <p>Sedang habis: {empty.map((p,i)=><>{i>0&&', '}<a class="soldlink" href={detail(p)}>{p.name}</a></>)}. Kabar stok ada di Channel Telegram @infoamc0.</p>}
