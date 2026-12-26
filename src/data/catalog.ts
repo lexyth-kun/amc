@@ -18,7 +18,11 @@ export function detail(p:Pick<Product,'slug'>) {
   return '/'+publicSlug(p.slug)+'/';
 }
 export function order(p:Product) {
-  return shop + '/#' + (p.pillar !== 'apps' ? p.pillar : ['pandavpn','gemini'].includes(p.slug) ? 'aplikasi' : 'aplikasi/'+p.slug);
+  // These pages group several shop services. Let shoppers choose the right one.
+  if(p.pillar === 'buzzer') return shop+'/buzzer';
+  if(p.slug === 'gemini') return shop+'/aplikasi';
+  const section = p.pillar === 'game' ? 'topup' : 'aplikasi';
+  return shop+'/'+section+'/'+publicSlug(p.slug);
 }
 export function label(p:Product, plan:Plan) {
   return (p.slug === 'gemini' || p.pillar === 'buzzer' ? plan.service+' · ' : '') + plan.label;

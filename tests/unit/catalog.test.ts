@@ -18,8 +18,14 @@ describe('Katalog AMC',()=>{
     expect(detail({slug:'gemini'})).toBe('/gemini-ai-pro/');
     const claude=all.find(p=>p.slug==='claude')!;
     expect(detail(claude)).toBe('/claude-pro/');
-    expect(order(claude)).toBe(shop+'/#aplikasi/claude');
+    expect(order(claude)).toBe(shop+'/aplikasi/claude-pro');
+    const bySlug=(slug:string)=>order(all.find(p=>p.slug===slug)!);
+    expect(bySlug('capcut')).toBe(shop+'/aplikasi/capcut-pro');
+    expect(bySlug('game-mlbb')).toBe(shop+'/topup/mobile-legends');
+    expect(bySlug('gemini')).toBe(shop+'/aplikasi');
+    expect(bySlug('buzzer-tiktok')).toBe(shop+'/buzzer');
     for(const p of active){
+      expect(new URL(order(p)).hash).toBe('');
       expect(existsSync('public'+p.logo)).toBe(true);
       expect(detail(p)).toMatch(/^\/[a-z0-9-]+\/$/);
       expect(new URL(order(p)).origin).toBe(shop);
