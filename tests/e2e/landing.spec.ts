@@ -21,7 +21,7 @@ async function accessibility(page:Page){
   });
   expect(issues).toEqual([]);
 }
-const paths=['/','/produk/chatgpt/','/harga/','/blogs/','/cara-order/','/faq/'];
+const paths=['/','/chatgpt-plus/','/harga/','/blogs/','/cara-order/','/faq/'];
 const sizes=[[1440,900],[768,1024],[390,844],[360,800]];
 for(const [width,height] of sizes)for(const theme of ['light','dark']){
   const touch=width<=768;
@@ -45,9 +45,10 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
       expect(csp).toContain("script-src 'self' https://static.cloudflareinsights.com");
       expect(csp).toContain("connect-src 'self' https://cloudflareinsights.com");
       await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
-      await expect(page.locator('link[rel=icon]')).toHaveAttribute('href','/logo-amc.webp');
+      await expect(page.locator('link[rel=icon][type="image/x-icon"]')).toHaveAttribute('href','/favicon.ico');
+      await expect(page.locator('link[rel=icon][type="image/webp"]')).toHaveAttribute('href','/logo-amc.webp');
       await expect(page.locator('link[rel=apple-touch-icon]')).toHaveAttribute('href','/logo-amc.png');
-      await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content','https://almuthi.id'+(path==='/produk/chatgpt/'?'/showcase/chatgpt.webp':'/logo-amc.png'));
+      await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content','https://almuthi.id'+(path==='/chatgpt-plus/'?'/showcase/chatgpt.webp':'/logo-amc.png'));
       await expect(page.locator('.navbar .brand img')).toHaveAttribute('src','/logo-amc.webp');
       await checkPage(page);
       await accessibility(page);
@@ -75,7 +76,7 @@ for(const [width,height] of sizes)for(const theme of ['light','dark']){
         await expect(page.locator('#preview')).toBeVisible();
         await page.selectOption('#variant','2');
         await expect(page.locator('#amount')).toHaveText('Rp190.000');
-        await expect(page.locator('#detail')).toHaveAttribute('href','/produk/chatgpt/');
+        await expect(page.locator('#detail')).toHaveAttribute('href','/chatgpt-plus/');
         await checkPage(page);
         await accessibility(page);
         await click('#preview .close');

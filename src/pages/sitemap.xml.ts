@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { detail } from '@/data/catalog';
 import products from '@/data/products.json';
 import { getAllBlogPosts } from '@/data/blogs';
 import { existsSync } from 'node:fs';
@@ -35,11 +36,11 @@ export const GET: APIRoute = () => {
     { loc: `${AMC_SITE_URL}/kontak/`, priority: '0.75', changefreq: 'monthly', lastmod: today },
   ];
 
-  const productPages = products.filter(s => !s.inline).map((svc) => ({
-    loc: `${AMC_SITE_URL}/produk/${svc.slug}/`,
+  const productPages = products.map((svc) => ({
+    loc: `${AMC_SITE_URL}${detail(svc)}`,
     priority: '0.85',
     changefreq: 'weekly',
-    lastmod: today,
+    lastmod: today > '2026-12-26' ? today : '2026-12-26',
     image: existsSync(`public/showcase/${svc.slug}.webp`) ? `${AMC_SITE_URL}/showcase/${svc.slug}.webp` : undefined,
   }));
 

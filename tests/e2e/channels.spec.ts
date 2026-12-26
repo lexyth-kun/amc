@@ -23,7 +23,7 @@ test('Info promo Telegram, detail SKU, pencarian artikel dan kanal publik',async
   await page.locator('.latest [data-sku=AMC-0261]').click();
   await expect(page.locator('#package')).toContainText('1 Bulan Invite');
   await page.locator('#detail').click();
-  await expect(page).toHaveURL(/\/produk\/gemini\/$/);
+  await expect(page).toHaveURL(/\/gemini-ai-pro\/$/);
   await expect(page.locator('.offer[data-sku=AMC-0019]')).toContainText('10 Bulan Invite');
   await expect(page.locator('.offer[data-sku=AMC-0020]')).toHaveCount(0);
   await expect(page.locator('main')).not.toContainText('2 Tahun');

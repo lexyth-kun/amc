@@ -12,7 +12,8 @@ const pages=[...xml('sitemap.xml').querySelectorAll('url > loc')].map(loc=>loc.t
 for(const [,image] of get('sitemap.xml').matchAll(/<image:loc>([^<]+)/g))assert(image.startsWith(site+'/')&&existsSync(join('dist',new URL(image).pathname)),image);
 // Tanpa 404.html, Cloudflare Pages menjawab alamat salah dengan beranda berstatus 200.
 assert(get('404.html').includes('content="noindex"'));
-assert.equal(pages.length,125);
+const routes=JSON.parse(readFileSync('src/data/product-paths.json'));
+assert.equal(pages.length,12+72+Object.keys(routes).length);
 assert(pages.includes(site+'/harga/'));
 assert.equal(new Set(pages).size,pages.length);
 assert(pages.includes(site+'/prompts/'));
@@ -25,6 +26,22 @@ assert.equal(get('blogs/rss.xml').split(whatsapp).length-1,72);
 assert.equal(xml('blogs/rss.xml').querySelectorAll('item').length,72);
 const directory=JSON.parse(get('search.json'));
 const products=JSON.parse(readFileSync('src/data/products.json'));
+const byPath=new Map(products.map(p=>['/'+routes[p.slug]+'/',p]));
+assert.equal(byPath.size,products.length);
+// Pages counts rules after the first wildcard against the dynamic rule limit.
+const redirects=get('_redirects').split('\n').filter(line=>line && !line.startsWith('#'));
+const wildcard=redirects.findIndex(line=>line.split(/\s/)[0].includes('*'));
+const rules=new Set(wildcard<0?redirects:redirects.slice(0,wildcard));
+for(const [path,p] of byPath){
+  assert(pages.includes(site+path),path);
+  if(!p.inline)for(const suffix of ['','/','/index.html']){
+    assert(rules.has('/produk/'+p.slug+suffix+' '+path+' 301'),p.slug+suffix);
+  }
+  if(p.plans.some(v=>!v.soldOut)){
+    assert.equal(directory.products.find(item=>item.slug===p.slug)?.href,path);
+    for(const file of ['llms.txt','llms-full.txt'])assert(get(file).includes('('+site+path+')'),path);
+  }
+}
 const active=products.filter(p=>p.plans.some(v=>!v.soldOut));
 assert.equal(active.length,directory.products.length);
 assert.equal(directory.posts.length,72);
@@ -50,7 +67,8 @@ for(const url of pages){
   const cover=new URL(doc.querySelector('meta[property="og:image"]').content);
   assert.equal(cover.origin,site);
   assert(existsSync(join('dist',cover.pathname)),path+' og:image');
-  assert.equal(doc.querySelector('link[rel=icon]').href,site+'/logo-amc.webp');
+  assert.equal(doc.querySelector('link[rel=icon][type="image/x-icon"]').href,site+'/favicon.ico');
+  assert.equal(doc.querySelector('link[rel=icon][type="image/webp"]').href,site+'/logo-amc.webp');
   assert.equal(doc.querySelector('link[rel=apple-touch-icon]').href,site+'/logo-amc.png');
   const data=JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
   assert.equal(data['@context'],'https://schema.org');
@@ -61,7 +79,7 @@ for(const url of pages){
     assert(doc.querySelector('a[href="'+link+'"]'),link);
   }
   assert.equal(points.find(item=>item.url===whatsapp)?.telephone,'+62 819-764-2010');
-  if(/^\/produk\/.+/.test(path)){
+  if(byPath.has(path)){
     for(const offer of graph.find(item=>item['@type']==='Product').offers||[]){
       assert.match(offer.validFrom,/^\d{4}-\d{2}-\d{2}$/,path);
       assert.match(offer.priceValidUntil,/^\d{4}-\d{2}-\d{2}$/,path);
@@ -127,10 +145,15 @@ for(const url of pages){
       assert.equal(card.querySelector('b').textContent,'Rp'+plan.regular.toLocaleString('id-ID'));
     }
   }
-  if(/^\/produk\/.+/.test(path)){
-    const product=products.find(p=>p.slug===path.split('/')[2]);
+  if(byPath.has(path)){
+    const product=byPath.get(path);
     const schema=graph.find(item=>item['@type']==='Product');
-    assert(schema);
+    assert.equal(schema.url,url);
+    assert.equal(graph.find(item=>item['@type']==='BreadcrumbList').itemListElement.at(-1).item,url);
+    for(const offer of schema.offers||[])assert.equal(offer.url,url);
+    if(product.slug==='claude'){
+      assert(doc.querySelector('main a[href="https://order.almuthi.id/#aplikasi/claude"]'));
+    }
     assert.deepEqual((schema.offers||[]).map(item=>[item.sku,item.price,item.availability]),product.plans.map(v=>[v.sku,v.price,'https://schema.org/'+(v.soldOut?'OutOfStock':'InStock')]));
     if(product.pillar!=='buzzer'){
       const faq=graph.find(item=>item['@type']==='FAQPage');

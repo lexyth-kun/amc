@@ -10,13 +10,18 @@ import {formatRupiah} from '@/utils/format';
 const plans=active.flatMap(p=>p.plans as Plan[]);
 const source=process.env.AMC_CSV || '';
 describe('Katalog AMC',()=>{
-  it('keeps unique public SKU IDs and original product routes',()=>{
+  it('keeps unique public SKU IDs and public routes independent of shop IDs',()=>{
     expect(new Set(plans.map(v=>v.sku)).size).toBe(plans.length);
     expect(new Set(all.map(p=>p.slug)).size).toBe(all.length);
-    expect(all.filter(p=>!p.inline)).toHaveLength(41);
+    expect(new Set(all.map(detail)).size).toBe(all.length);
+    expect(detail({slug:'chatgpt'})).toBe('/chatgpt-plus/');
+    expect(detail({slug:'gemini'})).toBe('/gemini-ai-pro/');
+    const claude=all.find(p=>p.slug==='claude')!;
+    expect(detail(claude)).toBe('/claude-pro/');
+    expect(order(claude)).toBe(shop+'/#aplikasi/claude');
     for(const p of active){
       expect(existsSync('public'+p.logo)).toBe(true);
-      expect(detail(p)).toMatch(/^\/produk\//);
+      expect(detail(p)).toMatch(/^\/[a-z0-9-]+\/$/);
       expect(new URL(order(p)).origin).toBe(shop);
       expect(p.plans[0].price).toBe(Math.min(...ready(p).map(v=>v.price)));
       for(const v of p.plans)expect(coverage(p,v)).toBeTruthy();

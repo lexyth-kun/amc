@@ -1,3 +1,4 @@
+import { detail } from '../catalog';
 import type { BlogPost } from '@/types/blog';
 import { packages, services } from '../b2b';
 import { formatRupiah as rp } from '@/utils/format';
@@ -145,7 +146,7 @@ export const TEAM_POSTS: BlogPost[] = [
           `Untuk simulasi tiga bulan, tiga pembelian ChatGPT Plus Private menjadi ${rp(services.chatgpt.regular * 3)} jika harga tidak berubah. Satu pembelian Gemini AI Pro Invite mencakup periode yang sama. Ini hitungan anggaran berdasarkan katalog AMC. Periksa ketersediaan dan ketentuan perpanjangan sebelum mengandalkannya untuk jadwal kerja.`,
           'Kalau mayoritas koreksi terjadi saat menyiapkan data, rapikan format tabel dulu. Ulangi tes dengan alat yang sudah kamu punya. Bayar langganan tambahan setelah kamu tahu bagian kerja mana yang terbantu dan siapa yang akan memakainya.',
         ],
-        links:[{label:'Lihat varian ChatGPT di AMC',href:'/produk/chatgpt/'},{label:'Lihat varian Gemini di AMC',href:'/produk/gemini/'},calculator],
+        links:[{label:'Lihat varian ChatGPT di AMC',href:detail({slug:'chatgpt'})},{label:'Lihat varian Gemini di AMC',href:detail({slug:'gemini'})},calculator],
       },
     ],
     faqs:[
